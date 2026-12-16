@@ -1,6 +1,6 @@
 {
   "topic": "rigcount",
-  "generated_at": "2026-12-02T11:12:43.901373+00:00",
+  "generated_at": "2026-12-16T22:42:42.180115+00:00",
   "count": 30,
   "sources_used": [
     "rss"
@@ -13,7 +13,22 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-08-28T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900203+00:00",
+      "fetched_at": "2026-12-16T22:42:42.178945+00:00",
+      "topic": "rigcount",
+      "entities": [
+        "Baker Hughes",
+        "rig count"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "id": "f08e056bcdb2cb0e",
+      "title": "US energy firms boost rig count to highest since April 2025, Baker Hughes says",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjBzemhqYU1jbWo4RzNuRTJlZmthYlU3RGpIZE42SjNRRHE4aUlIWG9jSERkOFRxdDNVbjFUdk5JY0hVcjdiYXA3TzlDdE52TFVOR2NUVWI2YzZEc25QcTNIeUQtOE00OTNoYUtFWjZJQTRIUTdvLW9fd3JpekdpclZvaWltVElWV051NEZCRUpRb3MzTGFDRFd4TGFxdk91MV9XX3hXMkp5WVkzdWc?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-07-17T07:00:00+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179260+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes",
@@ -28,10 +43,24 @@
       "source": "Bloomberg.com",
       "source_type": "rss",
       "published_at": "2026-07-17T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900621+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179369+00:00",
       "topic": "rigcount",
       "entities": [
         "rig count"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "id": "dc1fb4def9efa817",
+      "title": "US energy firms add rigs for fourth week in a row, says Baker Hughes",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaF81a3htTnFvS2FncE95TEpVRGdSeDhwNXpiNm1RaWNKaUxoT080dml1X3dMc2tuZjRTMTNUZW9hOG5tVzU0UUFSWG9MWDlZWmp5NkFncHpNQzRPOUJ6Mkotc1JnZVk5VkFSMDB1OTdRem11c1lFeDl5NjViOWNlRFFrQTJoQkNjU1VIMGNSZVJEc3RfMm5YY2RHN2x0eWdVZVk5emFqUUU0SVFxZG5V?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-07-10T07:00:00+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179352+00:00",
+      "topic": "rigcount",
+      "entities": [
+        "Baker Hughes"
       ],
       "confidence": 1.0
     },
@@ -42,7 +71,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-06-18T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900715+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179636+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -56,7 +85,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-06-12T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900822+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179910+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -70,7 +99,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-05-15T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900746+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179581+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -84,7 +113,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-05-08T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.901058+00:00",
+      "fetched_at": "2026-12-16T22:42:42.180031+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -98,7 +127,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-04-02T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900896+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179892+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -112,7 +141,21 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-03-27T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900682+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179601+00:00",
+      "topic": "rigcount",
+      "entities": [
+        "Baker Hughes"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "id": "f4d169800ba738a9",
+      "title": "US drillers cut oil and gas rigs for first time in three weeks, says Baker Hughes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0ZYYXpDVEdNNFplNmZxYTlEUmctT2EtZ250T1lsVWg0V0xGb096SENVTzNfSWFZVWlPbk42WjRvNDZBcUx4OHgxVFNCTlR4NXZwWWlBQXI3LVNHZjc2cGtiSGxfSjM3Y0dOM3dKZE9VaVEwbV9Nb1ltQkZweUhDd1JHbDZiM01JdVRRWkszNElleVRHUzcwakNnYXlDRXZBOVNsdVBEUFF6QnhsS1RpUjRyVWN0WlVCTU9tVTNn?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-03-20T07:00:00+00:00",
+      "fetched_at": "2026-12-16T22:42:42.180049+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -126,7 +169,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-10-19T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.901263+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179653+00:00",
       "topic": "rigcount",
       "entities": [
         "rig count"
@@ -134,27 +177,25 @@
       "confidence": 0.87
     },
     {
-      "id": "a8a3927286cb5033",
-      "title": "North America Finally Snaps Rig Count Addition Streak",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVE5tSEJEWkxFUDcySjZPYXY3WmlnR0Jzb2c0NVg3Y2hqM1FtLURDNFRRSU5pdG1xVjVxRmlFY0MyVzQxX3ZsbUVVM1RCUWkzemV2cGhMbmNqWmxKY2FsZzdhaXNwTjRMYU9xbnc2NS1qY3VHZWdWeGhHSkg4OGVLeTFOTXdnZTlWTWk0RHN3MXVDUnlSMTAxRTk5ZHhXaXlOZ3lXRmxNNW5xY2U3STU0?oc=5",
+      "id": "acc686001dc64ed0",
+      "title": "North America Adds Rigs Again",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVp4Ynp2QVA4emdtZGZvaXJtZ1lUaHc4TmpXTE01a0lqLWVYTW9nbDZqZnhTUFlQR05yMHBreEdodUpzUUhMMmR6SXotZE1QcWotbmUybkpOa19iNkxLV2tZTzZLSmtocVV5UHUxVmdkd21vT0pMYnlxNURfZmZ3bDkyM0o4dmZxcU1HcWg3TQ?oc=5",
       "source": "Rigzone",
       "source_type": "rss",
-      "published_at": "2026-07-07T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.901223+00:00",
+      "published_at": "2026-12-14T15:23:00+00:00",
+      "fetched_at": "2026-12-16T22:42:42.178138+00:00",
       "topic": "rigcount",
-      "entities": [
-        "rig count"
-      ],
-      "confidence": 0.87
+      "entities": [],
+      "confidence": 0.82
     },
     {
-      "id": "af8efa1942f760a4",
-      "title": "North America Breaks Rig Addition Streak, BH Shows",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUEhpc1l4Vk5UUTN1SFM2WmVtY3dnQTlBNHc2RVc0UW9zTGtnUEQzdkFjUG1Td2lSWWtCZlhSbFJlTXJLN1JfdmFvMG5DUmZ6Rm14QkMyUlNyWUo4NGdyLWYtZkZtejdHN082STdPS1YyWE14NE1kYkd0cmEyVE9HSjV0bnU2WV9NaTROLUdZNEVpWDRoZXhqYkhISzU0QTk5OE1NMTE5SnRXUQ?oc=5",
+      "id": "5cd46179b84117b9",
+      "title": "North America Enters Rig Addition Streak, BH Shows",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3B3b0t4YnFMZXVOQmsyNDkxM25LVVJJN2JTd2h2MndXQUxnMXlrdE91Y2M3MW1OSm12OV82YTVqYUo0VHFBanZaZHF5WHdiYzhrZktrY0NZVlVzbEd1VmFZSFhvUVAxZUd4WEZKYlVEaU5HRGprOG1LTXU5MWVNZktQR3hGR3dqamkxT2NoOGZZWXhrOXNFT0xaS0RUc2JEckhfNUhWR2RRdw?oc=5",
       "source": "Rigzone",
       "source_type": "rss",
-      "published_at": "2026-11-30T15:09:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.899787+00:00",
+      "published_at": "2026-11-23T08:00:00+00:00",
+      "fetched_at": "2026-12-16T22:42:42.178772+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -166,19 +207,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-11-16T08:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900437+00:00",
-      "topic": "rigcount",
-      "entities": [],
-      "confidence": 0.82
-    },
-    {
-      "id": "0293d4aae0db0386",
-      "title": "North America Goes Back to Losing Rigs, BH Shows",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWVM4WncxN0ZQT1BrcmNGdThTaDJIOWI0Sm1HVnNuWEtBNmt2Zy1DR1d5QTFkeFhrMG5LZ2NkTlppdV92V2NoWGtWMWR1ZkpFQTJxQ3dseG1GbmtoTWthUXFIdF9kVVBwV183aTV2U2Nsdk15Ynd1Yzd2eFRNazJvMkZ0Zmd2OWxQMXlrOWhRYXlacjVacTR6WUVWWE9sT2FnMHZHaUhsTQ?oc=5",
-      "source": "Rigzone",
-      "source_type": "rss",
-      "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900451+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179850+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -190,7 +219,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-10-26T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900982+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179297+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -202,7 +231,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-10-12T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.901277+00:00",
+      "fetched_at": "2026-12-16T22:42:42.180066+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -214,7 +243,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-10-05T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.901304+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179711+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -226,7 +255,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-09-28T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900423+00:00",
+      "fetched_at": "2026-12-16T22:42:42.178963+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -238,19 +267,19 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-09-08T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900390+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179040+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
     },
     {
-      "id": "2a53a9f5a9894393",
-      "title": "North America Enters Rig Loss Streak",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlNxWlRVTmZXRWpSRGV4Z3ZPLVZLTzZGVWZhUjdUTWE4U1F4TTFXcUoteS1SenRINzl3aVFGUzJFTXZpMm9FT3piT18tQmVWOTBkbVMzaTFacFhncHpzTEwxMjdZenVFREhEYm9vQW02RTc4Y3BmYWsyV0dzcmVGWERtNW9lZDNBdGRXSnNlcEdvLVZiZm9FNw?oc=5",
+      "id": "0288766478dfc0bc",
+      "title": "North America Drops Rigs WoW, Count Still Higher YoY",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDh2ck94Y01yQmdWLS01RWxsT0U5ZWpFX0ZFU2V4X3dHdnkyeFhabm81QldfWDh2TEQ1SXhCVUFxOTN2SVFLNGFzZi1XLVZpMklTZUxMeTVUWms2TkJlWWtsWDdkdEdaTlRUaXJoeGVBRGtHUUVTWERDX0x4SmJ2UXEybldYSHVscWpiaEpHR2ZlZzNKMGFwOXBvN3NuWkhJNHc5dXF6SWxObDZR?oc=5",
       "source": "Rigzone",
       "source_type": "rss",
-      "published_at": "2026-09-01T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.901316+00:00",
+      "published_at": "2026-08-25T07:00:00+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179962+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -262,34 +291,26 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-08-18T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.901042+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179816+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
     },
     {
-      "id": "ae9dd1f585660ae2",
-      "title": "North America Breaks Rig Addition Streak",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGJ3Ti03b1Bzd29HVXNXaU5yWTlwaWQ0R1FpRnFoUS1OcDl3eVlUaTJaZmYtYkJuSXJEejk2NzhhS05pTU5PMGlNZUVscXlYejNpSGJRZlB6b1RaRG90MGR4bHV3Zzctd2lMUG9NQzFObXRkNTFZdUFtUVBPajQ4Nmp2RWluang2ZDhfRUlPWHp6VUtzYUJ0NzZ1Tkgxdw?oc=5",
-      "source": "Rigzone",
+      "id": "bb1c1ed6d5040785",
+      "title": "U.S. drilling rig count stays flat in latest Baker Hughes survey",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT0dmUFdNTFJoYWYxcndSWlF2STN2NXlPNk52SHhQYXAwTHd4TVdJUGNqSTVpa2hDVW5VSmJFbC1fV0FrcWw0a2dmWTVuUmNTbHIwSkpDNFNTN2taOW1hVHZ4UnZ6N0ZybnFDM21uZ18zOUl4YnJUX3gyWkJrTUowRm9weFY2U0pfUVBiSGhtV3haWWNRWHpLOW9ITEhGSHQ2dEdxM3FTR1hBLWl0UDBteU1VTUVDNnNzX0h6QW4zT2stOXpY?oc=5",
+      "source": "TradingView",
       "source_type": "rss",
-      "published_at": "2026-08-11T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.901290+00:00",
+      "published_at": "2026-12-04T21:10:47+00:00",
+      "fetched_at": "2026-12-16T22:42:42.178827+00:00",
       "topic": "rigcount",
-      "entities": [],
-      "confidence": 0.82
-    },
-    {
-      "id": "ba7f38029f4a099c",
-      "title": "North America Drops Rigs for 1st Time in Months",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1NMNVhKRmZiNWxCQk1ycGwyUlZzYnFhbHgyZllWeUFic2VMVGt0dDc4NmdXZ3FCMTJva2JBTTdqZThkVXp0RmpleF9FcS02bk82Vzhna0ozVEJ1bnFhZF83aGE4SjRNaXFnUFpGcU5mTmdnNi1OS1NRQ3pFNWx0S05vVUpSNzdiR09BcmFkQlZWMEh5aDVHZk41Z2NRbkJ5dUF2NjAzMA?oc=5",
-      "source": "Rigzone",
-      "source_type": "rss",
-      "published_at": "2026-07-14T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.901329+00:00",
-      "topic": "rigcount",
-      "entities": [],
-      "confidence": 0.82
+      "entities": [
+        "Baker Hughes",
+        "rig count",
+        "drilling"
+      ],
+      "confidence": 0.75
     },
     {
       "id": "78c32fe333e539bf",
@@ -298,7 +319,7 @@
       "source": "TradingView",
       "source_type": "rss",
       "published_at": "2026-11-20T08:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900153+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179240+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes",
@@ -314,7 +335,7 @@
       "source": "EnergyNow.com",
       "source_type": "rss",
       "published_at": "2026-11-13T08:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900123+00:00",
+      "fetched_at": "2026-12-16T22:42:42.178925+00:00",
       "topic": "rigcount",
       "entities": [
         "rig count",
@@ -324,13 +345,13 @@
       "confidence": 0.75
     },
     {
-      "id": "65a3424c08acda28",
-      "title": "U.S. drilling rig count slips in latest Baker Hughes survey",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnluQ05HbV82T21oOHVhV1dna1hRa3NxMFJpRWVSR1cyTzVWRnRnOWtadmRwYlNueVNoMENUY1YzVERFczkxVEFJdk81TnR4RmR1Vmh1VHlQUXZOcXAtTVEtNmYzOGY4NXlwSlVMTV9VRmRqVkMwQWNVTGYxbXVvRWx3LWFMTXhYMEFJRUdrZXR1MzVzdXZoc3FXZFExd0xZNXBZY0dxUnBKQ2I5bTdJaEthNFF2MmxYSU82d1Vn?oc=5",
+      "id": "0e52671d4b0a0ca7",
+      "title": "U.S. drilling rig count ticks higher in latest Baker Hughes survey",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTVZxUnJvQ2J4aWtDY1RBS0J0YmFCQjRsMFpWdkYycV8zc2dHQnA3WjFHWklucEdPaU9ZS2JEZjljU2tBMWNlcTR3eFNVa3dyMDVwZmZmYWdhbFAzNjlYbWpkTTNyQjlBWTFIWHlHTVM1dnR0TENTSTdVNkpnMmRaaHFRUzY0eHN0aEFXTGF1azlPX3Jnb2JYNENBVG5QeU5UYlJwNjhUY3BnZHI1WWZCUlN3V2pfZzN0VzNLMXZrZVllcXBrZzMw?oc=5",
       "source": "TradingView",
       "source_type": "rss",
-      "published_at": "2026-11-13T08:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900535+00:00",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "fetched_at": "2026-12-16T22:42:42.179763+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes",
@@ -340,61 +361,13 @@
       "confidence": 0.75
     },
     {
-      "id": "ae934ab2481a8b1c",
-      "title": "U.S. drilling rig count flat for third straight week, Baker Hughes says (USO:NYSEARCA)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQVEtNDFuc21mT3UyYUNYY3hKdHFXSFVNNkNsVUU1Z0ItOXFibFItdDRSNm5xa0tfeTZaTGJHLVBESnQ1OUstYTByYUpWUWVpVDBwcW5uRjZpYWdfc1d4ZUhSRTRLM28wNlV1SWhCVXQ1X3BCT2kwUTlDME16cXVrRjdWWkJETDR6T1FKZUllM1llbV96ay1DY2tnalBtN3diYjZyNDV6aTlkNk0?oc=5",
-      "source": "Seeking Alpha",
-      "source_type": "rss",
-      "published_at": "2026-10-30T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900913+00:00",
-      "topic": "rigcount",
-      "entities": [
-        "Baker Hughes",
-        "rig count",
-        "drilling"
-      ],
-      "confidence": 0.75
-    },
-    {
-      "id": "9fc65b94ae2dfb65",
-      "title": "U.S. drilling rig count jumps by 5 in Baker Hughes survey",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcU5ZUWVlYW9hcjZCT3ZYMDFIV3BUaDh6MFZDcnBLRFgtQ090NXVmc0dOWHJjcmctTEtNNkNDRk8xeTJQREZjeWdvTEFWczR6WmJhNkd3X1ZYeXBOTHJOWWxTcGMtQnJLcFVKOFBNY3U5aUN3RjZKQ2JDancxRWFINVo3dkZ3Y2trZEZSbC16akgtUW11a29rMkFjQk9MMzlMdjBtRDdaMExSbkVhanlDaXBKaUNvU1BMWmNZ?oc=5",
-      "source": "TradingView",
-      "source_type": "rss",
-      "published_at": "2026-10-09T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.901029+00:00",
-      "topic": "rigcount",
-      "entities": [
-        "Baker Hughes",
-        "rig count",
-        "drilling"
-      ],
-      "confidence": 0.75
-    },
-    {
-      "id": "173751108771bcbc",
-      "title": "U.S. drilling rig count adds 4 for second straight week, Baker Hughes survey says",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXVCSTZ4a1dVR213ZkZjUGk1UlFPQlRnWDdOUVdKVURSb2xwZ3o2WE1lcC1KS1Fzbk9HRTM2elBqcDQybGlNMEIwbHR3TWVOWUJuM29sVlgxWWtfaVQ5ekR5NjdrcFNPTXFYWGR6d21Zc1JzajNlVWduR2U5ZGdtelV0c1FYaFlTS3FjaTNvVFUxUHFMNnNtdHB4OFdscE5yczdtcDdCeThoU1dQVkV2bUNPNXUzMmxYN0V2SUN1N3YtUnk4UUVhOGxhbkZRZzVoUFRJWG1kY0pCUQ?oc=5",
-      "source": "TradingView",
-      "source_type": "rss",
-      "published_at": "2026-09-25T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900880+00:00",
-      "topic": "rigcount",
-      "entities": [
-        "Baker Hughes",
-        "rig count",
-        "drilling"
-      ],
-      "confidence": 0.75
-    },
-    {
-      "id": "bcba8d5228bc9b0c",
+      "id": "52b6f0031daf9970",
       "title": "U.S. Rig Count Rises to 591 as Oil and Gas Drilling Both Increase",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX095UlNkNWJqUEZRMjRKV3pMajFxanZzNWZBekhpaDRvODFvc1M2UnB5bV9GNE5TT0hCYl93N0tTNV9MSVRmTFJiamxNUTBINjZHLU5IRUd5d3pqQXJwUkJabGgzdmgtaXhvdEMzNld0ZVFVZndxV1lJTVhkb3NERnFFM1JHZ2VEeVZZRHRfc2lXak1ULThjQmtLTQ?oc=5",
       "source": "EnergyNow.com",
       "source_type": "rss",
-      "published_at": "2026-11-30T22:46:24+00:00",
-      "fetched_at": "2026-12-02T11:12:43.899808+00:00",
+      "published_at": "2026-12-15T16:09:25+00:00",
+      "fetched_at": "2026-12-16T22:42:42.178366+00:00",
       "topic": "rigcount",
       "entities": [
         "rig count",
@@ -403,17 +376,47 @@
       "confidence": 0.7
     },
     {
-      "id": "05f2b6f5daa404ec",
-      "title": "US Energy Firms Boost Rig Count to Highest Since April 2025, Baker Hughes Says",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdXdTRjBCV01GT1BvS0U3UWZ0U3hPbzVhREQtUnpkT1pXcTV0bmZPbV9UbndsMEpEc2hBS2dxb0Z1dVczUDZUWE95ZlZxSk1sblA0TllCR09Hblk4RUt3QTB4YnpPSkl3LWt1Nm9JR1czWUg5NVpGaFE1ek1UZG9sc0hwc0VlanBLREplakNmYVM2UXRkOHJKd2Y0ZUhfRmJudzhzamlQcmtUa3RQ?oc=5",
+      "id": "be53846d97346bba",
+      "title": "US Energy Firms Leave Rig Count Unchanged in Latest Week, Baker Hughes Says",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObU1rQzdSWEZCMmpOQ0gtejVyemw5XzVhalV4czJfbkZyWVhPWTM0ZXdFZXY4Nkl5VHpjSmExWTlNbVF5T3hBak1WNGVIaEpKU2dFQngzdnNaQzNnalE5UHF3am9oQ0R2TWx6azhrbHRfbVNNQzVJSkJaWEhrZl96WkZ6N2VXTEtETGo5QWd6YUNpY3BOdU43cS1ySWtqRlhidEc5Q043RlU?oc=5",
       "source": "EnergyNow.com",
       "source_type": "rss",
-      "published_at": "2026-11-25T23:00:30+00:00",
-      "fetched_at": "2026-12-02T11:12:43.900027+00:00",
+      "published_at": "2026-12-11T23:03:25+00:00",
+      "fetched_at": "2026-12-16T22:42:42.178443+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes",
         "rig count"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "3d1732236c30c31a",
+      "title": "US Energy Firms Boost Rig Count to Highest Since April 2025, Baker Hughes Says",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdXdTRjBCV01GT1BvS0U3UWZ0U3hPbzVhREQtUnpkT1pXcTV0bmZPbV9UbndsMEpEc2hBS2dxb0Z1dVczUDZUWE95ZlZxSk1sblA0TllCR09Hblk4RUt3QTB4YnpPSkl3LWt1Nm9JR1czWUg5NVpGaFE1ek1UZG9sc0hwc0VlanBLREplakNmYVM2UXRkOHJKd2Y0ZUhfRmJudzhzamlQcmtUa3RQ?oc=5",
+      "source": "EnergyNow.com",
+      "source_type": "rss",
+      "published_at": "2026-12-11T22:26:16+00:00",
+      "fetched_at": "2026-12-16T22:42:42.178501+00:00",
+      "topic": "rigcount",
+      "entities": [
+        "Baker Hughes",
+        "rig count"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "e0d0245282c86aaa",
+      "title": "U.S. Rig Count Climbs to 608 as Oil Drilling Expands Despite Crude Price Selloff",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMW8xbzV4RXp2YUx4a2NjdFlTazVJUGxiVUVZVVUxVU51bjZiSWozcWVnVGNtbDZndTN3OTJCX1lkS3I2R0o0a2JHNGhMV1Bndk1qLVZFNEllcE1hdFJGaFI4MEN1VHE5Q0xPSDU5Sl9OYWxUSkVXZnJVSUVfeTJUSmV6ckduRUt1ZXpHUjFIa2RyRzl2cWU3VzloUC1Wek1HekVfbHg2SmY1Ty0zdWJZ?oc=5",
+      "source": "EnergyNow.com",
+      "source_type": "rss",
+      "published_at": "2026-12-11T21:14:40+00:00",
+      "fetched_at": "2026-12-16T22:42:42.178464+00:00",
+      "topic": "rigcount",
+      "entities": [
+        "rig count",
+        "drilling"
       ],
       "confidence": 0.7
     }

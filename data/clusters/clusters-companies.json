@@ -1,266 +1,123 @@
 {
   "topic": "companies",
-  "generated_at": "2026-12-02T11:13:16.795198+00:00",
+  "generated_at": "2026-12-16T22:43:18.406130+00:00",
   "sources_scanned": [
     "rss"
   ],
   "total_headlines": 30,
-  "clusters_found": 27,
+  "clusters_found": 20,
   "clusters": [
     {
-      "cluster_id": "c_138283e453e156",
+      "cluster_id": "c_3c1e7647d51401",
       "topic": "companies",
-      "lead_title": "BP granted license for offshore gas exploration in Venezuela",
-      "lead_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeFRQTE52MjUxVFAwMzNQTXFURHVvUTBkS2FfbTNjU0huVXJLS2U2LTMxNW9XV2tRRjJRYmI3eWR2QVBiUHVsRXZMVkNEYTBRTzhrc1dNWTduYlpoOEozcnVMVWkxNkI0a3hfWEhoNlR2VHlOLWxXNmdIRk10M3Q1djdzZmJHaW9tbk14VGFzTURzeWFzalVMMWRETllOSjVVbk8wcXJXYWQwSUxHQ0Vrd3pINU5EVm5yYXB1bXpDeWdwaVZBRnc?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [
-        "BP"
-      ],
-      "source_count": 2,
-      "distinct_publishers": 2,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-01T22:43:09+00:00",
-      "latest_seen": "2026-12-01T23:48:31+00:00",
-      "age_hours": 11.41,
-      "score": 72.15,
-      "score_components": {
-        "source_count_points": 10,
-        "recency_points": 18.15,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "aefe9c4106c3cdbe",
-          "title": "BP granted license for offshore gas exploration in Venezuela",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeFRQTE52MjUxVFAwMzNQTXFURHVvUTBkS2FfbTNjU0huVXJLS2U2LTMxNW9XV2tRRjJRYmI3eWR2QVBiUHVsRXZMVkNEYTBRTzhrc1dNWTduYlpoOEozcnVMVWkxNkI0a3hfWEhoNlR2VHlOLWxXNmdIRk10M3Q1djdzZmJHaW9tbk14VGFzTURzeWFzalVMMWRETllOSjVVbk8wcXJXYWQwSUxHQ0Vrd3pINU5EVm5yYXB1bXpDeWdwaVZBRnc?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-12-01T23:48:31+00:00",
-          "confidence": 1.0
-        },
-        {
-          "headline_id": "828961ce066776e5",
-          "title": "BP Signs Oil Exploration License for Offshore Venezuela Field",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEp2TU5QQktOa0RkcUNsbU85VVloeV9qemQxcHFHWUphNXRfWnlnekVBek15cE1sa2E5NFFPNGwxVkNCVzBNM1dOOHVUWjFqWXh2VHhwRWhiT3pSXzJZMHJCU184YllQUGx3THlyMERqa1Njck5nS0k3dWg5cFoyOTU2b2pOdHJqSEY5VzY3WHVBb09ENWlmUkJTenM3N2VIeEcta1NBNVJoOUN6Q1lmS09n?oc=5",
-          "source": "Bloomberg.com",
-          "source_type": "rss",
-          "published_at": "2026-12-01T22:43:09+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": true,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_ae491f2ee6002a",
-      "topic": "companies",
-      "lead_title": "BP Secures Offshore Venezuela Exploration License in Plataforma Deltana Area",
-      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT1RaX0JmbmJuZFEyeDhLNnVMQ3l5V2l5WkRBcExXbVI1djByRWZWYkhnUWhOVG5SbDJMWEFTbUlZTVAtWVZlbGdvS0RWdGpleEFCVHl4RG1WMmNXdDZBXzdtcU5oMTJZeTBfdWdZdVFZc0JRdzNPdWMtQmdIT254NWVnQnUycWVtV2VwWDFESVVROVNzY284TGtqblZVQV9tamFTQnFqMTZKMVYwMlNCM2FEX2h4N19URWhyTE85QXpEcnlOb3JzZA?oc=5",
-      "lead_source": "marketscreener.com",
-      "canonical_entities": [
-        "BP"
-      ],
-      "source_count": 2,
-      "distinct_publishers": 2,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T07:46:53+00:00",
-      "latest_seen": "2026-12-02T09:40:54+00:00",
-      "age_hours": 1.54,
-      "score": 67.58,
-      "score_components": {
-        "source_count_points": 10,
-        "recency_points": 24.08,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "b3e6c731b40e153b",
-          "title": "BP Secures Offshore Venezuela Exploration License in Plataforma Deltana Area",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT1RaX0JmbmJuZFEyeDhLNnVMQ3l5V2l5WkRBcExXbVI1djByRWZWYkhnUWhOVG5SbDJMWEFTbUlZTVAtWVZlbGdvS0RWdGpleEFCVHl4RG1WMmNXdDZBXzdtcU5oMTJZeTBfdWdZdVFZc0JRdzNPdWMtQmdIT254NWVnQnUycWVtV2VwWDFESVVROVNzY284TGtqblZVQV9tamFTQnFqMTZKMVYwMlNCM2FEX2h4N19URWhyTE85QXpEcnlOb3JzZA?oc=5",
-          "source": "marketscreener.com",
-          "source_type": "rss",
-          "published_at": "2026-12-02T09:40:54+00:00",
-          "confidence": 0.65
-        },
-        {
-          "headline_id": "f9c5f11128f9a835",
-          "title": "bp secures offshore licence in Venezuela’s Plataforma Deltana",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHhyRXZLbDdNcFk2Q2JSZzgtXzRiSzFmOFRwYTVuYTlFN2dKdUlLU3lwc1ZaQVVDRjU2UV9YLVRpcXRCRG11Q29XUXBhY08yR2REUm95RnZLZlN2dnhLQmZmU2w3cWI4S1o2X0N2bG9uRUJ0VlhrcHBvU3JXUWlBUmRoWjlhV2Nh?oc=5",
-          "source": "Offshore Technology",
-          "source_type": "rss",
-          "published_at": "2026-12-02T07:46:53+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": true,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_71911056b7e7e5",
-      "topic": "companies",
-      "lead_title": "bp Secures New Offshore Venezuela Licence, Expands Deltana Push",
-      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGlScjJqOWtzZW8tYXNLY2R5S0NwMGxjdkt4azU3d050ZjcwWGN2SXJGVnZqbXpnQjBtaUYweXM4YVBwdlc3R3NWYjFIQnFtb0E2R29aZC02blUya1QzV2dZdlZqeW5PaWRtWkRqUDJza0JvZ0NFOW1WSU53eGRMNGVVbnFWbDhLZ0R3eHBjZWRDSkFOeWtpYkJCNlBwa1c4MzlVaEZJaTk2Q29I?oc=5",
-      "lead_source": "ChemAnalyst",
-      "canonical_entities": [
-        "BP"
-      ],
-      "source_count": 2,
-      "distinct_publishers": 2,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:33:27+00:00",
-      "latest_seen": "2026-12-02T08:39:02+00:00",
-      "age_hours": 2.57,
-      "score": 66.96,
-      "score_components": {
-        "source_count_points": 10,
-        "recency_points": 23.46,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "32bc616eba3ab389",
-          "title": "bp Secures New Offshore Venezuela Licence, Expands Deltana Push",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGlScjJqOWtzZW8tYXNLY2R5S0NwMGxjdkt4azU3d050ZjcwWGN2SXJGVnZqbXpnQjBtaUYweXM4YVBwdlc3R3NWYjFIQnFtb0E2R29aZC02blUya1QzV2dZdlZqeW5PaWRtWkRqUDJza0JvZ0NFOW1WSU53eGRMNGVVbnFWbDhLZ0R3eHBjZWRDSkFOeWtpYkJCNlBwa1c4MzlVaEZJaTk2Q29I?oc=5",
-          "source": "ChemAnalyst",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:39:02+00:00",
-          "confidence": 0.65
-        },
-        {
-          "headline_id": "1806ace062738309",
-          "title": "bp Secures Exploration and Production Licence for Offshore Venezuela Block",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTEpTYzhiamU3cnJSaXIza0RueEJJUk1GdEozYWhpNkJPTmsyQk9VR1hNYmQ2TWFvMjJhck9XdEE3QVRnYzBkcXE1ZkJfZjFOU0l2NklDX21PdXQzWm9JeDJUTmNOV0E2WmIwazdvTVpxRXNuRDVGc1BKVm9pWGdJQm1Nc2cyQ3RTWWFnWWZDclJqdmhwMGJtY3ZySnJCR1FtelFvWmh4YTM?oc=5",
-          "source": "Egypt Oil & Gas",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:33:27+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": true,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_8e12b504f08884",
-      "topic": "companies",
-      "lead_title": "ExxonMobil forecasts higher output in 2027",
-      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3Bkd2s4Vy0ySjA0VmhLU1EzeDhkZXVadm5oQzE5VVdKbzJmZno2cURfRktGdHdpS09qdWRhS3pyelZqV19zQlp4OFNrUjlZQzdPa3RPbWZ5QVVOWnJ5YVgyWTF1ZkRCcC1wQjRwRlJSTS12a1BfZm9EcXJtazR6Y25HU2Fsc1hIcUYteVdfdm5QanJiMUE?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [
-        "Exxon"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-01T23:25:00+00:00",
-      "latest_seen": "2026-12-01T23:25:00+00:00",
-      "age_hours": 11.8,
-      "score": 66.92,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 17.92,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "73cf9e37e037c48f",
-          "title": "ExxonMobil forecasts higher output in 2027",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3Bkd2s4Vy0ySjA0VmhLU1EzeDhkZXVadm5oQzE5VVdKbzJmZno2cURfRktGdHdpS09qdWRhS3pyelZqV19zQlp4OFNrUjlZQzdPa3RPbWZ5QVVOWnJ5YVgyWTF1ZkRCcC1wQjRwRlJSTS12a1BfZm9EcXJtazR6Y25HU2Fsc1hIcUYteVdfdm5QanJiMUE?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-12-01T23:25:00+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_ae96720596d608",
-      "topic": "companies",
-      "lead_title": "BP Unlocks New Offshore Energy Opportunity in Venezuela",
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYTRKNzdaUFdqQlpoSkI1aU8wV05ka1RRR0hIc1Bpb2dLbzlZdGlGR2R5el9XRllmX1lCcGdxTFRuX2ZTR0RnSERHOFlZaENWdnUzaEdKakRXUDJmbXlEdEg2bjFyTUxmZjVMRkR1S3hSWTNLS2lneTZueE5CaHIyWUUyV0h6ay1jRFZQMnMwMm9RQmUxS3BjUUtraXRUbTlqeXJKLWVueFhvQm83Ym1Wc214UQ?oc=5",
+      "lead_title": "How ExxonMobil Holdings Stacks Up Against Chevron, TotalEnergies, And The Rest Of The Oil, Gas & Consumab",
+      "lead_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZlRfY2prUVZEYTZpQksySkZwMTl0a1NNNC1WczJFLW5EYUNtWlVmdFFaYm1MVzQ5WTJGbU0zUVNVTm5aN0RIaURwdWxJR1kxcXNfTmp1bDNnNUhEWW1NMFM2OTRPVzh1d0hxVktqdGJRTnN0MWVTNHR1OWllc3paVDNwM1VOTmZRTF9NTmtkQVU0YkRzSXpFNk93VnRVSW44SzRnZ2N5X3l5eTI5a1VKVEROMVAxNWxZR0Yyck15QkMwWnlUaXItaGVpdUhnZXNDa0YyY3Jwd0ZzM2c0UU5iRGpGWXp2QVg0U0l6Vk42TF85Zw?oc=5",
       "lead_source": "Benzinga",
       "canonical_entities": [
-        "BP"
+        "BP",
+        "Chevron",
+        "Exxon",
+        "TotalEnergies"
       ],
-      "source_count": 1,
-      "distinct_publishers": 1,
+      "source_count": 6,
+      "distinct_publishers": 6,
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T10:54:20+00:00",
-      "latest_seen": "2026-12-02T10:54:20+00:00",
-      "age_hours": 0.32,
-      "score": 63.31,
+      "earliest_seen": "2026-12-16T13:54:07+00:00",
+      "latest_seen": "2026-12-16T16:27:05+00:00",
+      "age_hours": 6.27,
+      "score": 88.74,
       "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.81,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
+        "source_count_points": 20,
+        "recency_points": 21.24,
+        "source_quality_points": 21.5,
+        "entity_relevance_points": 16,
         "materiality_points": 10.0
       },
       "novelty": "new",
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "a254a6e47666407d",
-          "title": "BP Unlocks New Offshore Energy Opportunity in Venezuela",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYTRKNzdaUFdqQlpoSkI1aU8wV05ka1RRR0hIc1Bpb2dLbzlZdGlGR2R5el9XRllmX1lCcGdxTFRuX2ZTR0RnSERHOFlZaENWdnUzaEdKakRXUDJmbXlEdEg2bjFyTUxmZjVMRkR1S3hSWTNLS2lneTZueE5CaHIyWUUyV0h6ay1jRFZQMnMwMm9RQmUxS3BjUUtraXRUbTlqeXJKLWVueFhvQm83Ym1Wc214UQ?oc=5",
+          "headline_id": "7cc4c4d220c5d9bc",
+          "title": "How ExxonMobil Holdings Stacks Up Against Chevron, TotalEnergies, And The Rest Of The Oil, Gas & Consumab",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZlRfY2prUVZEYTZpQksySkZwMTl0a1NNNC1WczJFLW5EYUNtWlVmdFFaYm1MVzQ5WTJGbU0zUVNVTm5aN0RIaURwdWxJR1kxcXNfTmp1bDNnNUhEWW1NMFM2OTRPVzh1d0hxVktqdGJRTnN0MWVTNHR1OWllc3paVDNwM1VOTmZRTF9NTmtkQVU0YkRzSXpFNk93VnRVSW44SzRnZ2N5X3l5eTI5a1VKVEROMVAxNWxZR0Yyck15QkMwWnlUaXItaGVpdUhnZXNDa0YyY3Jwd0ZzM2c0UU5iRGpGWXp2QVg0U0l6Vk42TF85Zw?oc=5",
           "source": "Benzinga",
           "source_type": "rss",
-          "published_at": "2026-12-02T10:54:20+00:00",
-          "confidence": 0.65
+          "published_at": "2026-12-16T14:30:25+00:00",
+          "confidence": 0.75
+        },
+        {
+          "headline_id": "1006f66685dc5d5d",
+          "title": "Iraq signs nearly 2M bpd oil development deals with ExxonMobil, Chevron",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnZtU3NEM3RqMVhiQ3VCYW5vbTJucExSSHpEdjNiXzVkZktUWThLaXJ4RFVVUXhpdW9EZ2F4bVEyYzFKSFNqS0FkWWQ2WVIycGtZMHAzVWI3UEFaMmVFYWNsRlE3R1JNQ011aDhrZjJrVkREaXZSanZacC1Kd05wc2VZUE1iclpzM3VKSUdCek5qMTdNS0dJbzRpWjV4a3BSeWprTzYtZlhhQmtuYXp4cWNaTTd5QmM?oc=5",
+          "source": "Türkiye Today",
+          "source_type": "rss",
+          "published_at": "2026-12-16T13:54:07+00:00",
+          "confidence": 0.75
+        },
+        {
+          "headline_id": "02a70f065ff57ce3",
+          "title": "Iraq signs agreements with Chevron and ExxonMobil to advance major oilfield projects",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2pJNDZiLWU1R3JBZEt4em1ZdGwwdWJLY1F1RDVsYlNCWlVzWE43SFJ3Q0RXcnhycmpaQm9YRW9KellMaE9JdU13VlNPc3p2amhnaTdveEpxOVRoLUxkeGRtS3lQSTJwcVBaVHdzVXZhemNjMjd1anNvWmg4bE9MMHVsOHhzb1FkdjlNLTJsTFBFNThwOTJ1ekVJMVhWMXFDdExVaHd2Q1VJdENjby1oay1XTk1fTGtXNy1Qa3dITGZ3dw?oc=5",
+          "source": "Arab News",
+          "source_type": "rss",
+          "published_at": "2026-12-16T16:27:05+00:00",
+          "confidence": 0.7
+        },
+        {
+          "headline_id": "9a73611fe514c575",
+          "title": "Iraq signs deals with Chevron, ExxonMobil to develop oil resources",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYWJfNWJKX3NOMjh2OWU3STVpU1B3LUxkVGtaN1RIcmNNTi14Tl9zSkgyWkFHOGVkS19mU1J4U1V6OW1FMC1zMndHTkJnWHhoVE9BZFpLQ1VWdTdBY1pZbHV0OUxLOUF3bG9TSTdxWktoMzF3cG1kLWREQlgwVFcydG9RNDdJNExDNHkzSHNCRWRjcEUyRkFBNHFaLUFUUQ?oc=5",
+          "source": "IraqiNews",
+          "source_type": "rss",
+          "published_at": "2026-12-16T16:08:53+00:00",
+          "confidence": 0.7
+        },
+        {
+          "headline_id": "65a2e20247e9dcde",
+          "title": "Iraq Signs Preliminary Oilfield Development Agreements with ExxonMobil, Chevron",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDRHQUJJQ2JRZmVld015aFZkc3Znc0gzbTQwY2Y3WG5Ud2FZSW1fckE0YTlJSVhZS0hsTkpueTBqTlFxSlZwajR4eUNzS0t5bTdJZlZjSTFONHJ1WVZWTzVPRkxPYVVVcWVuU3FIQnR6U2xUMHp4Z3haS3cteGltcVdYNXd0V2Vvbk5PMWt4anNqUXFzS1B5ZEZuQUJFSTZ0MGg1emlqR1p2aG0xcUE?oc=5",
+          "source": "Egypt Oil & Gas",
+          "source_type": "rss",
+          "published_at": "2026-12-16T15:53:37+00:00",
+          "confidence": 0.7
+        },
+        {
+          "headline_id": "b6accecf46c10a36",
+          "title": "Iraq signs agreements with Chevron and ExxonMobil to develop major oilfields",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQXzFWUndES2h6dVo5YjU3WGFlNnBVRXUwZHUzT0czUkY1cWxEeTdzUWxDUkhaZXM3UmNVN002TWRkRHNJT2Q2bjZRU3BtQVB0ZWpyVEVacnZ3ZWwwQXRqbEZUMWJYSnozOHN4MkhQTTRoQUxXWEdGRjFEbWxOSEYwN3hpUEJXOHQ5RHZnQ0doZW1UejNZNzhPUnQ4Z2pyTWg4T3VuRUxOb09fS0QxWVk1SFhQcTJaQktZRXVCN3VGd3BZeVBRUGZXbzl3?oc=5",
+          "source": "The National",
+          "source_type": "rss",
+          "published_at": "2026-12-16T15:29:41+00:00",
+          "confidence": 0.7
         }
       ],
-      "top_tier": false,
+      "top_tier": true,
       "low_priority": false
     },
     {
-      "cluster_id": "c_173dc05689c234",
+      "cluster_id": "c_097eaaff106aa5",
       "topic": "companies",
-      "lead_title": "Three-dimensional boundary integral formula characterizes concentric spherical delta-shell Schrödinger operators",
-      "lead_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRGFvUEdSQ1l2QzRKbHlsNjIxWjVnMzZaenJiNmZhLWM5WjR6VzFFaDRVRXJ0VGdDckkxZEFZNWg0a2JsQTJ6NDFSUUNBMnlabTlBNF9RMmk5eDEtYjVxUWJjNndJZUNUeGpqa1MyWTc0WHlRSnhqVGYtWFZjR05idkh1LUV5aVdlSzk5XzVVc3Z3SnlTSkNIb0lXTFZzY2dDQTA2cnJicTAxclVLNGdfb1BBdzZCcDhCQkhuTEE0N3pZX0FjV2RhMUdXQlVYdkd1R2dz?oc=5",
-      "lead_source": "Bioengineer.org",
+      "lead_title": "Chevron wins Texas regulator permit approval for data center power plant",
+      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
+      "lead_source": "Reuters",
       "canonical_entities": [
-        "Shell"
+        "Chevron"
       ],
-      "source_count": 1,
-      "distinct_publishers": 1,
+      "source_count": 3,
+      "distinct_publishers": 3,
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T10:44:31+00:00",
-      "latest_seen": "2026-12-02T10:44:31+00:00",
-      "age_hours": 0.48,
-      "score": 63.21,
+      "earliest_seen": "2026-12-16T19:33:49+00:00",
+      "latest_seen": "2026-12-16T20:57:46+00:00",
+      "age_hours": 1.76,
+      "score": 79.44,
       "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.71,
-        "source_quality_points": 19.5,
+        "source_count_points": 15,
+        "recency_points": 23.94,
+        "source_quality_points": 26.5,
         "entity_relevance_points": 4,
         "materiality_points": 10.0
       },
@@ -268,393 +125,42 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "231603fe84dfc015",
-          "title": "Three-dimensional boundary integral formula characterizes concentric spherical delta-shell Schrödinger operators",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRGFvUEdSQ1l2QzRKbHlsNjIxWjVnMzZaenJiNmZhLWM5WjR6VzFFaDRVRXJ0VGdDckkxZEFZNWg0a2JsQTJ6NDFSUUNBMnlabTlBNF9RMmk5eDEtYjVxUWJjNndJZUNUeGpqa1MyWTc0WHlRSnhqVGYtWFZjR05idkh1LUV5aVdlSzk5XzVVc3Z3SnlTSkNIb0lXTFZzY2dDQTA2cnJicTAxclVLNGdfb1BBdzZCcDhCQkhuTEE0N3pZX0FjV2RhMUdXQlVYdkd1R2dz?oc=5",
-          "source": "Bioengineer.org",
+          "headline_id": "ff011d11eea1f7c5",
+          "title": "Chevron wins Texas regulator permit approval for data center power plant",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
+          "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-12-02T10:44:31+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_cace75a01a9338",
-      "topic": "companies",
-      "lead_title": "Aramco-backed MidOcean Spends Almost $3 Bln in Santos Share Buying",
-      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeE5LSEl5NktkUGpWX1JWY2JTOTU0ak5LSzJHYklUTVdBQUZ6SThidWxvbE4tYnVxS3R1eXZiSllqSmctQjlWdnByNGw5S0FGczVEZXQtcXo0dnhZYjhzTkQ5TEo3VU1meHF2MjhKb2F6c1RpNUhaUklXcFJzR1lHTXY1WkhDUVdtYUR1TFF4TkdDOHpMNF92OWhmUlFqektsVjQ5alVOT0NRQQ?oc=5",
-      "lead_source": "ASHARQ AL-AWSAT English",
-      "canonical_entities": [
-        "Aramco"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T10:15:41+00:00",
-      "latest_seen": "2026-12-02T10:15:41+00:00",
-      "age_hours": 0.96,
-      "score": 62.92,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.42,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
+          "published_at": "2026-12-16T20:57:46+00:00",
+          "confidence": 1.0
+        },
         {
-          "headline_id": "42704a2a52d9b578",
-          "title": "Aramco-backed MidOcean Spends Almost $3 Bln in Santos Share Buying",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeE5LSEl5NktkUGpWX1JWY2JTOTU0ak5LSzJHYklUTVdBQUZ6SThidWxvbE4tYnVxS3R1eXZiSllqSmctQjlWdnByNGw5S0FGczVEZXQtcXo0dnhZYjhzTkQ5TEo3VU1meHF2MjhKb2F6c1RpNUhaUklXcFJzR1lHTXY1WkhDUVdtYUR1TFF4TkdDOHpMNF92OWhmUlFqektsVjQ5alVOT0NRQQ?oc=5",
-          "source": "ASHARQ AL-AWSAT English",
+          "headline_id": "0a47adb38bf15d61",
+          "title": "Texas Approves Chevron Power Plant for Microsoft Data Center",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
+          "source": "Bloomberg",
           "source_type": "rss",
-          "published_at": "2026-12-02T10:15:41+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_933cefd3cef5b5",
-      "topic": "companies",
-      "lead_title": "BP wins second Venezuela offshore licence",
-      "lead_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWM3SEdTS2g4cUFUNjdTODgwa1ZSbXVScllRRzhIWGNGOE95bkwxRDhVdkxMQ2JLd2RFVFoyR1hvS01Xd0k5UzQwWHZ6TGgtTk1xUk05OXhaQ0VMeW0zNGNLSnJBdjJISG1MMTJpU2V5d1dzaTNza0hoUVEzNEo1QmFPdGt5WWpGWktDUg?oc=5",
-      "lead_source": "Quantum Commodity Intelligence",
-      "canonical_entities": [
-        "BP"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T10:11:05+00:00",
-      "latest_seen": "2026-12-02T10:11:05+00:00",
-      "age_hours": 1.04,
-      "score": 62.88,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.38,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
+          "published_at": "2026-12-16T19:33:49+00:00",
+          "confidence": 1.0
+        },
         {
-          "headline_id": "18f5276fd95b3f20",
-          "title": "BP wins second Venezuela offshore licence",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWM3SEdTS2g4cUFUNjdTODgwa1ZSbXVScllRRzhIWGNGOE95bkwxRDhVdkxMQ2JLd2RFVFoyR1hvS01Xd0k5UzQwWHZ6TGgtTk1xUk05OXhaQ0VMeW0zNGNLSnJBdjJISG1MMTJpU2V5d1dzaTNza0hoUVEzNEo1QmFPdGt5WWpGWktDUg?oc=5",
-          "source": "Quantum Commodity Intelligence",
+          "headline_id": "db674706598676ee",
+          "title": "Chevron secures Texas regulatory approval for data center power plant",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWZuM2hiUm1hTmxaRjZIWWcyUm1wMThxNGE1MjVrRVVtME1EUUtRNTd6T2lUbXdkWVNMTk5RdVBSbFpub1NPUkFlX0lxeS1TbDRuajgtcjdJWkRZU2M5b2hiYVpfVU4zSTBCX1RuNE9DZ1ByYWlMX3dkd0JmUmFNckpndVJPbG1GeWFTMXhkV3ozcTZMbXJqckExdkJCVDdM?oc=5",
+          "source": "Oil & Gas 360",
           "source_type": "rss",
-          "published_at": "2026-12-02T10:11:05+00:00",
+          "published_at": "2026-12-16T20:56:13+00:00",
           "confidence": 0.65
         }
       ],
-      "top_tier": false,
+      "top_tier": true,
       "low_priority": false
     },
     {
-      "cluster_id": "c_dc2f688a5fb07a",
+      "cluster_id": "c_7fb17ae342991a",
       "topic": "companies",
-      "lead_title": "Shell (LSE:SHEL) Stock May Be Undervalued After Bay Du Nord Approval",
-      "lead_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVhUSk1PbWtQa0lCV1FLMUgxNkNvOVhYSGdpVmhUeUN5UXZDbnZ0d2pEelMxZUhMRkh5cTBjRmM0TkJfa3ZrRTc0eG1FdmUzbzhFMnFpR1Nmc1BIT0Z1QkJsRW9aVDZqNlA5QWJJYTQ5QTBLTEI2aVJZN0hQMU5EVEdMTVRtcUdi?oc=5",
-      "lead_source": "Yahoo Finance",
-      "canonical_entities": [
-        "Shell"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T10:09:48+00:00",
-      "latest_seen": "2026-12-02T10:09:48+00:00",
-      "age_hours": 1.06,
-      "score": 62.87,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.37,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "1456612ad0086f23",
-          "title": "Shell (LSE:SHEL) Stock May Be Undervalued After Bay Du Nord Approval",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVhUSk1PbWtQa0lCV1FLMUgxNkNvOVhYSGdpVmhUeUN5UXZDbnZ0d2pEelMxZUhMRkh5cTBjRmM0TkJfa3ZrRTc0eG1FdmUzbzhFMnFpR1Nmc1BIT0Z1QkJsRW9aVDZqNlA5QWJJYTQ5QTBLTEI2aVJZN0hQMU5EVEdMTVRtcUdi?oc=5",
-          "source": "Yahoo Finance",
-          "source_type": "rss",
-          "published_at": "2026-12-02T10:09:48+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_911d25fd76cd90",
-      "topic": "companies",
-      "lead_title": "Saudis Down 11 Eastern Province Drones, Silent On Aramco",
-      "lead_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tT0hyei1PcTgzVmJweFFwbmhtN1JmMG54d2FDWDk0ekNGUi11TDZlNG16Mi1UZ3pnMmFtcnQyZU1maWwxdlhSWDRwa21Zalc0SU1ZcWNMczFEWW10RVc4RG93aw?oc=5",
-      "lead_source": "https://houseofsaud.com/",
-      "canonical_entities": [
-        "Aramco"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T10:04:00+00:00",
-      "latest_seen": "2026-12-02T10:04:00+00:00",
-      "age_hours": 1.15,
-      "score": 62.81,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.31,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "f4822eeb4c31f85b",
-          "title": "Saudis Down 11 Eastern Province Drones, Silent On Aramco",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tT0hyei1PcTgzVmJweFFwbmhtN1JmMG54d2FDWDk0ekNGUi11TDZlNG16Mi1UZ3pnMmFtcnQyZU1maWwxdlhSWDRwa21Zalc0SU1ZcWNMczFEWW10RVc4RG93aw?oc=5",
-          "source": "https://houseofsaud.com/",
-          "source_type": "rss",
-          "published_at": "2026-12-02T10:04:00+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_527d18fea854ff",
-      "topic": "companies",
-      "lead_title": "Why is ExxonMobil stock climbing today?",
-      "lead_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1NTXzJjajBqZXNNekhyVDdmWU84dmZYSVNDVmhNUXFqNmRqTE1oNnR4VGU1RVpXNmdlSXB2MGllSVJSNU1PLXB0YjJuVUhhNnNDUlRQMVVUZHZoMUU3MjQ0Q2ZRbFQ2ZE5JOC1XQm55a2loSm9YMENwVV9TNThrcjlYNHJLSmx1V0w4QTFnR2N3TmtLVE1wV1FaWkJmX2pVclE?oc=5",
-      "lead_source": "Investing.com",
-      "canonical_entities": [
-        "Exxon"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T09:14:23+00:00",
-      "latest_seen": "2026-12-02T09:14:23+00:00",
-      "age_hours": 1.98,
-      "score": 62.31,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.81,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "f3d9675db955a10d",
-          "title": "Why is ExxonMobil stock climbing today?",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1NTXzJjajBqZXNNekhyVDdmWU84dmZYSVNDVmhNUXFqNmRqTE1oNnR4VGU1RVpXNmdlSXB2MGllSVJSNU1PLXB0YjJuVUhhNnNDUlRQMVVUZHZoMUU3MjQ0Q2ZRbFQ2ZE5JOC1XQm55a2loSm9YMENwVV9TNThrcjlYNHJLSmx1V0w4QTFnR2N3TmtLVE1wV1FaWkJmX2pVclE?oc=5",
-          "source": "Investing.com",
-          "source_type": "rss",
-          "published_at": "2026-12-02T09:14:23+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_7013898f4b1074",
-      "topic": "companies",
-      "lead_title": "ExxonMobil Issues 2027 Oil Production Outlook",
-      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUY0M3UyamZUQnNSbExvYWJhME1KLTFhR29Hd195Tzh2RXRVOFdabDlTM3czRHE2OEJBWXFha1ZWUE1lNVNIbGVNNWxGOEZId2Z5U1FMQktEMTUyZHMwMVRWaHFVZVQtZFBQdUxRVHhJMkhBSU9vMDFEQm9kMDRTejRSa19PZzRLR0xmTXZYV3ZMTUtkSnZEZjlfMU5xblE?oc=5",
-      "lead_source": "marketscreener.com",
-      "canonical_entities": [
-        "Exxon"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T09:14:11+00:00",
-      "latest_seen": "2026-12-02T09:14:11+00:00",
-      "age_hours": 1.98,
-      "score": 62.31,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.81,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "bcd12eff0e97f3cc",
-          "title": "ExxonMobil Issues 2027 Oil Production Outlook",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUY0M3UyamZUQnNSbExvYWJhME1KLTFhR29Hd195Tzh2RXRVOFdabDlTM3czRHE2OEJBWXFha1ZWUE1lNVNIbGVNNWxGOEZId2Z5U1FMQktEMTUyZHMwMVRWaHFVZVQtZFBQdUxRVHhJMkhBSU9vMDFEQm9kMDRTejRSa19PZzRLR0xmTXZYV3ZMTUtkSnZEZjlfMU5xblE?oc=5",
-          "source": "marketscreener.com",
-          "source_type": "rss",
-          "published_at": "2026-12-02T09:14:11+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_c0f1e08807c8ff",
-      "topic": "companies",
-      "lead_title": "Hunting methane: how Shell is cutting emissions in the Gulf of America",
-      "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdWpTeXoxTzI0THNxY2lfeFFJRS1aRWRIS1ZqV3ljQTNtMVNSVTFPaTZrYVdPMnNGUlNVWll0RWg5ZE1aV1pxLVVfQ0tLdl9LZFJRU2JheEFQR0lma21QT3lvdy13SF9iQ2J4dm1SUThlZmdsNjJ4ZFo3SlhjdHpvblM3Ym1kUVRPcnlWZXdjMUswMk9zal9iQVN4am1rb3lJ?oc=5",
-      "lead_source": "Shell Global",
-      "canonical_entities": [
-        "Shell"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:52:17+00:00",
-      "latest_seen": "2026-12-02T08:52:17+00:00",
-      "age_hours": 2.35,
-      "score": 62.09,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.59,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "0a81951609145f3c",
-          "title": "Hunting methane: how Shell is cutting emissions in the Gulf of America",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdWpTeXoxTzI0THNxY2lfeFFJRS1aRWRIS1ZqV3ljQTNtMVNSVTFPaTZrYVdPMnNGUlNVWll0RWg5ZE1aV1pxLVVfQ0tLdl9LZFJRU2JheEFQR0lma21QT3lvdy13SF9iQ2J4dm1SUThlZmdsNjJ4ZFo3SlhjdHpvblM3Ym1kUVRPcnlWZXdjMUswMk9zal9iQVN4am1rb3lJ?oc=5",
-          "source": "Shell Global",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:52:17+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_f217b87657b7f1",
-      "topic": "companies",
-      "lead_title": "Group Five Pipe Signs $97 Million Aramco Spiral-Welded Pipe Contract",
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb2kta1VzemQwUlR5VGpOaXlDcElZUzVvRWg2OGNGcGNISzluaFhfQXlSQ1BRODVLMklTQ2I3NHVfUUlpZkFoZEU4NXZDMi15MHVGWUxKbXc1d2V3dW9ka2VCTTJmN25yODQ1SElpNmJuVVI5U09qLVNOcFJfZFlrZHBqVmJ1SU5fbDQ5a3RZU1Vwbk0xeHB1Z251Zk5COHNxanlaQnFKMXBkUGc5RTQwNXI2a1E2dVpl?oc=5",
-      "lead_source": "SaudiGulf Projects",
-      "canonical_entities": [
-        "Aramco"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:35:05+00:00",
-      "latest_seen": "2026-12-02T08:35:05+00:00",
-      "age_hours": 2.64,
-      "score": 61.92,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.42,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "51106673b29f12c2",
-          "title": "Group Five Pipe Signs $97 Million Aramco Spiral-Welded Pipe Contract",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb2kta1VzemQwUlR5VGpOaXlDcElZUzVvRWg2OGNGcGNISzluaFhfQXlSQ1BRODVLMklTQ2I3NHVfUUlpZkFoZEU4NXZDMi15MHVGWUxKbXc1d2V3dW9ka2VCTTJmN25yODQ1SElpNmJuVVI5U09qLVNOcFJfZFlrZHBqVmJ1SU5fbDQ5a3RZU1Vwbk0xeHB1Z251Zk5COHNxanlaQnFKMXBkUGc5RTQwNXI2a1E2dVpl?oc=5",
-          "source": "SaudiGulf Projects",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:35:05+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_e1b4b4f6461a44",
-      "topic": "companies",
-      "lead_title": "ExxonMobil plans 10% production jump in 2027, to highest in at least 50 years",
-      "lead_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcS1YbXRjandkdWhjNkJkQWVjYzNLcVVYcTQydXlNNUFERGE3T2x3SG9zUHU1RXBIMFlsUklhRUtvWEdXXzQ0NUJMTkI4V1BIcVhJTjU2UHJ5T0xjNjlZVTVRWDhWa1g0VUNtSk5qbjc2WV9LZjhndFFoM3liNmJqbHFyVFczWndqWXdyaGpHSlFnejlQTE5TcVVWWUtxSzFNWDJXMThwdjk3V1U4bVJDc1l3SmpyRUVYZjRzUzRhNm9la3l5MzFROTBMZ3I?oc=5",
-      "lead_source": "Investing.com",
-      "canonical_entities": [
-        "Exxon"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:22:05+00:00",
-      "latest_seen": "2026-12-02T08:22:05+00:00",
-      "age_hours": 2.85,
-      "score": 61.79,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.29,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "e8bdaa0b04f679f5",
-          "title": "ExxonMobil plans 10% production jump in 2027, to highest in at least 50 years",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcS1YbXRjandkdWhjNkJkQWVjYzNLcVVYcTQydXlNNUFERGE3T2x3SG9zUHU1RXBIMFlsUklhRUtvWEdXXzQ0NUJMTkI4V1BIcVhJTjU2UHJ5T0xjNjlZVTVRWDhWa1g0VUNtSk5qbjc2WV9LZjhndFFoM3liNmJqbHFyVFczWndqWXdyaGpHSlFnejlQTE5TcVVWWUtxSzFNWDJXMThwdjk3V1U4bVJDc1l3SmpyRUVYZjRzUzRhNm9la3l5MzFROTBMZ3I?oc=5",
-          "source": "Investing.com",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:22:05+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_693bc0b511e6fb",
-      "topic": "companies",
-      "lead_title": "The Zacks Analyst Blog Highlights Chevron, Lam Research, BlackRock and Utah Medical",
-      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkhJNkZpclpVNGlRdXRIUWRFSWk4WE1mLUdVWllZWGZ0T1NhMDhab3NiZjFFNGNuSmRIeEJHV3VYZkktODdjM3hqdlBSRDNpa282LWhldVNVc2FPak5oSld1LS10Qm5JS2pUY0t1Z0syMXQ1a3djTG8wMlVJMEt0S2xHLUpTRDhueTFFYjg5dGkyaGhCbXBSLVBzYm5OZmdwR0YybA?oc=5",
-      "lead_source": "Yahoo Finance",
+      "lead_title": "Chevron Advances Talks With Iraq Oil Companies on Field Projects",
+      "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWHdJRDE2WUFac2VhbklNNVFfd0hfd1FkcnVmSmhOeExYQ3U0YUk3Vl9JN0t0U2lSMlFDX0czaFV5djBleEJKYWRUUWtXUmhhNkRKaXkxMGhoRE1pM05WekRZMVlTNm4yV0hJOEx6SzhUZkMxVl83UmhRMGVtTjZIR0FNZUhPMXhYUWx1Vl9hYTVpM3RRd0wxNzFPTElzZTJLSlJKa3RzVWNEVThaMEM4VTdGektsZw?oc=5",
+      "lead_source": "Bloomberg",
       "canonical_entities": [
         "Chevron"
       ],
@@ -663,14 +169,14 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T08:21:00+00:00",
-      "latest_seen": "2026-12-02T08:21:00+00:00",
-      "age_hours": 2.87,
-      "score": 61.78,
+      "earliest_seen": "2026-12-16T14:34:59+00:00",
+      "latest_seen": "2026-12-16T14:34:59+00:00",
+      "age_hours": 8.14,
+      "score": 69.12,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 23.28,
-        "source_quality_points": 19.5,
+        "recency_points": 20.12,
+        "source_quality_points": 30.0,
         "entity_relevance_points": 4,
         "materiality_points": 10.0
       },
@@ -678,204 +184,40 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "9513ba595069103a",
-          "title": "The Zacks Analyst Blog Highlights Chevron, Lam Research, BlackRock and Utah Medical",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkhJNkZpclpVNGlRdXRIUWRFSWk4WE1mLUdVWllZWGZ0T1NhMDhab3NiZjFFNGNuSmRIeEJHV3VYZkktODdjM3hqdlBSRDNpa282LWhldVNVc2FPak5oSld1LS10Qm5JS2pUY0t1Z0syMXQ1a3djTG8wMlVJMEt0S2xHLUpTRDhueTFFYjg5dGkyaGhCbXBSLVBzYm5OZmdwR0YybA?oc=5",
-          "source": "Yahoo Finance",
+          "headline_id": "23877a387c5a87d3",
+          "title": "Chevron Advances Talks With Iraq Oil Companies on Field Projects",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWHdJRDE2WUFac2VhbklNNVFfd0hfd1FkcnVmSmhOeExYQ3U0YUk3Vl9JN0t0U2lSMlFDX0czaFV5djBleEJKYWRUUWtXUmhhNkRKaXkxMGhoRE1pM05WekRZMVlTNm4yV0hJOEx6SzhUZkMxVl83UmhRMGVtTjZIR0FNZUhPMXhYUWx1Vl9hYTVpM3RRd0wxNzFPTElzZTJLSlJKa3RzVWNEVThaMEM4VTdGektsZw?oc=5",
+          "source": "Bloomberg",
           "source_type": "rss",
-          "published_at": "2026-12-02T08:21:00+00:00",
-          "confidence": 0.65
+          "published_at": "2026-12-16T14:34:59+00:00",
+          "confidence": 1.0
         }
       ],
-      "top_tier": false,
+      "top_tier": true,
       "low_priority": false
     },
     {
-      "cluster_id": "c_cfa5e2f003a6a9",
+      "cluster_id": "c_96aa0c504558e4",
       "topic": "companies",
-      "lead_title": "ExxonMobil Plans $30 Bn in Capital Spending in 2027",
-      "lead_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVpSWVFTeWY3MnFza2RQNzlYanRra1lKTnhKemJIYjRUUGJSakptZ3dsdUZTZGI2ckpQVm5MQVZpYVFhbi1yV19OZ2FDYmU2N2dGN1hrTTJlZmlHYWo2aDhfUkJIWW54a1gtSk9QRUtOeE1JWWlEbE1JYnhXb1A0OTNNbFozNzFW?oc=5",
-      "lead_source": "Egypt Oil & Gas",
+      "lead_title": "US Envoy Barrack lauds Iraqi PM Zaidi on deal with Chevron, ExxonMobil",
+      "lead_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43NGVwVjBhVHVqNklYUVBwV1UwMzcydHZtZGtjM21Qcmk4WGxGSlNDSVB2NnE1N1JpSVBKVnh3TnBidGRURWJNS1A4aw?oc=5",
+      "lead_source": "The New Region",
       "canonical_entities": [
+        "Chevron",
         "Exxon"
       ],
-      "source_count": 1,
-      "distinct_publishers": 1,
+      "source_count": 2,
+      "distinct_publishers": 2,
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T08:14:20+00:00",
-      "latest_seen": "2026-12-02T08:14:20+00:00",
-      "age_hours": 2.98,
-      "score": 61.71,
+      "earliest_seen": "2026-12-16T12:07:02+00:00",
+      "latest_seen": "2026-12-16T12:37:52+00:00",
+      "age_hours": 10.09,
+      "score": 67.95,
       "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.21,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "6ed01aa1478a9db0",
-          "title": "ExxonMobil Plans $30 Bn in Capital Spending in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVpSWVFTeWY3MnFza2RQNzlYanRra1lKTnhKemJIYjRUUGJSakptZ3dsdUZTZGI2ckpQVm5MQVZpYVFhbi1yV19OZ2FDYmU2N2dGN1hrTTJlZmlHYWo2aDhfUkJIWW54a1gtSk9QRUtOeE1JWWlEbE1JYnhXb1A0OTNNbFozNzFW?oc=5",
-          "source": "Egypt Oil & Gas",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:14:20+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_56e4bb97aab302",
-      "topic": "companies",
-      "lead_title": "Key facts: ExxonMobil Sets 2027 Output Target; Guyana, Iraq Plans",
-      "lead_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzlhX2hqejhIQVQwMktsbEgwWVV1QnBOZmt3ZDZ5Q2dVVTV5SWpXelRsWEdteVJOWHloU3BiaEYzaGFQMHBQWVdQdTdRcC1lYld4SWEzUlROTmFYOHVZMHBsOXVraF9wY25BZHBTOW5YZmRxbUlmTEtSQi1YY2hnam1USExlZGxZcVVKemF5Qm1NUXNoZ1ctdWVxRHRLSUR2SnhNbkZ0SWE3SzFQeUdlNG1KcVNIV0ItVnZxX1hzMHROQQ?oc=5",
-      "lead_source": "TradingView",
-      "canonical_entities": [
-        "Exxon"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:00:00+00:00",
-      "latest_seen": "2026-12-02T08:00:00+00:00",
-      "age_hours": 3.22,
-      "score": 61.57,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.07,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "edd6485945e3c99e",
-          "title": "Key facts: ExxonMobil Sets 2027 Output Target; Guyana, Iraq Plans",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzlhX2hqejhIQVQwMktsbEgwWVV1QnBOZmt3ZDZ5Q2dVVTV5SWpXelRsWEdteVJOWHloU3BiaEYzaGFQMHBQWVdQdTdRcC1lYld4SWEzUlROTmFYOHVZMHBsOXVraF9wY25BZHBTOW5YZmRxbUlmTEtSQi1YY2hnam1USExlZGxZcVVKemF5Qm1NUXNoZ1ctdWVxRHRLSUR2SnhNbkZ0SWE3SzFQeUdlNG1KcVNIV0ItVnZxX1hzMHROQQ?oc=5",
-          "source": "TradingView",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:00:00+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_6f4a1535adc51f",
-      "topic": "companies",
-      "lead_title": "Key facts: BP Gets Venezuela Gas License; Price Target Falls to $55.89",
-      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTHpQalFydTR0ZU1xVjlSbG1JT0NUTE80aVhQaEZFWDZQVm9ldHJta3pVMmdDZ21QYWtmTFF3N0ZsUlYxczlmS3k1VjRYd2ZmZGlGQnY4UVQxTGZyUlFaaTdqamF4Yzk5NjhMMmo0azBVX3VSQ0hyRFVrRm55NDlPMEdfS3dKaFZ0Rm9fTjE4dEdqNWV6eHZvcUQ5Ym5oVE5ZbHpWalZMdWpfZ3lBa1VJbl9xbGdwendNTUdSdzNaekphdUh1bEMtcg?oc=5",
-      "lead_source": "TradingView",
-      "canonical_entities": [
-        "BP"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:00:00+00:00",
-      "latest_seen": "2026-12-02T08:00:00+00:00",
-      "age_hours": 3.22,
-      "score": 61.57,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.07,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "6903b711519113be",
-          "title": "Key facts: BP Gets Venezuela Gas License; Price Target Falls to $55.89",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTHpQalFydTR0ZU1xVjlSbG1JT0NUTE80aVhQaEZFWDZQVm9ldHJta3pVMmdDZ21QYWtmTFF3N0ZsUlYxczlmS3k1VjRYd2ZmZGlGQnY4UVQxTGZyUlFaaTdqamF4Yzk5NjhMMmo0azBVX3VSQ0hyRFVrRm55NDlPMEdfS3dKaFZ0Rm9fTjE4dEdqNWV6eHZvcUQ5Ym5oVE5ZbHpWalZMdWpfZ3lBa1VJbl9xbGdwendNTUdSdzNaekphdUh1bEMtcg?oc=5",
-          "source": "TradingView",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:00:00+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_3a0ac1d9d0faa3",
-      "topic": "companies",
-      "lead_title": "BP to Explore Offshore Area in Venezuela",
-      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWWt6ZTQ1c3JlenF4d3NnT3lObnJQRlJ0SThNMV8wbU44bTRUdXVfaEJCaGpwMDJsS0tYSm0wLURudXRsT29GOHZtQkN2X3BmNGpUdkt0dElVZU9RbzBla1FXVDFmNEhMRUtkVlh5Wk53VTJnT205bnNsQi0wV1pUX21nWjNzOFJXUGJqZWxiWUdpOW1fVE9OWQ?oc=5",
-      "lead_source": "marketscreener.com",
-      "canonical_entities": [
-        "BP"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T07:49:30+00:00",
-      "latest_seen": "2026-12-02T07:49:30+00:00",
-      "age_hours": 3.4,
-      "score": 61.46,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 22.96,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "56c0e13e189f6f1a",
-          "title": "BP to Explore Offshore Area in Venezuela",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWWt6ZTQ1c3JlenF4d3NnT3lObnJQRlJ0SThNMV8wbU44bTRUdXVfaEJCaGpwMDJsS0tYSm0wLURudXRsT29GOHZtQkN2X3BmNGpUdkt0dElVZU9RbzBla1FXVDFmNEhMRUtkVlh5Wk53VTJnT205bnNsQi0wV1pUX21nWjNzOFJXUGJqZWxiWUdpOW1fVE9OWQ?oc=5",
-          "source": "marketscreener.com",
-          "source_type": "rss",
-          "published_at": "2026-12-02T07:49:30+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_1ddb7ef107bf7e",
-      "topic": "companies",
-      "lead_title": "Shell completes sale of European renewables portfolio to TotalEnergies",
-      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDJzSFpoYUQwdVl1cTVwUXZKNXRDTFZKenlPaU04ZXFLZGhsY1lITHVhWU1BQUh2c2ZGQllfa2RHRHl2a0oxTExPc0N2SW51WjhQV2NQZXg5UUhFMUxaTmpMcmpFVnJFakZueDlUS1hUMGR2alhOSjd3LVlqdkZkOVlPSTZ0d0ZLSUZBY3NreVp0NC1Ubm1wZGl5NjVkY2FfYjhsUQ?oc=5",
-      "lead_source": "Biofuels International Magazine",
-      "canonical_entities": [
-        "Shell",
-        "TotalEnergies"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-01T13:39:33+00:00",
-      "latest_seen": "2026-12-01T13:39:33+00:00",
-      "age_hours": 21.56,
-      "score": 56.06,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 12.06,
+        "source_count_points": 10,
+        "recency_points": 18.95,
         "source_quality_points": 21.0,
         "entity_relevance_points": 8,
         "materiality_points": 10.0
@@ -884,12 +226,21 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "ae06ad5603448130",
-          "title": "Shell completes sale of European renewables portfolio to TotalEnergies",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDJzSFpoYUQwdVl1cTVwUXZKNXRDTFZKenlPaU04ZXFLZGhsY1lITHVhWU1BQUh2c2ZGQllfa2RHRHl2a0oxTExPc0N2SW51WjhQV2NQZXg5UUhFMUxaTmpMcmpFVnJFakZueDlUS1hUMGR2alhOSjd3LVlqdkZkOVlPSTZ0d0ZLSUZBY3NreVp0NC1Ubm1wZGl5NjVkY2FfYjhsUQ?oc=5",
-          "source": "Biofuels International Magazine",
+          "headline_id": "72f304e051155b41",
+          "title": "US Envoy Barrack lauds Iraqi PM Zaidi on deal with Chevron, ExxonMobil",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43NGVwVjBhVHVqNklYUVBwV1UwMzcydHZtZGtjM21Qcmk4WGxGSlNDSVB2NnE1N1JpSVBKVnh3TnBidGRURWJNS1A4aw?oc=5",
+          "source": "The New Region",
           "source_type": "rss",
-          "published_at": "2026-12-01T13:39:33+00:00",
+          "published_at": "2026-12-16T12:37:52+00:00",
+          "confidence": 0.7
+        },
+        {
+          "headline_id": "337782f846bbd09b",
+          "title": "ExxonMobil at $153 or Chevron at $198: Which Oil Dividend Giant Would I Buy First for 2027?",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWVdGYlNuVzIzWVJtSUw4Q29HQ0V0YTl5aFZ3eTFMWUhEVVMwbEJhT2pNaTAycnNLXzhxNjU3bXBCQ2ZEZzZrSmt1MWNJdVpIYXMwbG95alN6UW8wYnA2elVnOTVaRHlFSzRocnA1R01mYTY0MUwtV2EtZV90NnZxcnY5UXVjd2R6MW9OU2RMSE9tV1p1VVRsSDFNWi1tN3NwWDVLM0RXU0hlY0NfVzh1R2NVbXBoZ0ZzQlBDb0pCUjcyVmxwbG4xVkc4Q3ktWXBYUHc?oc=5",
+          "source": "The Motley Fool",
+          "source_type": "rss",
+          "published_at": "2026-12-16T12:07:02+00:00",
           "confidence": 0.7
         }
       ],
@@ -897,98 +248,51 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_f1673f118543e4",
+      "cluster_id": "c_8649a827ea6f99",
       "topic": "companies",
-      "lead_title": "ExxonMobil says Guyana output to top 1 million bpd within weeks",
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSDVURjlmQnNwYW5sXzdPWmFZeEJicFIxVWxXVmp3X0lIUmM2eFVORUQ0S3Q1VGpzcTVPSjV3QlcwcWlZV0FlVGlpcjFsRlVxSHpfb3g4NlRjNUpYQ0FFNHBHX1I1WDh2YmJleG9vM0lPUmdFMHhoMFp3RC1jVVNtWkdoS3kwRnVCRjRkdnlNOUVvYUh5OXpyZFcwNm5NcmQ2RE9sZHc5QWdxUVdwN2EyaWt0UQ?oc=5",
+      "lead_title": "Iraq signs agreements with US oil majors to advance projects, boost output",
+      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkVHaVRPYzU1ZW9ncjVrcUVqSDYxRjZBTG1kSW1iM0l6bGtmSF92aGc4R3dOdmlwSmtrY1p1bTlKa2R6bDhSMkRGM2h5NnlveXp5NmhTNl9Qd0ZLcnpLeFlkeDduNUFVbUFtMU4yX1dPbC1hQzd4ZGdqWFYwVHBjNFlXVUZnYnY4VWZDbFlKME1LUVdMcDRDT0xhOFgzREpZZUp3VjQybE53T1Q3SWhoTUpJTWdrSGcyY0E?oc=5",
       "lead_source": "Reuters",
-      "canonical_entities": [
-        "BP",
-        "Exxon"
-      ],
+      "canonical_entities": [],
       "source_count": 1,
       "distinct_publishers": 1,
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-11-24T15:48:19+00:00",
-      "latest_seen": "2026-11-24T15:48:19+00:00",
-      "age_hours": 187.42,
-      "score": 53.0,
+      "earliest_seen": "2026-12-16T16:12:39+00:00",
+      "latest_seen": "2026-12-16T16:12:39+00:00",
+      "age_hours": 6.51,
+      "score": 64.59,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 8,
+        "recency_points": 21.09,
+        "source_quality_points": 28.5,
+        "entity_relevance_points": 0,
         "materiality_points": 10.0
       },
       "novelty": "new",
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "74135d89c1b94233",
-          "title": "ExxonMobil says Guyana output to top 1 million bpd within weeks",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSDVURjlmQnNwYW5sXzdPWmFZeEJicFIxVWxXVmp3X0lIUmM2eFVORUQ0S3Q1VGpzcTVPSjV3QlcwcWlZV0FlVGlpcjFsRlVxSHpfb3g4NlRjNUpYQ0FFNHBHX1I1WDh2YmJleG9vM0lPUmdFMHhoMFp3RC1jVVNtWkdoS3kwRnVCRjRkdnlNOUVvYUh5OXpyZFcwNm5NcmQ2RE9sZHc5QWdxUVdwN2EyaWt0UQ?oc=5",
+          "headline_id": "2fdd8db1a292f735",
+          "title": "Iraq signs agreements with US oil majors to advance projects, boost output",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkVHaVRPYzU1ZW9ncjVrcUVqSDYxRjZBTG1kSW1iM0l6bGtmSF92aGc4R3dOdmlwSmtrY1p1bTlKa2R6bDhSMkRGM2h5NnlveXp5NmhTNl9Qd0ZLcnpLeFlkeDduNUFVbUFtMU4yX1dPbC1hQzd4ZGdqWFYwVHBjNFlXVUZnYnY4VWZDbFlKME1LUVdMcDRDT0xhOFgzREpZZUp3VjQybE53T1Q3SWhoTUpJTWdrSGcyY0E?oc=5",
           "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-11-24T15:48:19+00:00",
-          "confidence": 1.0
+          "published_at": "2026-12-16T16:12:39+00:00",
+          "confidence": 0.95
         }
       ],
       "top_tier": false,
       "low_priority": false
     },
     {
-      "cluster_id": "c_3b6706a6c2138a",
+      "cluster_id": "c_3c236c2be49352",
       "topic": "companies",
-      "lead_title": "Exxon, Chevron, and Shell Just Reported. Here's What Each One Said About Where Oil Goes Next.",
-      "lead_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVphY0JsZFhiRThkQ2g5REdWNERCS0NnaWM4aTJLdjZMa2lqMURtR09pRmI0OS0ydWZZZ3R3ZGhBYzk4WnBGZGNNRGlsam9uNnAxUGlqRnFfS08wTFRKTXY1NzhkWkg1dVV1VXV4Q0lTbHFNMGwtbWxTanpBX19idmFKNkNsQ085QUNwZnZKMDNLLWdv?oc=5",
-      "lead_source": "Yahoo Finance",
+      "lead_title": "BP’s Gigantic Repair Job Is Only Halfway Through",
+      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFlMTG9TdDBsRWZlQlFuY1F0YnB6ZXFQdUxWbHJZTjFVRzRTMHdjbHVCa042NFBzNnl0UlFtYTNlTUpidWlWOGozWEdsQndVUjZxOHdMZWFoOWhpTnVEd1hPb1VCTjV5WEYyTnZEb2prTU9UanNUT2FkZzNjbUR6Z2xzOEVMYkVtUVQyenVBRW01Z3h4WnZLVU5aLXBZNl81ODJ5cw?oc=5",
+      "lead_source": "Bloomberg",
       "canonical_entities": [
-        "Chevron",
-        "Exxon",
-        "Shell"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-11-11T08:00:00+00:00",
-      "latest_seen": "2026-11-11T08:00:00+00:00",
-      "age_hours": 507.22,
-      "score": 49.5,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 22.5,
-        "entity_relevance_points": 12,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "b134d03bcb306384",
-          "title": "Exxon, Chevron, and Shell Just Reported. Here's What Each One Said About Where Oil Goes Next.",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVphY0JsZFhiRThkQ2g5REdWNERCS0NnaWM4aTJLdjZMa2lqMURtR09pRmI0OS0ydWZZZ3R3ZGhBYzk4WnBGZGNNRGlsam9uNnAxUGlqRnFfS08wTFRKTXY1NzhkWkg1dVV1VXV4Q0lTbHFNMGwtbWxTanpBX19idmFKNkNsQ085QUNwZnZKMDNLLWdv?oc=5",
-          "source": "Yahoo Finance",
-          "source_type": "rss",
-          "published_at": "2026-11-11T08:00:00+00:00",
-          "confidence": 0.75
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_42b34a63ceb283",
-      "topic": "companies",
-      "lead_title": "BPCL in talks to sell 20% stake in new Southern India refinery to Saudi Aramco, source says",
-      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGJCenhxcDhKVnFQY3N3dGt3RDVOdEgxTUNIa29welBVOXlsMmNrdDd3OWNQbWRXdExVM0RDRG8zV05iMnhydlVYU3RuRXFxVFJRaUFoaEZhREtGOGVVVEplbVBxeXFGZEx0UWhEWGtqV3lYQ25pUjdNWlg0ZlpoNllYNGk4bEt1WTI0bEVwM19ULXF6UnYycnZRczdKdUdhUUpWR2ZKMngwSy1OVTVYOExZX0FvZGFkNjVhdU1pVV9xQmUzaGVlSg?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [
-        "Aramco",
         "BP"
       ],
       "source_count": 1,
@@ -996,54 +300,13 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-01T12:13:12+00:00",
-      "latest_seen": "2026-12-01T12:13:12+00:00",
-      "age_hours": 23.0,
-      "score": 49.2,
+      "earliest_seen": "2026-12-16T05:00:00+00:00",
+      "latest_seen": "2026-12-16T05:00:00+00:00",
+      "age_hours": 17.72,
+      "score": 63.37,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 11.2,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 8,
-        "materiality_points": -5.0
-      },
-      "novelty": "decaying",
-      "first_seen_cluster": false,
-      "evidence": [
-        {
-          "headline_id": "33387bfdf43c7bf0",
-          "title": "BPCL in talks to sell 20% stake in new Southern India refinery to Saudi Aramco, source says",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGJCenhxcDhKVnFQY3N3dGt3RDVOdEgxTUNIa29welBVOXlsMmNrdDd3OWNQbWRXdExVM0RDRG8zV05iMnhydlVYU3RuRXFxVFJRaUFoaEZhREtGOGVVVEplbVBxeXFGZEx0UWhEWGtqV3lYQ25pUjdNWlg0ZlpoNllYNGk4bEt1WTI0bEVwM19ULXF6UnYycnZRczdKdUdhUUpWR2ZKMngwSy1OVTVYOExZX0FvZGFkNjVhdU1pVV9xQmUzaGVlSg?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-12-01T12:13:12+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_64f0ad5a10dcfe",
-      "topic": "companies",
-      "lead_title": "Aramco, S-Oil inaugurate $7 billion petrochemicals complex in South Korea",
-      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdC1LV09jNTg1TExDUjBUUDgyRWhmYk9xNFV6QmdfYUtRZXlERDF0aS1rZlpuLXh0eWpMZTJXMUM5c1dHMGJJZ2k1YlJjOUdaeUNmMmdFTk1Gc3JTUC1zX242dWxGVmV0NDBSR2VsTjhIU013bGZyWFc1Q2xNWWR1cHMtdjJ5bTlwME84S0Z5T0xRQnhKVmlGYUFrYjFaQnZXTWM2R1FqS0dHMi02d0h5UlZnZnlQdzVockxLMg?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [
-        "Aramco"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-11-25T08:42:39+00:00",
-      "latest_seen": "2026-11-25T08:42:39+00:00",
-      "age_hours": 170.51,
-      "score": 49.0,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
+        "recency_points": 14.37,
         "source_quality_points": 30.0,
         "entity_relevance_points": 4,
         "materiality_points": 10.0
@@ -1052,12 +315,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "1fa5742d8f95d72a",
-          "title": "Aramco, S-Oil inaugurate $7 billion petrochemicals complex in South Korea",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdC1LV09jNTg1TExDUjBUUDgyRWhmYk9xNFV6QmdfYUtRZXlERDF0aS1rZlpuLXh0eWpMZTJXMUM5c1dHMGJJZ2k1YlJjOUdaeUNmMmdFTk1Gc3JTUC1zX242dWxGVmV0NDBSR2VsTjhIU013bGZyWFc1Q2xNWWR1cHMtdjJ5bTlwME84S0Z5T0xRQnhKVmlGYUFrYjFaQnZXTWM2R1FqS0dHMi02d0h5UlZnZnlQdzVockxLMg?oc=5",
-          "source": "Reuters",
+          "headline_id": "3c7ce57e7774345f",
+          "title": "BP’s Gigantic Repair Job Is Only Halfway Through",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFlMTG9TdDBsRWZlQlFuY1F0YnB6ZXFQdUxWbHJZTjFVRzRTMHdjbHVCa042NFBzNnl0UlFtYTNlTUpidWlWOGozWEdsQndVUjZxOHdMZWFoOWhpTnVEd1hPb1VCTjV5WEYyTnZEb2prTU9UanNUT2FkZzNjbUR6Z2xzOEVMYkVtUVQyenVBRW01Z3h4WnZLVU5aLXBZNl81ODJ5cw?oc=5",
+          "source": "Bloomberg",
           "source_type": "rss",
-          "published_at": "2026-11-25T08:42:39+00:00",
+          "published_at": "2026-12-16T05:00:00+00:00",
           "confidence": 1.0
         }
       ],
@@ -1065,52 +328,11 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_3634dffe2d67fe",
+      "cluster_id": "c_8dbf46a618dd99",
       "topic": "companies",
-      "lead_title": "Petronas Takes Over Vietnamese Gas Field from ExxonMobil",
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQU9ET3ZmQ25nZWExSHNYX0VaRmE2X3R1N0ZYUG1ZcFVYQzJHbW0yWXhjc0xVTEdZNUUxTjFTcWE2NnFoRXRMN2dleXJETkhRQk5sWDlyZTlwVllmT0lhSk1uSXUtOXZwanBrMElVNTFTOVpDM0EtaHpEQUhOTWVPMlQwelR5OHhaQWhpeHpQdU1jaDR5QjRvbTFTcnBMTFQzRW9kbFRnRXZodUxVVWtFOTRKSQ?oc=5",
-      "lead_source": "Rigzone",
-      "canonical_entities": [
-        "Exxon"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-01T11:29:00+00:00",
-      "latest_seen": "2026-12-01T11:29:00+00:00",
-      "age_hours": 23.74,
-      "score": 40.86,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 10.76,
-        "source_quality_points": 26.1,
-        "entity_relevance_points": 4,
-        "materiality_points": -5.0
-      },
-      "novelty": "decaying",
-      "first_seen_cluster": false,
-      "evidence": [
-        {
-          "headline_id": "33f9c79fa3f73dd8",
-          "title": "Petronas Takes Over Vietnamese Gas Field from ExxonMobil",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQU9ET3ZmQ25nZWExSHNYX0VaRmE2X3R1N0ZYUG1ZcFVYQzJHbW0yWXhjc0xVTEdZNUUxTjFTcWE2NnFoRXRMN2dleXJETkhRQk5sWDlyZTlwVllmT0lhSk1uSXUtOXZwanBrMElVNTFTOVpDM0EtaHpEQUhOTWVPMlQwelR5OHhaQWhpeHpQdU1jaDR5QjRvbTFTcnBMTFQzRW9kbFRnRXZodUxVVWtFOTRKSQ?oc=5",
-          "source": "Rigzone",
-          "source_type": "rss",
-          "published_at": "2026-12-01T11:29:00+00:00",
-          "confidence": 0.87
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_de02ba17e0459d",
-      "topic": "companies",
-      "lead_title": "LA Earthquakes Trigger Chevron Refinery Safety System",
-      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVN4Z0JCQUhvLUxNbEY5Y1dKRll3TWZ3aFNzQy1OVUlON1M2QTF3cjU0M2Vqb2xwM0RiRF80Mno4TW4xTDB3OUd0d0tuMVF0YUVtaGFwaVNwU3MzX3k4X2YzQU11amU4anBESHp6UUdVeE9wYXA4OHZpVV9iMkVMNEZOdEV0dkdUSUFFVWp2b1gtaU5iVlQ5aGlpM015dnd6bC1weVc2RGhMRWZLRlZR?oc=5",
-      "lead_source": "Rigzone",
+      "lead_title": "Chevron’s massive Microsoft data center power plant clears environmental hurdle",
+      "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONDY1aks5cm9YTDFCZDJNV2g5MUpTSkEwMFNxanFkMUg5eWd6ZEE5MUhOWEtMNTRvcTFEWHEwQUlXVGd3enRkZm5DMUlSelAycDk3SWZHam0wNE9TRHJGcTZnSnZySDFWN29DaHNPSGFPMWNYRVpUZHVSLUpHMURzejJSOFNuVjNRaGdrOTRxM240Q0JJUUpKc2NNalh0WmZGbDJyeG9xQzhYSWdmQ0ZiMFZGMFplWFk?oc=5",
+      "lead_source": "Houston Chronicle",
       "canonical_entities": [
         "Chevron"
       ],
@@ -1119,28 +341,579 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-01T11:06:00+00:00",
-      "latest_seen": "2026-12-01T11:06:00+00:00",
-      "age_hours": 24.12,
-      "score": 40.63,
+      "earliest_seen": "2026-12-16T22:18:19+00:00",
+      "latest_seen": "2026-12-16T22:18:19+00:00",
+      "age_hours": 0.42,
+      "score": 63.25,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 10.53,
-        "source_quality_points": 26.1,
+        "recency_points": 24.75,
+        "source_quality_points": 19.5,
         "entity_relevance_points": 4,
-        "materiality_points": -5.0
+        "materiality_points": 10.0
       },
-      "novelty": "decaying",
-      "first_seen_cluster": false,
+      "novelty": "new",
+      "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "0c860a2e3b4b7823",
-          "title": "LA Earthquakes Trigger Chevron Refinery Safety System",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVN4Z0JCQUhvLUxNbEY5Y1dKRll3TWZ3aFNzQy1OVUlON1M2QTF3cjU0M2Vqb2xwM0RiRF80Mno4TW4xTDB3OUd0d0tuMVF0YUVtaGFwaVNwU3MzX3k4X2YzQU11amU4anBESHp6UUdVeE9wYXA4OHZpVV9iMkVMNEZOdEV0dkdUSUFFVWp2b1gtaU5iVlQ5aGlpM015dnd6bC1weVc2RGhMRWZLRlZR?oc=5",
+          "headline_id": "5a06a573658eae82",
+          "title": "Chevron’s massive Microsoft data center power plant clears environmental hurdle",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONDY1aks5cm9YTDFCZDJNV2g5MUpTSkEwMFNxanFkMUg5eWd6ZEE5MUhOWEtMNTRvcTFEWHEwQUlXVGd3enRkZm5DMUlSelAycDk3SWZHam0wNE9TRHJGcTZnSnZySDFWN29DaHNPSGFPMWNYRVpUZHVSLUpHMURzejJSOFNuVjNRaGdrOTRxM240Q0JJUUpKc2NNalh0WmZGbDJyeG9xQzhYSWdmQ0ZiMFZGMFplWFk?oc=5",
+          "source": "Houston Chronicle",
+          "source_type": "rss",
+          "published_at": "2026-12-16T22:18:19+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_c02e1897b63f5c",
+      "topic": "companies",
+      "lead_title": "'We Are Changing BP', CEO Says",
+      "lead_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN3ZZRG0xOVhzM1oyMzFKM05SZkNxZHhaLTFvOW02OFdFYkFXaVpHZHVhNmpfZXZlZlYxekhyaDlzVEZYbEpZdGVuU2VSNnAwS2J1QkdoV0pmZThybmNVSVNNaUl4TGE5cWxPYWFVNnJLRkx1TllJLXNBZk5Ec1EwVG5tTnpQcFd3Q0JjVg?oc=5",
+      "lead_source": "Rigzone",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T11:17:00+00:00",
+      "latest_seen": "2026-12-16T11:17:00+00:00",
+      "age_hours": 11.44,
+      "score": 63.24,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 18.14,
+        "source_quality_points": 26.1,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "ae6aa0a9cf8bf111",
+          "title": "'We Are Changing BP', CEO Says",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN3ZZRG0xOVhzM1oyMzFKM05SZkNxZHhaLTFvOW02OFdFYkFXaVpHZHVhNmpfZXZlZlYxekhyaDlzVEZYbEpZdGVuU2VSNnAwS2J1QkdoV0pmZThybmNVSVNNaUl4TGE5cWxPYWFVNnJLRkx1TllJLXNBZk5Ec1EwVG5tTnpQcFd3Q0JjVg?oc=5",
           "source": "Rigzone",
           "source_type": "rss",
-          "published_at": "2026-12-01T11:06:00+00:00",
+          "published_at": "2026-12-16T11:17:00+00:00",
           "confidence": 0.87
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_048e84cf23efac",
+      "topic": "companies",
+      "lead_title": "Bumerangue Anchors BP Post-2030 Growth Options",
+      "lead_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Gd0x2b0hFTm5jb2RhcjR0bUxYMVluZ3l0TEh4emFTRzNOTzdzdVNnWFRGcHcxRGZ4VUtKWEtzS05tczd3Tkp2R3B4Q0d3VEZIa0lrdHVodWhieDdHLTNGSER6THFjaGNka2Vma1BTa2wtUQ?oc=5",
+      "lead_source": "Energy Intelligence",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T21:51:38+00:00",
+      "latest_seen": "2026-12-16T21:51:38+00:00",
+      "age_hours": 0.86,
+      "score": 62.98,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 24.48,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "f411762dc923bbb2",
+          "title": "Bumerangue Anchors BP Post-2030 Growth Options",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Gd0x2b0hFTm5jb2RhcjR0bUxYMVluZ3l0TEh4emFTRzNOTzdzdVNnWFRGcHcxRGZ4VUtKWEtzS05tczd3Tkp2R3B4Q0d3VEZIa0lrdHVodWhieDdHLTNGSER6THFjaGNka2Vma1BTa2wtUQ?oc=5",
+          "source": "Energy Intelligence",
+          "source_type": "rss",
+          "published_at": "2026-12-16T21:51:38+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_d63c00bf553da5",
+      "topic": "companies",
+      "lead_title": "How an Israeli artillery shell went off target, killing four UN peacekeepers in Syria",
+      "lead_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BTnhsQzJVckNKTWlBcWNZdlFhclRCYTJSTG4tZ3Q0N25MclhTb1ZxV1RmbTJSbFhfTzVWeUxCZnpPUk9yTmU5M0RhUUJSZEZJczVjN3ZR?oc=5",
+      "lead_source": "Ynetnews",
+      "canonical_entities": [
+        "Shell"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T21:19:58+00:00",
+      "latest_seen": "2026-12-16T21:19:58+00:00",
+      "age_hours": 1.39,
+      "score": 62.67,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 24.17,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "2c86aae597f9daf1",
+          "title": "How an Israeli artillery shell went off target, killing four UN peacekeepers in Syria",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BTnhsQzJVckNKTWlBcWNZdlFhclRCYTJSTG4tZ3Q0N25MclhTb1ZxV1RmbTJSbFhfTzVWeUxCZnpPUk9yTmU5M0RhUUJSZEZJczVjN3ZR?oc=5",
+          "source": "Ynetnews",
+          "source_type": "rss",
+          "published_at": "2026-12-16T21:19:58+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_68a971114b8abb",
+      "topic": "companies",
+      "lead_title": "Lapid offers condolences to Nepal after errant IDF shell kills peacekeepers",
+      "lead_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQejlkREpNMG9rUUJyUE80TDRkX1RxcWczVVU4Z1V3eG1JV3lITi16ekYwMGIxd25sZG1qbGdVMFc2YW9MbDFweU1pcmhjWDJSbFQxVFRtTVVuQmdtRlQwenF6aXNUUGNKWWlocEx0b25UQlNHZnB5d0wzbkpRSDFqM3R5OWMyd0VtVnVEV1BMQlAwUkpyZUVGM2VlZmdOanlmTGc?oc=5",
+      "lead_source": "JNS",
+      "canonical_entities": [
+        "Shell"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T20:59:32+00:00",
+      "latest_seen": "2026-12-16T20:59:32+00:00",
+      "age_hours": 1.73,
+      "score": 62.46,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 23.96,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "7a00306599d8b133",
+          "title": "Lapid offers condolences to Nepal after errant IDF shell kills peacekeepers",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQejlkREpNMG9rUUJyUE80TDRkX1RxcWczVVU4Z1V3eG1JV3lITi16ekYwMGIxd25sZG1qbGdVMFc2YW9MbDFweU1pcmhjWDJSbFQxVFRtTVVuQmdtRlQwenF6aXNUUGNKWWlocEx0b25UQlNHZnB5d0wzbkpRSDFqM3R5OWMyd0VtVnVEV1BMQlAwUkpyZUVGM2VlZmdOanlmTGc?oc=5",
+          "source": "JNS",
+          "source_type": "rss",
+          "published_at": "2026-12-16T20:59:32+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_b21e4ab8aba9a6",
+      "topic": "companies",
+      "lead_title": "BP Plots Buybacks Restart",
+      "lead_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnZaN3hwR2hwQmh4R1NrQ0k0bmxKbzJZV3Y0WjUtVTFPU3NtaFA2MVREa2plYTdkRVZhVmlYYVFuREwzTFFGbXN6T3BnRFlXeHh5X0x5SnVhdW5lZ0h0bVhfb0Q1MkFVSlhIRTh2Vmp6ajQzZ2oyVmNLV0RqS19McTJTcmtVTWJncjR3NGxBYUQ?oc=5",
+      "lead_source": "Rigzone",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T09:15:00+00:00",
+      "latest_seen": "2026-12-16T09:15:00+00:00",
+      "age_hours": 13.47,
+      "score": 62.02,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 16.92,
+        "source_quality_points": 26.1,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "823195bf41f49d40",
+          "title": "BP Plots Buybacks Restart",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnZaN3hwR2hwQmh4R1NrQ0k0bmxKbzJZV3Y0WjUtVTFPU3NtaFA2MVREa2plYTdkRVZhVmlYYVFuREwzTFFGbXN6T3BnRFlXeHh5X0x5SnVhdW5lZ0h0bVhfb0Q1MkFVSlhIRTh2Vmp6ajQzZ2oyVmNLV0RqS19McTJTcmtVTWJncjR3NGxBYUQ?oc=5",
+          "source": "Rigzone",
+          "source_type": "rss",
+          "published_at": "2026-12-16T09:15:00+00:00",
+          "confidence": 0.87
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_5b514e9bbcf525",
+      "topic": "companies",
+      "lead_title": "COMMENTARY: BP's modest ambitions still hinge on high oil prices",
+      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYW9tRWRFNFF4TGtrTjRCRTRFOU5DNU1fVmFkM1pXelVwRE9STDczSnJVb0c0eHg1MXMzamV1QWhqY3ByMldoR3hubnRDaVRNWERhRVc3RURMRmlLS0NkNmFiLWxMREtMSkdJSlFRRXhWVWlfSU5GZXJFeEppRllGVGUwY0FlQmdOdngwYmlTQi1mMl95aElnd2JPMEtWc2VyYm5ERmxIMlNDbWFnWEppaEFzaWdLWUFl?oc=5",
+      "lead_source": "Reuters",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T00:14:01+00:00",
+      "latest_seen": "2026-12-16T00:14:01+00:00",
+      "age_hours": 22.49,
+      "score": 60.51,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 11.51,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "421c73a5ad928db3",
+          "title": "COMMENTARY: BP's modest ambitions still hinge on high oil prices",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYW9tRWRFNFF4TGtrTjRCRTRFOU5DNU1fVmFkM1pXelVwRE9STDczSnJVb0c0eHg1MXMzamV1QWhqY3ByMldoR3hubnRDaVRNWERhRVc3RURMRmlLS0NkNmFiLWxMREtMSkdJSlFRRXhWVWlfSU5GZXJFeEppRllGVGUwY0FlQmdOdngwYmlTQi1mMl95aElnd2JPMEtWc2VyYm5ERmxIMlNDbWFnWEppaEFzaWdLWUFl?oc=5",
+          "source": "Reuters",
+          "source_type": "rss",
+          "published_at": "2026-12-16T00:14:01+00:00",
+          "confidence": 1.0
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_e5a1ea73809689",
+      "topic": "companies",
+      "lead_title": "BP flags up to $4 billion in share buybacks, likely from end-2027",
+      "lead_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUdzd0xBT2h3UW01YmZXeTdydi1MMHdyYVQxOUZZYW8tcDBPbWZXSmZKRVM3Tk5vYjRXalNxZTFqZk1nZkxBWGJpeVQwLVB4YWIyTEtJNF9Od2VRLXRfZDVnUDhrTFR6aTBidjB6ZGRIaHBJekNzM1Mzb290djR4Um1DcE9BVUFQX0lOdm16WXp0SmhtQm82TmFGdmtMWF9tUkE?oc=5",
+      "lead_source": "Reuters",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-15T18:49:53+00:00",
+      "latest_seen": "2026-12-15T18:49:53+00:00",
+      "age_hours": 27.89,
+      "score": 57.27,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 8.27,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "aad979bb1bc135a2",
+          "title": "BP flags up to $4 billion in share buybacks, likely from end-2027",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUdzd0xBT2h3UW01YmZXeTdydi1MMHdyYVQxOUZZYW8tcDBPbWZXSmZKRVM3Tk5vYjRXalNxZTFqZk1nZkxBWGJpeVQwLVB4YWIyTEtJNF9Od2VRLXRfZDVnUDhrTFR6aTBidjB6ZGRIaHBJekNzM1Mzb290djR4Um1DcE9BVUFQX0lOdm16WXp0SmhtQm82TmFGdmtMWF9tUkE?oc=5",
+          "source": "Reuters",
+          "source_type": "rss",
+          "published_at": "2026-12-15T18:49:53+00:00",
+          "confidence": 1.0
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_b952ef494e2100",
+      "topic": "companies",
+      "lead_title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+      "lead_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWbVJQWGhhWHVRVHQxTkhqVVN0em1QOGV5SGhNTkVqRlVoeGZSWFQyNm5EM3pxaHI5TUJJbWc5WXVsZk1sZDdIVVdyZnViS19icHFkdGJRc25ya2wtUktERW5lMG9sLXB3NGFmcFNrM0lyREQyVVhWcnJMRWZPZ9IBgwFBVV95cUxQN1I5MEU0TmdvQy11SVVQZkdwZTBvZlFHVzNzQnMtdUxvRTJkZm1TTnl1eGNZYklKa2RtQUFES1VmbEhSMmFZbm5wYzRPWGJRWllpNnVCUjZBdXR3TjBEZXVzQm9UZmJoUFZwTlhUQUwzMGRpRXg1TG8tLWIxNzg2NkNiMA?oc=5",
+      "lead_source": "CNBC",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 3,
+      "distinct_publishers": 3,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-14T07:31:00+00:00",
+      "latest_seen": "2026-12-14T12:31:22+00:00",
+      "age_hours": 58.2,
+      "score": 55.8,
+      "score_components": {
+        "source_count_points": 15,
+        "recency_points": 0.0,
+        "source_quality_points": 26.8,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "5f53427455e9b299",
+          "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWbVJQWGhhWHVRVHQxTkhqVVN0em1QOGV5SGhNTkVqRlVoeGZSWFQyNm5EM3pxaHI5TUJJbWc5WXVsZk1sZDdIVVdyZnViS19icHFkdGJRc25ya2wtUktERW5lMG9sLXB3NGFmcFNrM0lyREQyVVhWcnJMRWZPZ9IBgwFBVV95cUxQN1I5MEU0TmdvQy11SVVQZkdwZTBvZlFHVzNzQnMtdUxvRTJkZm1TTnl1eGNZYklKa2RtQUFES1VmbEhSMmFZbm5wYzRPWGJRWllpNnVCUjZBdXR3TjBEZXVzQm9UZmJoUFZwTlhUQUwzMGRpRXg1TG8tLWIxNzg2NkNiMA?oc=5",
+          "source": "CNBC",
+          "source_type": "rss",
+          "published_at": "2026-12-14T08:51:26+00:00",
+          "confidence": 0.93
+        },
+        {
+          "headline_id": "feeb6bc1184b5ea3",
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qYU9WZ2c4MjktaGZIRG1SNjRQTWtuZXdlOVBLMU16WG5ENVVXNFp0Ul9DdDhUam9GalczV0ZuLTBhUzJMMFMycy14QjZhZkptbDdxYWt1Q0hrLXc?oc=5",
+          "source": "BBC",
+          "source_type": "rss",
+          "published_at": "2026-12-14T12:31:22+00:00",
+          "confidence": 0.9
+        },
+        {
+          "headline_id": "1cb8088a61da767c",
+          "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMmU5RHpncU43LW1ITk9tZUJGYTRpMDJRaVFGdEQ3SDNMd2pMTThSXzRnYjdOek1SQVVWLS1ieTNxTGVFX2FkZFlDQXZWR3lfQjZxTXIyM3BoTEI0Q2lYQTRGZ0w1S3hhdVBieEEwZ2wxY0Y3X2JpTndnaEVOUm43S0hBUVFOcnRIY1VieHRjbXZSdEw0?oc=5",
+          "source": "The Guardian",
+          "source_type": "rss",
+          "published_at": "2026-12-14T07:31:00+00:00",
+          "confidence": 0.85
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_de30baadc4180d",
+      "topic": "companies",
+      "lead_title": "BP Charts Path Toward Resumption of Share Buybacks",
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGl4NkZRNjk5QnRGMGFySjdqYkp6RXBmTlhoZGQ3SjVqWEVRY1RQTEtwbFpVM3psYkdGNHd1M2w4WUJPclZYNGU0UW9MckFRSHhsV3JqVkhSZUoyS2d1Z1pxOVo5REVhX1VsaWozR2RzeTVFRUJYZVBxTHBpZ2MyNVdORmExRHJsVXR1OEI3cWdUNFVmREVlT2tOY29pODVETndWWXYwOEZ0QTViUzZuTzdWSQ?oc=5",
+      "lead_source": "WSJ",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-15T17:43:00+00:00",
+      "latest_seen": "2026-12-15T17:43:00+00:00",
+      "age_hours": 29.01,
+      "score": 55.7,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 7.6,
+        "source_quality_points": 29.1,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "e7ed8d4a5bf1c46d",
+          "title": "BP Charts Path Toward Resumption of Share Buybacks",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGl4NkZRNjk5QnRGMGFySjdqYkp6RXBmTlhoZGQ3SjVqWEVRY1RQTEtwbFpVM3psYkdGNHd1M2w4WUJPclZYNGU0UW9MckFRSHhsV3JqVkhSZUoyS2d1Z1pxOVo5REVhX1VsaWozR2RzeTVFRUJYZVBxTHBpZ2MyNVdORmExRHJsVXR1OEI3cWdUNFVmREVlT2tOY29pODVETndWWXYwOEZ0QTViUzZuTzdWSQ?oc=5",
+          "source": "WSJ",
+          "source_type": "rss",
+          "published_at": "2026-12-15T17:43:00+00:00",
+          "confidence": 0.97
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_a2518be217f9fa",
+      "topic": "companies",
+      "lead_title": "BP to shrink oil output in chief Meg O’Neill’s strategy overhaul",
+      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeGtBRnZIMnA1cWpwcnVob0piR1RaZjFZam14djJGNEF4R19oZWFVcHR3bVJybDZOTmtoRzZmalRpWTZ6UG9HbUlyeHBSQmd0Q1dscF9ybUVHcWV5U3VJcTNCaGJBMzNtQVdsc1ZjVGZXcWU4ZHItSHUwa1FvUC0zZVdQNms?oc=5",
+      "lead_source": "Financial Times",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-15T13:07:39+00:00",
+      "latest_seen": "2026-12-15T13:07:39+00:00",
+      "age_hours": 33.59,
+      "score": 52.94,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 4.84,
+        "source_quality_points": 29.1,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "4034b3d0f23b4cf4",
+          "title": "BP to shrink oil output in chief Meg O’Neill’s strategy overhaul",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeGtBRnZIMnA1cWpwcnVob0piR1RaZjFZam14djJGNEF4R19oZWFVcHR3bVJybDZOTmtoRzZmalRpWTZ6UG9HbUlyeHBSQmd0Q1dscF9ybUVHcWV5U3VJcTNCaGJBMzNtQVdsc1ZjVGZXcWU4ZHItSHUwa1FvUC0zZVdQNms?oc=5",
+          "source": "Financial Times",
+          "source_type": "rss",
+          "published_at": "2026-12-15T13:07:39+00:00",
+          "confidence": 0.97
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_ea590da433cce4",
+      "topic": "companies",
+      "lead_title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTFOQXpkRUJmQkJubV8zMjFKdXNkaDZUYnFIVHNJYkZLVU14UWFiRVFfTGlUSjJZSEQ2Y1lIcXl5ZDcwSUVHSGR0bHJqUS04UktMWEJVanpUeEZRUGNIOTFnTi1GWmFrN2EyaWNmRzJhaHN6VVlmczRXN1hXSlpsV1pDUnBOX0xGdF80STNEMkdmaXNtT291T0xUQ1FPc0RnYUhSdG03X09iM1JG?oc=5",
+      "lead_source": "The Guardian",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-15T16:45:00+00:00",
+      "latest_seen": "2026-12-15T16:45:00+00:00",
+      "age_hours": 29.97,
+      "score": 51.52,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 7.02,
+        "source_quality_points": 25.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "a484c3cbcd8e593f",
+          "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTFOQXpkRUJmQkJubV8zMjFKdXNkaDZUYnFIVHNJYkZLVU14UWFiRVFfTGlUSjJZSEQ2Y1lIcXl5ZDcwSUVHSGR0bHJqUS04UktMWEJVanpUeEZRUGNIOTFnTi1GWmFrN2EyaWNmRzJhaHN6VVlmczRXN1hXSlpsV1pDUnBOX0xGdF80STNEMkdmaXNtT291T0xUQ1FPc0RnYUhSdG03X09iM1JG?oc=5",
+          "source": "The Guardian",
+          "source_type": "rss",
+          "published_at": "2026-12-15T16:45:00+00:00",
+          "confidence": 0.85
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_04cd85d6e07b5a",
+      "topic": "companies",
+      "lead_title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "lead_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzRHJjRTBCcXVBRW9DanRSUWVsTFFacm9UN2cxQ2tkOUEzX0lWTTh6bTNHczhOdkpVcG9wWkthNHdvdVJhTWRJNjRNQzFGWXEyNjBLaEhsQWVsSzdQT2VhRDZKZTB4eFpIOWluUXhzRjhNTmVBamdZS3RR0gF_QVVfeXFMT1JkcmdiRkN0R01lVWEtV0FlTVB4T01wZlBKWmJlNGpGQnMwSklHSVZiWXB5WHhLSS14bnhrUlFEb0YxVXdabk9lc2RpandEa3kySzNwenhscVJUT2FaQjM3MzFmb1lZdGFtY0NYT2szanN4WGpZRjNfVTdtVG9QSQ?oc=5",
+      "lead_source": "CNBC",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-13T06:00:01+00:00",
+      "latest_seen": "2026-12-13T06:00:01+00:00",
+      "age_hours": 88.72,
+      "score": 46.9,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 27.9,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "954b4593fb447818",
+          "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzRHJjRTBCcXVBRW9DanRSUWVsTFFacm9UN2cxQ2tkOUEzX0lWTTh6bTNHczhOdkpVcG9wWkthNHdvdVJhTWRJNjRNQzFGWXEyNjBLaEhsQWVsSzdQT2VhRDZKZTB4eFpIOWluUXhzRjhNTmVBamdZS3RR0gF_QVVfeXFMT1JkcmdiRkN0R01lVWEtV0FlTVB4T01wZlBKWmJlNGpGQnMwSklHSVZiWXB5WHhLSS14bnhrUlFEb0YxVXdabk9lc2RpandEa3kySzNwenhscVJUT2FaQjM3MzFmb1lZdGFtY0NYT2szanN4WGpZRjNfVTdtVG9QSQ?oc=5",
+          "source": "CNBC",
+          "source_type": "rss",
+          "published_at": "2026-12-13T06:00:01+00:00",
+          "confidence": 0.93
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_a3574dbf50182c",
+      "topic": "companies",
+      "lead_title": "What will BP's North Sea sale mean for Scotland?",
+      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqOTJLcWRhRHB1S05iMkIwNzIzbWlHOGdUOHVUNy1TNHplQmpwUGUxM1RFZ1l4bUxBdkhQVzVOMXFOS2I2ajJTUTROVFJ5T1Y2SG5BZkNMOGVXNms?oc=5",
+      "lead_source": "BBC",
+      "canonical_entities": [
+        "BP"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-14T14:42:15+00:00",
+      "latest_seen": "2026-12-14T14:42:15+00:00",
+      "age_hours": 56.02,
+      "score": 46.0,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 27.0,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "52e2fdddf94a32b0",
+          "title": "What will BP's North Sea sale mean for Scotland?",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqOTJLcWRhRHB1S05iMkIwNzIzbWlHOGdUOHVUNy1TNHplQmpwUGUxM1RFZ1l4bUxBdkhQVzVOMXFOS2I2ajJTUTROVFJ5T1Y2SG5BZkNMOGVXNms?oc=5",
+          "source": "BBC",
+          "source_type": "rss",
+          "published_at": "2026-12-14T14:42:15+00:00",
+          "confidence": 0.9
         }
       ],
       "top_tier": false,

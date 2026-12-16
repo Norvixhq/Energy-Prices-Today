@@ -1,111 +1,18 @@
 {
   "topic": "renewables",
-  "generated_at": "2026-12-02T11:13:16.789499+00:00",
+  "generated_at": "2026-12-16T22:43:18.400177+00:00",
   "sources_scanned": [
     "rss"
   ],
   "total_headlines": 30,
-  "clusters_found": 28,
+  "clusters_found": 29,
   "clusters": [
     {
-      "cluster_id": "c_fb5f2a5ee85ddb",
+      "cluster_id": "c_668342a64217ce",
       "topic": "renewables",
-      "lead_title": "Brazil’s Battery Push Won’t Solve Its Excess Renewables Problem",
-      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWh2cW1kTm1palpJX3lzb19kMkhuR2c1aVlWWEktQXRRVEhVblZycHhONDVBNVNIVFJ1WFZlM1BudUFSSi1lcFE1YnBhUGFRZ1JYRjlkZTRtUUxyYnltb09XNWlvcnJydWNQMjB2QTJNU1l0WlRPazV3RElIbVRHb3ZZNVR3SGowS29IQ3NqM2dFbVhnSTJrUXZmNWY0cnhkbkdEclQzaGJrbEl6YkpiaUstQmU?oc=5",
-      "lead_source": "Bloomberg.com",
-      "canonical_entities": [
-        "battery",
-        "renewable"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T10:00:02+00:00",
-      "latest_seen": "2026-12-02T10:00:02+00:00",
-      "age_hours": 1.22,
-      "score": 77.27,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.27,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 8,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "c1d5e1b24e558d4e",
-          "title": "Brazil’s Battery Push Won’t Solve Its Excess Renewables Problem",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWh2cW1kTm1palpJX3lzb19kMkhuR2c1aVlWWEktQXRRVEhVblZycHhONDVBNVNIVFJ1WFZlM1BudUFSSi1lcFE1YnBhUGFRZ1JYRjlkZTRtUUxyYnltb09XNWlvcnJydWNQMjB2QTJNU1l0WlRPazV3RElIbVRHb3ZZNVR3SGowS29IQ3NqM2dFbVhnSTJrUXZmNWY0cnhkbkdEclQzaGJrbEl6YkpiaUstQmU?oc=5",
-          "source": "Bloomberg.com",
-          "source_type": "rss",
-          "published_at": "2026-12-02T10:00:02+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": true,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_7bf28aebda1677",
-      "topic": "renewables",
-      "lead_title": "A.P. Moller Capital Launches 5 GW India Renewable Platform, Closes First 300 MW Solar Project",
-      "lead_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOFBlQ2JfUU41V1E5c2p3NEFPODE0UzBtRWh2dTFhNlZQb0pDLVB2S2xGODRRN1BPZWpqSUlyVmk5SDlWNjcxN1dWTmkyZ2ZCV0lRd0k1UGx6OTU3a1dTZjBvSlh2MUJLc0d2T01oNWZaNUtVaWdPSXNnX0NqT0xQUE54Q2xVYURXNjlZMXVlQXBRVEo5VUFoTS0wLWZGTmtxcXl6cXpmUHJUVEhZbXBUYUJ1ZTlDSW9DcHloc2lvcUZkQ1VUVWlDUFJjRy1rSTZOMUt4dE4zZ0w5WjVJ?oc=5",
-      "lead_source": "Saur Energy",
-      "canonical_entities": [
-        "renewable",
-        "solar"
-      ],
-      "source_count": 2,
-      "distinct_publishers": 2,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-01T14:19:49+00:00",
-      "latest_seen": "2026-12-02T09:43:55+00:00",
-      "age_hours": 1.49,
-      "score": 73.11,
-      "score_components": {
-        "source_count_points": 10,
-        "recency_points": 24.11,
-        "source_quality_points": 21.0,
-        "entity_relevance_points": 8,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "b9d03a4576bf7f5e",
-          "title": "A.P. Moller Capital Launches 5 GW India Renewable Platform, Closes First 300 MW Solar Project",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOFBlQ2JfUU41V1E5c2p3NEFPODE0UzBtRWh2dTFhNlZQb0pDLVB2S2xGODRRN1BPZWpqSUlyVmk5SDlWNjcxN1dWTmkyZ2ZCV0lRd0k1UGx6OTU3a1dTZjBvSlh2MUJLc0d2T01oNWZaNUtVaWdPSXNnX0NqT0xQUE54Q2xVYURXNjlZMXVlQXBRVEo5VUFoTS0wLWZGTmtxcXl6cXpmUHJUVEhZbXBUYUJ1ZTlDSW9DcHloc2lvcUZkQ1VUVWlDUFJjRy1rSTZOMUt4dE4zZ0w5WjVJ?oc=5",
-          "source": "Saur Energy",
-          "source_type": "rss",
-          "published_at": "2026-12-02T09:43:55+00:00",
-          "confidence": 0.7
-        },
-        {
-          "headline_id": "651ab61352a4ddca",
-          "title": "Mars buys renewable energy attributes from 203 MW of California solar",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZFo5UnpfSlRmZXRoa1k3U0RaVmN5enp5ckhnZDEwYXVvUzV1Mi0tSHlZdndycXM4QkFsM0NFMzNJZDlGYzZQV0VDRHJFc3h4Z3Zjd0JGZmM4c2JqMDc4MzNBQzRmTEtPWDlxaks4QXljUVVia0JmMkFwY25LMm9XT01qU3JQSTJ4ck9WLXY4OTQxMDFCOXB1YWNyU2d2alZmb3NRY0JXNFVxVDlvQ0E?oc=5",
-          "source": "Renewables Now",
-          "source_type": "rss",
-          "published_at": "2026-12-01T14:19:49+00:00",
-          "confidence": 0.7
-        }
-      ],
-      "top_tier": true,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_c49e439c022edd",
-      "topic": "renewables",
-      "lead_title": "Solar and battery hybrid projects prominent in Australia’s latest tender",
-      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQXRBN3IzZVkwMVpuaDdnUDBBU2Z2Qldscy1DdWxyTlNFa2E2RTBkTzN0eFdra1ZoNTMweEYya0VldUZ1SGhPUFplMlRZY1RIWmp0YnBuV2dDYnA5QU9oM1ZQbkRvVnFhNzlkclI2QWYybDZxODkwN1RvRzRUdU02aW1ZRENtaEgzd2VFYzJVcEhYY0Q5Y0FsSlUtR3k1VmZaS0dpRFVmeDNYUQ?oc=5",
-      "lead_source": "pv magazine Global",
+      "lead_title": "AfDB approves $100m for Egypt’s Energy Valley solar and battery storage project",
+      "lead_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPckVxS01ZaGRta2EyUWI0UC14SnotdDdwM25aMnlod09JcmpzNU1uNVBFd3o4aXo0SjF6Q2ZyQnc0cnZiOGpDSkVLd2FaSEhPc1hSazRpVzluNXFUM1ZVY2ZaR3ZndTVsSDMteGR1RWdDeTdObXhxMndtbk1YQW5XTEV4WmtubTQwRGpFR1N5QzA3M2JWc2tYUmsxTHN4MjZRUDRQeVBpS0ZZaXhLb2xUUU5TVEpFZ3hsV0JWS1ZDMzBxMGNqdWNINTJNM2RjU0F2?oc=5",
+      "lead_source": "Africa Business Communities",
       "canonical_entities": [
         "battery",
         "solar"
@@ -115,13 +22,13 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T01:35:49+00:00",
-      "latest_seen": "2026-12-02T08:56:13+00:00",
-      "age_hours": 2.28,
-      "score": 72.63,
+      "earliest_seen": "2026-12-16T13:04:09+00:00",
+      "latest_seen": "2026-12-16T15:23:04+00:00",
+      "age_hours": 7.34,
+      "score": 69.6,
       "score_components": {
         "source_count_points": 10,
-        "recency_points": 23.63,
+        "recency_points": 20.6,
         "source_quality_points": 21.0,
         "entity_relevance_points": 8,
         "materiality_points": 10.0
@@ -130,21 +37,21 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "e0fbf1a3613430ce",
-          "title": "Solar and battery hybrid projects prominent in Australia’s latest tender",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQXRBN3IzZVkwMVpuaDdnUDBBU2Z2Qldscy1DdWxyTlNFa2E2RTBkTzN0eFdra1ZoNTMweEYya0VldUZ1SGhPUFplMlRZY1RIWmp0YnBuV2dDYnA5QU9oM1ZQbkRvVnFhNzlkclI2QWYybDZxODkwN1RvRzRUdU02aW1ZRENtaEgzd2VFYzJVcEhYY0Q5Y0FsSlUtR3k1VmZaS0dpRFVmeDNYUQ?oc=5",
-          "source": "pv magazine Global",
+          "headline_id": "6559291571ab8051",
+          "title": "AfDB approves $100m for Egypt’s Energy Valley solar and battery storage project",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPckVxS01ZaGRta2EyUWI0UC14SnotdDdwM25aMnlod09JcmpzNU1uNVBFd3o4aXo0SjF6Q2ZyQnc0cnZiOGpDSkVLd2FaSEhPc1hSazRpVzluNXFUM1ZVY2ZaR3ZndTVsSDMteGR1RWdDeTdObXhxMndtbk1YQW5XTEV4WmtubTQwRGpFR1N5QzA3M2JWc2tYUmsxTHN4MjZRUDRQeVBpS0ZZaXhLb2xUUU5TVEpFZ3hsV0JWS1ZDMzBxMGNqdWNINTJNM2RjU0F2?oc=5",
+          "source": "Africa Business Communities",
           "source_type": "rss",
-          "published_at": "2026-12-02T08:56:13+00:00",
+          "published_at": "2026-12-16T15:23:04+00:00",
           "confidence": 0.7
         },
         {
-          "headline_id": "6b1f5aa3fb7c82f9",
-          "title": "Greenvolt Power breaks ground on 100 MW solar farm with 200 MWh of battery storage in New Mexico",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IRXV0X242VDEzcG03SWs2eE9BSWlzaGtGX1NvUndrVlUzSWdTRGRMMDhpM2cyTTZ6ay1xZXN6T0k2SEZxZVkxOUZhNFpYTVdJNEVwZkdlaU9UTjlQcG05TElHdlhKYmllX0N3ZnppT2pBaUZmUlZPYVdsc2FUQ0k?oc=5",
-          "source": "Energies Media",
+          "headline_id": "08327fe9b934c8dd",
+          "title": "Egypt: African Development Bank approves US$100 million for Energy Valley solar and battery storage project",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYTM1WkdzOVFmQlplSWlzSFFWUG5NaF9SbTBOd1dPZlAtVi13Mkp0d0k5RFpMaFRGemJJZ3BRV09IYVBkbWtpejZQWFNJUHl2SUlZMGExYm5NWkFuZjVkZ2pQeHN1NFZfeGtScmw5OVIxaWh6WTR1alpKalA4WHJFc0U3NnlvZFdWdVlkVk5lM1h3eVQyWUhvNDBMX3dmejZIcWdZY19ud1VnQQ?oc=5",
+          "source": "African Development Bank Group",
           "source_type": "rss",
-          "published_at": "2026-12-02T01:35:49+00:00",
+          "published_at": "2026-12-16T13:04:09+00:00",
           "confidence": 0.7
         }
       ],
@@ -152,102 +59,21 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_d8bd735cf3f25c",
+      "cluster_id": "c_23ebaa662ddb1f",
       "topic": "renewables",
-      "lead_title": "Oman Targets 20.7 GW Renewable Energy Pipeline With 1,800 MW Wind Project By 2032",
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcmk0RDRTV3dUZnQtdHU4d1d3bmdYNE02WXEyOUlfcmZqUGJSSENFRFBhblRsT3JBaDlqX0VKVTBWT0hNTVV5ejdFVVUteXRXeFlybVlFX2FmNC16Njh2TDU3Yk9sZGFiTENDdlhpLWI4NkpEeWVvemY4NURTRE9FTnBxWHd4MWtYN0toVWRZVnRwMjBBVDZDMWQzM3R4UzR5d09UTDdLanliWFp0UzhEZ0tLaHYtakVq?oc=5",
-      "lead_source": "SolarQuarter",
+      "lead_title": "Octopus Energy snaps up two solar farms in its $2B US clean energy push",
+      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXRYM1c0ajJtYXc3RkdZNmI0X2pDWEloMlh3Zk84TzdtaXQ5VWdSRlE1X0JhWU5qaHNKay1JRnRGNUZ5aEV2S05JUWM4ajFZZHVNOWtFemdwclA3UWY0NEZCQ3JITmljUG9ZX3lHMEVRdXhyVk9WUHRBclg4aFE5WENJX1BQOERoM1NHWFJHWHhURURFb011bkNpck1WdlcyMjdkRg?oc=5",
+      "lead_source": "Electrek",
       "canonical_entities": [
-        "renewable",
-        "wind"
+        "solar"
       ],
       "source_count": 1,
       "distinct_publishers": 1,
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T08:26:58+00:00",
-      "latest_seen": "2026-12-02T08:26:58+00:00",
-      "age_hours": 2.77,
-      "score": 67.34,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.34,
-        "source_quality_points": 21.0,
-        "entity_relevance_points": 8,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "21ac3f62d67158d9",
-          "title": "Oman Targets 20.7 GW Renewable Energy Pipeline With 1,800 MW Wind Project By 2032",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcmk0RDRTV3dUZnQtdHU4d1d3bmdYNE02WXEyOUlfcmZqUGJSSENFRFBhblRsT3JBaDlqX0VKVTBWT0hNTVV5ejdFVVUteXRXeFlybVlFX2FmNC16Njh2TDU3Yk9sZGFiTENDdlhpLWI4NkpEeWVvemY4NURTRE9FTnBxWHd4MWtYN0toVWRZVnRwMjBBVDZDMWQzM3R4UzR5d09UTDdLanliWFp0UzhEZ0tLaHYtakVq?oc=5",
-          "source": "SolarQuarter",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:26:58+00:00",
-          "confidence": 0.7
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_ed827dec1432ef",
-      "topic": "renewables",
-      "lead_title": "Bipartisan Energy Bill Has Many Winners",
-      "lead_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejhpUW5yVnpBWjd0UUlBRXhhcEdNSnVWLWhXMWZFZGF2aFNCbV9MU0pHbXA3WnB4c3MydndmdGNMX3BkNlFLZHFYejVXclhoWWdKVFlRWlBKcTVfWVItM2xvNDhSWFlHZ3hvYzJlbFVjMXFHQ0RScFVLR0RYbGUteXFPLUxMWHlXbTNMZDUySQ?oc=5",
-      "lead_source": "WSJ",
-      "canonical_entities": [],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T10:30:00+00:00",
-      "latest_seen": "2026-12-02T10:30:00+00:00",
-      "age_hours": 0.72,
-      "score": 67.17,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.57,
-        "source_quality_points": 27.6,
-        "entity_relevance_points": 0,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "53ddb6e5a659c4f2",
-          "title": "Bipartisan Energy Bill Has Many Winners",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejhpUW5yVnpBWjd0UUlBRXhhcEdNSnVWLWhXMWZFZGF2aFNCbV9MU0pHbXA3WnB4c3MydndmdGNMX3BkNlFLZHFYejVXclhoWWdKVFlRWlBKcTVfWVItM2xvNDhSWFlHZ3hvYzJlbFVjMXFHQ0RScFVLR0RYbGUteXFPLUxMWHlXbTNMZDUySQ?oc=5",
-          "source": "WSJ",
-          "source_type": "rss",
-          "published_at": "2026-12-02T10:30:00+00:00",
-          "confidence": 0.92
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_276a660d07ae24",
-      "topic": "renewables",
-      "lead_title": "Renewables shield Britain from gas shock, but grid bottlenecks push balancing costs to £740M",
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPenR4ejB0a2dRSlYzblN2TlZmSVMtbDhGQ0cxN3lhV0dyelRoLWM4dk1jZ0VBVzFyVkJxdk84WXN1VzR6QnRLaUNOLURSUFJtNUhFZE8zRE1KeDhmYlpZT280SnZBbDBEZWlDSnVQeGNtb2hfSXV2YmF4LXdkM3Rjam13Z3Y1RGRxREpPZGNnZG9abXVNVGhHVmN6cUJRaHd2U3U2V25LbU1oWXJtNEduVHFERXo2TDY1?oc=5",
-      "lead_source": "Drax Global",
-      "canonical_entities": [
-        "renewable"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T11:04:50+00:00",
-      "latest_seen": "2026-12-02T11:04:50+00:00",
+      "earliest_seen": "2026-12-16T22:35:00+00:00",
+      "latest_seen": "2026-12-16T22:35:00+00:00",
       "age_hours": 0.14,
       "score": 63.42,
       "score_components": {
@@ -261,25 +87,26 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "b30fb43bf3640d6d",
-          "title": "Renewables shield Britain from gas shock, but grid bottlenecks push balancing costs to £740M",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPenR4ejB0a2dRSlYzblN2TlZmSVMtbDhGQ0cxN3lhV0dyelRoLWM4dk1jZ0VBVzFyVkJxdk84WXN1VzR6QnRLaUNOLURSUFJtNUhFZE8zRE1KeDhmYlpZT280SnZBbDBEZWlDSnVQeGNtb2hfSXV2YmF4LXdkM3Rjam13Z3Y1RGRxREpPZGNnZG9abXVNVGhHVmN6cUJRaHd2U3U2V25LbU1oWXJtNEduVHFERXo2TDY1?oc=5",
-          "source": "Drax Global",
+          "headline_id": "59fb87ca5aaa6792",
+          "title": "Octopus Energy snaps up two solar farms in its $2B US clean energy push",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXRYM1c0ajJtYXc3RkdZNmI0X2pDWEloMlh3Zk84TzdtaXQ5VWdSRlE1X0JhWU5qaHNKay1JRnRGNUZ5aEV2S05JUWM4ajFZZHVNOWtFemdwclA3UWY0NEZCQ3JITmljUG9ZX3lHMEVRdXhyVk9WUHRBclg4aFE5WENJX1BQOERoM1NHWFJHWHhURURFb011bkNpck1WdlcyMjdkRg?oc=5",
+          "source": "Electrek",
           "source_type": "rss",
-          "published_at": "2026-12-02T11:04:50+00:00",
+          "published_at": "2026-12-16T22:35:00+00:00",
           "confidence": 0.65
         }
       ],
-      "top_tier": false,
+      "top_tier": true,
       "low_priority": false
     },
     {
-      "cluster_id": "c_214047f2981f15",
+      "cluster_id": "c_24b0a7e21ed073",
       "topic": "renewables",
-      "lead_title": "Will Revolution Wind lower your RI power bill? What estimates show",
-      "lead_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM2Z3Y1BvMXkxYmMwdHBxSVliZ2lfcVJqaHJ4MF9NU1UtVmZITGVZZnJ4LWdSekw5RjVmenJ0N2FROGpWekVOQU9DNlBEVTNvbjBjeWlxNkN3d05TenF1QldNdGE2VXBncVRqd2FIMVJsWHZFblFZcEdsRUM0dkhfUHNlUWNIY2N4RGpXVlJXU3RCdWprdkdQN3B0M0lCUVRmaTlZdWVLMFRMTzRGcVoxMmpoV0Z2QlQycnFoVHFxUE1ULU91dFB0N1NhS0JnR2FqMnBlQk1TYmlJOFFsai1veWduVXpLc0dWQzFz?oc=5",
-      "lead_source": "The Providence Journal",
+      "lead_title": "Vena Energy locks in PLN power deals for 130 MW of wind and 43 MWh of battery storage",
+      "lead_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jVndrWGNwYlZiMnFtclhvU3g4bTJQeHg5UVdMY1NRbUJ4cHpudEJuUG5ZRm5pMDRHakc2OThlZ3J6VzRESXpzMnpuYlhMRV95dTd4TnhqU2JmWHhhZ0poZkdZMmhNU0ljV3labTdJakFab3FTWjJ6UXBkWDk?oc=5",
+      "lead_source": "Energies Media",
       "canonical_entities": [
+        "battery",
         "wind"
       ],
       "source_count": 1,
@@ -287,39 +114,123 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T11:04:00+00:00",
-      "latest_seen": "2026-12-02T11:04:00+00:00",
-      "age_hours": 0.15,
-      "score": 63.41,
+      "earliest_seen": "2026-12-16T12:48:59+00:00",
+      "latest_seen": "2026-12-16T12:48:59+00:00",
+      "age_hours": 9.91,
+      "score": 63.06,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 24.91,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
+        "recency_points": 19.06,
+        "source_quality_points": 21.0,
+        "entity_relevance_points": 8,
         "materiality_points": 10.0
       },
       "novelty": "new",
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "deeae3340f810261",
-          "title": "Will Revolution Wind lower your RI power bill? What estimates show",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM2Z3Y1BvMXkxYmMwdHBxSVliZ2lfcVJqaHJ4MF9NU1UtVmZITGVZZnJ4LWdSekw5RjVmenJ0N2FROGpWekVOQU9DNlBEVTNvbjBjeWlxNkN3d05TenF1QldNdGE2VXBncVRqd2FIMVJsWHZFblFZcEdsRUM0dkhfUHNlUWNIY2N4RGpXVlJXU3RCdWprdkdQN3B0M0lCUVRmaTlZdWVLMFRMTzRGcVoxMmpoV0Z2QlQycnFoVHFxUE1ULU91dFB0N1NhS0JnR2FqMnBlQk1TYmlJOFFsai1veWduVXpLc0dWQzFz?oc=5",
-          "source": "The Providence Journal",
+          "headline_id": "4200a8550385cd4f",
+          "title": "Vena Energy locks in PLN power deals for 130 MW of wind and 43 MWh of battery storage",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jVndrWGNwYlZiMnFtclhvU3g4bTJQeHg5UVdMY1NRbUJ4cHpudEJuUG5ZRm5pMDRHakc2OThlZ3J6VzRESXpzMnpuYlhMRV95dTd4TnhqU2JmWHhhZ0poZkdZMmhNU0ljV3labTdJakFab3FTWjJ6UXBkWDk?oc=5",
+          "source": "Energies Media",
           "source_type": "rss",
-          "published_at": "2026-12-02T11:04:00+00:00",
-          "confidence": 0.65
+          "published_at": "2026-12-16T12:48:59+00:00",
+          "confidence": 0.7
+        }
+      ],
+      "top_tier": true,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_a9e9a57ab1748d",
+      "topic": "renewables",
+      "lead_title": "Pikedale Wind Farm: $1.3GW Queensland Renewable Energy Construction Abandoned by Squadron Energy",
+      "lead_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa19jVFgxcVI4TGl5bHBtQnhyczJ3c3FTTDFHWWtPZUxvbGpodE9vVlBVbkdwVkN4cktNYzdSMjZMMXBzU1dfcUxEQXJLYXM5S3BDcmxGTWl6ZFRPNnNPX2pEckRMYktrQm1xNExCVE5PbkVxdUpERnJ2LXpCaG5UUFZQb0daVkpHUFlrMjI1dzdjZTU4ekhqdWYxQl9tVTNxdEYyb2kybHU0VWlDVnh2RW5BRDBFOVdKNE9RMzJGTU8zRHJZUER5NU5oZmU?oc=5",
+      "lead_source": "Construction Review",
+      "canonical_entities": [
+        "renewable",
+        "wind"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T11:30:09+00:00",
+      "latest_seen": "2026-12-16T11:30:09+00:00",
+      "age_hours": 11.22,
+      "score": 62.27,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 18.27,
+        "source_quality_points": 21.0,
+        "entity_relevance_points": 8,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "dc056cf486a9c001",
+          "title": "Pikedale Wind Farm: $1.3GW Queensland Renewable Energy Construction Abandoned by Squadron Energy",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa19jVFgxcVI4TGl5bHBtQnhyczJ3c3FTTDFHWWtPZUxvbGpodE9vVlBVbkdwVkN4cktNYzdSMjZMMXBzU1dfcUxEQXJLYXM5S3BDcmxGTWl6ZFRPNnNPX2pEckRMYktrQm1xNExCVE5PbkVxdUpERnJ2LXpCaG5UUFZQb0daVkpHUFlrMjI1dzdjZTU4ekhqdWYxQl9tVTNxdEYyb2kybHU0VWlDVnh2RW5BRDBFOVdKNE9RMzJGTU8zRHJZUER5NU5oZmU?oc=5",
+          "source": "Construction Review",
+          "source_type": "rss",
+          "published_at": "2026-12-16T11:30:09+00:00",
+          "confidence": 0.7
         }
       ],
       "top_tier": false,
       "low_priority": false
     },
     {
-      "cluster_id": "c_ba55a9d56f3358",
+      "cluster_id": "c_7b9d870dcdefc5",
       "topic": "renewables",
-      "lead_title": "Harmony Energy energises Foriaux battery energy storage site in Normandy",
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbEZjdkY3QjItU3dnNnBlSVN2LUx2UFJpX1NySm1BdG1Ubk84Z01GQUpfOHNTdWNhYTJrUVNEbEU3XzJxTVo5Zlhhdk9wUXI2WU16UzNVcWZJVm1kWllmbzlVX0k3VEpwUXB0OU82SFo4eU5BeG5BOUZwMjJ5S1RKOUpQWk9HRm9vRXR1bkUyZEZpTTI2S201R2RPZldrQzI4YjJfa1Zua2dhNmYwSFFIX1E1dw?oc=5",
-      "lead_source": "Renewable Energy Magazine",
+      "lead_title": "EIB lends EUR 95m for large wind-solar hybrid in Lithuania",
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNnR3N2E2blgtOGxoS3pLRkdhVndpR0REUXVadVItTFRISXY5RWZadFBjWFlzU2xFTGJOM0VkTGVraXo5LVZxTTFjRUFrak9ISURHMnliZFNadW4zdm5KWDc2ZHBXdVdtMDdycGprNHdvaWxRVGZHeW1SYTNjakRCLS1hV0c5NzBpMGszNzhJUlppd0NLbGEwZl9lZkRlMHc?oc=5",
+      "lead_source": "Renewables Now",
+      "canonical_entities": [
+        "solar",
+        "wind"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T11:03:19+00:00",
+      "latest_seen": "2026-12-16T11:03:19+00:00",
+      "age_hours": 11.67,
+      "score": 62.0,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 18.0,
+        "source_quality_points": 21.0,
+        "entity_relevance_points": 8,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "3bbc61b282540912",
+          "title": "EIB lends EUR 95m for large wind-solar hybrid in Lithuania",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNnR3N2E2blgtOGxoS3pLRkdhVndpR0REUXVadVItTFRISXY5RWZadFBjWFlzU2xFTGJOM0VkTGVraXo5LVZxTTFjRUFrak9ISURHMnliZFNadW4zdm5KWDc2ZHBXdVdtMDdycGprNHdvaWxRVGZHeW1SYTNjakRCLS1hV0c5NzBpMGszNzhJUlppd0NLbGEwZl9lZkRlMHc?oc=5",
+          "source": "Renewables Now",
+          "source_type": "rss",
+          "published_at": "2026-12-16T11:03:19+00:00",
+          "confidence": 0.7
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_c3e09e0b7fa522",
+      "topic": "renewables",
+      "lead_title": "Battery Boom-er Makes Clean-Energy Pitch",
+      "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1JEVXlLcXN0R19LSTgzMFBYOGcybERIa0U5SDVaamxsSWtLTWJBY3hKYzRQRDBZaE1POWZXeEJSNXdaajhqbGJYNEFmQ3BWQWJUdW9pQThMS0ZnRG5CcGpDUXMxT1pnSXA5dExId0VPbTVnUVdMbzBnSFloRG1FOFBaLWMxNXgtNTBGQk5fOWVsQQ?oc=5",
+      "lead_source": "New Haven Independent",
       "canonical_entities": [
         "battery"
       ],
@@ -328,13 +239,13 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T10:57:35+00:00",
-      "latest_seen": "2026-12-02T10:57:35+00:00",
-      "age_hours": 0.26,
-      "score": 63.34,
+      "earliest_seen": "2026-12-16T18:19:10+00:00",
+      "latest_seen": "2026-12-16T18:19:10+00:00",
+      "age_hours": 4.4,
+      "score": 60.86,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 24.84,
+        "recency_points": 22.36,
         "source_quality_points": 19.5,
         "entity_relevance_points": 4,
         "materiality_points": 10.0
@@ -343,12 +254,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "2d6c471d6f4c7a4c",
-          "title": "Harmony Energy energises Foriaux battery energy storage site in Normandy",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbEZjdkY3QjItU3dnNnBlSVN2LUx2UFJpX1NySm1BdG1Ubk84Z01GQUpfOHNTdWNhYTJrUVNEbEU3XzJxTVo5Zlhhdk9wUXI2WU16UzNVcWZJVm1kWllmbzlVX0k3VEpwUXB0OU82SFo4eU5BeG5BOUZwMjJ5S1RKOUpQWk9HRm9vRXR1bkUyZEZpTTI2S201R2RPZldrQzI4YjJfa1Zua2dhNmYwSFFIX1E1dw?oc=5",
-          "source": "Renewable Energy Magazine",
+          "headline_id": "65989f873b3b92ff",
+          "title": "Battery Boom-er Makes Clean-Energy Pitch",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1JEVXlLcXN0R19LSTgzMFBYOGcybERIa0U5SDVaamxsSWtLTWJBY3hKYzRQRDBZaE1POWZXeEJSNXdaajhqbGJYNEFmQ3BWQWJUdW9pQThMS0ZnRG5CcGpDUXMxT1pnSXA5dExId0VPbTVnUVdMbzBnSFloRG1FOFBaLWMxNXgtNTBGQk5fOWVsQQ?oc=5",
+          "source": "New Haven Independent",
           "source_type": "rss",
-          "published_at": "2026-12-02T10:57:35+00:00",
+          "published_at": "2026-12-16T18:19:10+00:00",
           "confidence": 0.65
         }
       ],
@@ -356,93 +267,11 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_36b1ff5b2d5637",
+      "cluster_id": "c_68cec8c9c76fb5",
       "topic": "renewables",
-      "lead_title": "Oman plans major renewables push, 4.7 GW of RTC projects",
-      "lead_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeE1jNWdFM0pZd3pJQ2xaZE1MUlVucjkwU0hmbURMLTBTaVJJQkd1TnpUNlRocUkyX2h1ZDVYT2QxMXZZVW9hYlVpQ2dPQnE3QWxEaC1xdjBMUzFJQTJSV21QYlJMU0I4RmdCN0MwMFFMd0k3YlJtZWlSaWczYVBSV1JQZGh2UjdDdmtYWjNOTGVVSjZlTUJObzZpMA?oc=5",
-      "lead_source": "Renewables Now",
-      "canonical_entities": [
-        "renewable"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T10:44:11+00:00",
-      "latest_seen": "2026-12-02T10:44:11+00:00",
-      "age_hours": 0.48,
-      "score": 63.21,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.71,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "dbd1e7bb7c912243",
-          "title": "Oman plans major renewables push, 4.7 GW of RTC projects",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeE1jNWdFM0pZd3pJQ2xaZE1MUlVucjkwU0hmbURMLTBTaVJJQkd1TnpUNlRocUkyX2h1ZDVYT2QxMXZZVW9hYlVpQ2dPQnE3QWxEaC1xdjBMUzFJQTJSV21QYlJMU0I4RmdCN0MwMFFMd0k3YlJtZWlSaWczYVBSV1JQZGh2UjdDdmtYWjNOTGVVSjZlTUJObzZpMA?oc=5",
-          "source": "Renewables Now",
-          "source_type": "rss",
-          "published_at": "2026-12-02T10:44:11+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_3c6dbcd6cd790d",
-      "topic": "renewables",
-      "lead_title": "Swedfund invests €18 million in wind power in Ukraine",
-      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZW5TVzRsclNfVHhZQzhBUWJkNWRzcXMxWkV1aHJwSk9xTVZnRlFCaDhmTmk5cjhHcEpfQjJGc2FyYTRGaFhXcTFJVlJkbjVpbTVhUjdJcTZMTkFvQ00taE9oY1JFQVpqWnJyWGZtbXA5OXBSUkVpc2lQcDFYSWIwTkpGbmhpV0hKT0dNTkdMdzNKSFNnZzJET3JSeGw?oc=5",
-      "lead_source": "Energy Global",
-      "canonical_entities": [
-        "wind"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T10:25:42+00:00",
-      "latest_seen": "2026-12-02T10:25:42+00:00",
-      "age_hours": 0.79,
-      "score": 63.02,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.52,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "dff6ee14a41c8a06",
-          "title": "Swedfund invests €18 million in wind power in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZW5TVzRsclNfVHhZQzhBUWJkNWRzcXMxWkV1aHJwSk9xTVZnRlFCaDhmTmk5cjhHcEpfQjJGc2FyYTRGaFhXcTFJVlJkbjVpbTVhUjdJcTZMTkFvQ00taE9oY1JFQVpqWnJyWGZtbXA5OXBSUkVpc2lQcDFYSWIwTkpGbmhpV0hKT0dNTkdMdzNKSFNnZzJET3JSeGw?oc=5",
-          "source": "Energy Global",
-          "source_type": "rss",
-          "published_at": "2026-12-02T10:25:42+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_0148a3717a7bbd",
-      "topic": "renewables",
-      "lead_title": "Once idle, rural rooftops become profitable solar power generators",
-      "lead_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTE5USWE4TVB4Rm1jdWItU1FmbWcxcGFVV2w5NmdGdlRIMHNXcUdrUDVoZ29HNE5qa29GcDdpdnFrNUZtMk9HN0VwZ1pNUnZmT0prTGVsajJXVGZfM3hCNDR0WmdBQWF3YTZTVVRJNHZjWGtEeG94R2hidkcyZw?oc=5",
-      "lead_source": "China Daily",
+      "lead_title": "Trade Up: Spartan Academy launches in Jacksonville to train next generation of solar workers",
+      "lead_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZzBOQUJnWm5FZzBBSVVoZ3lUVmhGc2NnU1lnZFFGTHZ2SFdLS2Z6WjFnaS1TNmZMZDRPRE1yUzlWQmowTGlaZFk1cFptclNPY0tHWUtmamFjYmw3cTY0MGl1dXRqZXZza01BY09iSW5jWFloVktHdGtTNmsxdU00ZVpZNVVleGxYakRKd1dTaUZ5Wnlja3pQTlVWclpoNTNqSEliMHV0bFBmX1R4VVRrOXFoUDhXTGRkYTF4czVWT3ZTbW1oOGFCUGNTbjY5eXJidXlvYQ?oc=5",
+      "lead_source": "News4JAX",
       "canonical_entities": [
         "solar"
       ],
@@ -451,13 +280,13 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T10:18:40+00:00",
-      "latest_seen": "2026-12-02T10:18:40+00:00",
-      "age_hours": 0.91,
-      "score": 62.95,
+      "earliest_seen": "2026-12-16T17:51:42+00:00",
+      "latest_seen": "2026-12-16T17:51:42+00:00",
+      "age_hours": 4.86,
+      "score": 60.58,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 24.45,
+        "recency_points": 22.08,
         "source_quality_points": 19.5,
         "entity_relevance_points": 4,
         "materiality_points": 10.0
@@ -466,12 +295,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "8c7550f74b1148ad",
-          "title": "Once idle, rural rooftops become profitable solar power generators",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTE5USWE4TVB4Rm1jdWItU1FmbWcxcGFVV2w5NmdGdlRIMHNXcUdrUDVoZ29HNE5qa29GcDdpdnFrNUZtMk9HN0VwZ1pNUnZmT0prTGVsajJXVGZfM3hCNDR0WmdBQWF3YTZTVVRJNHZjWGtEeG94R2hidkcyZw?oc=5",
-          "source": "China Daily",
+          "headline_id": "dd840071e404fe61",
+          "title": "Trade Up: Spartan Academy launches in Jacksonville to train next generation of solar workers",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZzBOQUJnWm5FZzBBSVVoZ3lUVmhGc2NnU1lnZFFGTHZ2SFdLS2Z6WjFnaS1TNmZMZDRPRE1yUzlWQmowTGlaZFk1cFptclNPY0tHWUtmamFjYmw3cTY0MGl1dXRqZXZza01BY09iSW5jWFloVktHdGtTNmsxdU00ZVpZNVVleGxYakRKd1dTaUZ5Wnlja3pQTlVWclpoNTNqSEliMHV0bFBmX1R4VVRrOXFoUDhXTGRkYTF4czVWT3ZTbW1oOGFCUGNTbjY5eXJidXlvYQ?oc=5",
+          "source": "News4JAX",
           "source_type": "rss",
-          "published_at": "2026-12-02T10:18:40+00:00",
+          "published_at": "2026-12-16T17:51:42+00:00",
           "confidence": 0.65
         }
       ],
@@ -479,52 +308,11 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_ac15efe86388e4",
+      "cluster_id": "c_243216e955df5d",
       "topic": "renewables",
-      "lead_title": "Andersen and Verdian host Catalan renewables forum",
-      "lead_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZWl6MDV2akJMQVh1V0FObFVTbGtGNmREOTBDZGUtTEFLenhmZm1ObmZIXzFITF9waFBmWHRJTXpidTNYdWM3eTNNVk9FZGlObHdzdUZPZ3otQ1A1SUZtdW5DdjY3eUNReENMVk1pVUoxUFl4dmU2SEFYNXhBTUppUnVFaw?oc=5",
-      "lead_source": "Iberian Lawyer",
-      "canonical_entities": [
-        "renewable"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T10:15:54+00:00",
-      "latest_seen": "2026-12-02T10:15:54+00:00",
-      "age_hours": 0.96,
-      "score": 62.93,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.43,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "bd30764945dd96be",
-          "title": "Andersen and Verdian host Catalan renewables forum",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZWl6MDV2akJMQVh1V0FObFVTbGtGNmREOTBDZGUtTEFLenhmZm1ObmZIXzFITF9waFBmWHRJTXpidTNYdWM3eTNNVk9FZGlObHdzdUZPZ3otQ1A1SUZtdW5DdjY3eUNReENMVk1pVUoxUFl4dmU2SEFYNXhBTUppUnVFaw?oc=5",
-          "source": "Iberian Lawyer",
-          "source_type": "rss",
-          "published_at": "2026-12-02T10:15:54+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_5fb61df526d10c",
-      "topic": "renewables",
-      "lead_title": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs",
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWFWSUdCR2hYVVZCMlFxRmZUTzBnYW9BRlBKVWVqQkFIdnM2eXZrYnA1Zktna2xWXzZSRDVrandnN3FxVm9FZWpGbFVWX3VBUGdkUE9UQWhETURqYm50UzdDci1ybjdDdTR5ZTYwSzJhOHFrOW5oYTNsTTQwNUNBaFVJeDktQUJJMm1UUFVuWExMTnFaT1QydFFDYktzMEQ4Q1NWZUltcHJId0FmZkRtd3F5VVNXanhD?oc=5",
-      "lead_source": "Renewable Energy Magazine",
+      "lead_title": "$10 million solar energy project planned on Milwaukee’s far northwest side",
+      "lead_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzI0V3pHc2RjX1BGYk5iRlJROTcyMkZIVy04LTlEZkZfWXlaVGlYSlllZk94SkJRaUhaNkVOMllSNU4xMTNOdkstZ25IQWk5RWJKQUNKVTBvT0dtQi1TQjF2X2ExSnZhLVA3N3VJNGp3WHBaeXJORW1uUHBwMmxLcXZxRktYZkpzSkRRdE43TUxBSWYzbEE1MlNB?oc=5",
+      "lead_source": "BizTimes - Milwaukee Business News",
       "canonical_entities": [
         "solar"
       ],
@@ -533,460 +321,9 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T10:07:24+00:00",
-      "latest_seen": "2026-12-02T10:07:24+00:00",
-      "age_hours": 1.1,
-      "score": 62.84,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.34,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "48b942e2ce8c6765",
-          "title": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWFWSUdCR2hYVVZCMlFxRmZUTzBnYW9BRlBKVWVqQkFIdnM2eXZrYnA1Zktna2xWXzZSRDVrandnN3FxVm9FZWpGbFVWX3VBUGdkUE9UQWhETURqYm50UzdDci1ybjdDdTR5ZTYwSzJhOHFrOW5oYTNsTTQwNUNBaFVJeDktQUJJMm1UUFVuWExMTnFaT1QydFFDYktzMEQ4Q1NWZUltcHJId0FmZkRtd3F5VVNXanhD?oc=5",
-          "source": "Renewable Energy Magazine",
-          "source_type": "rss",
-          "published_at": "2026-12-02T10:07:24+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_1fd622ef98dc67",
-      "topic": "renewables",
-      "lead_title": "Decades of Atmospheric Data Reveal Côte d’Ivoire’s Untapped Rural Wind Potential",
-      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDV5YzEzbGtJWGNhYXNxZWNRcDNPcWtVcWZBMVFHV0FtVkgzeEg2c0QyT0R0S1Jsc0VDV2lzOTczSFdpY2loRUR5b2ZYdGJNR2JOUS0wRjYxWmhhSm5kbjVpT1o0UnBjTkFqSHpGUXRnaGFNNFdwNVlOdlV3ZnZMRk9OcDlUdzk5ckgyUV80T0J1Skxzanp2SDcwRE9mRGxuMDhMeExn?oc=5",
-      "lead_source": "Bioengineer.org",
-      "canonical_entities": [
-        "wind"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T09:48:25+00:00",
-      "latest_seen": "2026-12-02T09:48:25+00:00",
-      "age_hours": 1.41,
-      "score": 62.65,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.15,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "281f6dbc015b32d1",
-          "title": "Decades of Atmospheric Data Reveal Côte d’Ivoire’s Untapped Rural Wind Potential",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDV5YzEzbGtJWGNhYXNxZWNRcDNPcWtVcWZBMVFHV0FtVkgzeEg2c0QyT0R0S1Jsc0VDV2lzOTczSFdpY2loRUR5b2ZYdGJNR2JOUS0wRjYxWmhhSm5kbjVpT1o0UnBjTkFqSHpGUXRnaGFNNFdwNVlOdlV3ZnZMRk9OcDlUdzk5ckgyUV80T0J1Skxzanp2SDcwRE9mRGxuMDhMeExn?oc=5",
-          "source": "Bioengineer.org",
-          "source_type": "rss",
-          "published_at": "2026-12-02T09:48:25+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_a917d9315fe5b1",
-      "topic": "renewables",
-      "lead_title": "Energyear turns London into the global hub for investment in renewable energy and energy storage",
-      "lead_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWUVkT0JYdnZyNWZRSkpVYUYxbXZsTjRzbW1lOVg2ZzRGdFBNaHl4SXMtZi1rd0FNelNNNmtuMWJYRFBqSnZSQ01rU3Y1RDdGbnZCNTNWazhoMmRDUF9ITnRKc2pMY2F6U2lJWW9BZTBFVEhzTzR3SUdhMFJZTmVrdzQwRkhacjMzUmsxMi1ORUtvdkY2RWZ4Y3dKZVZ4eDVlMXZGc2tsWnYxX1g3UHhuWTJkNjc4STNuVTlsZnZpNU11aWlHSHNldXdLRnFXd2dVZ19LVkN4Zw?oc=5",
-      "lead_source": "Review Energy",
-      "canonical_entities": [
-        "renewable"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T09:33:17+00:00",
-      "latest_seen": "2026-12-02T09:33:17+00:00",
-      "age_hours": 1.67,
-      "score": 62.5,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 24.0,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "3892ccfa746e14d8",
-          "title": "Energyear turns London into the global hub for investment in renewable energy and energy storage",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWUVkT0JYdnZyNWZRSkpVYUYxbXZsTjRzbW1lOVg2ZzRGdFBNaHl4SXMtZi1rd0FNelNNNmtuMWJYRFBqSnZSQ01rU3Y1RDdGbnZCNTNWazhoMmRDUF9ITnRKc2pMY2F6U2lJWW9BZTBFVEhzTzR3SUdhMFJZTmVrdzQwRkhacjMzUmsxMi1ORUtvdkY2RWZ4Y3dKZVZ4eDVlMXZGc2tsWnYxX1g3UHhuWTJkNjc4STNuVTlsZnZpNU11aWlHSHNldXdLRnFXd2dVZ19LVkN4Zw?oc=5",
-          "source": "Review Energy",
-          "source_type": "rss",
-          "published_at": "2026-12-02T09:33:17+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_9b70de330cf1a9",
-      "topic": "renewables",
-      "lead_title": "European innovation to stay in the global battery race discussed at EESC",
-      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVVpQYUpGbjlUYV9DVnk1UVhkQldkOERWdXhob04wN1d6akdxbHRveW5nU1VHMVNkcUJOQ3pwTmVkT3BjZ1lZb2cweGEyTlZMVWtQenNUanlZUjVVbm1WSURIZGgxbDhMeDlzOVJvanYySFFneE85cDVzcl9GNkp0Ym9WM3JoaDhRNVN1X2VwcmRsWVQxZ25tMnJMc2dkelk?oc=5",
-      "lead_source": "www.renewableenergymagazine.com",
-      "canonical_entities": [
-        "battery"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T09:03:08+00:00",
-      "latest_seen": "2026-12-02T09:03:08+00:00",
-      "age_hours": 2.17,
-      "score": 62.2,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.7,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "ed96350637eddfac",
-          "title": "European innovation to stay in the global battery race discussed at EESC",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVVpQYUpGbjlUYV9DVnk1UVhkQldkOERWdXhob04wN1d6akdxbHRveW5nU1VHMVNkcUJOQ3pwTmVkT3BjZ1lZb2cweGEyTlZMVWtQenNUanlZUjVVbm1WSURIZGgxbDhMeDlzOVJvanYySFFneE85cDVzcl9GNkp0Ym9WM3JoaDhRNVN1X2VwcmRsWVQxZ25tMnJMc2dkelk?oc=5",
-          "source": "www.renewableenergymagazine.com",
-          "source_type": "rss",
-          "published_at": "2026-12-02T09:03:08+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_3543454a912621",
-      "topic": "renewables",
-      "lead_title": "TELF AG on How Heat Recovery Could Transform Solar Energy Systems",
-      "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeXNpV094VGZ2THlycW5ReU5jZGFHTVlHbjVVRWJ6UGZRRWQwTlR5aDRPSUk0eklXeXJjOE1QeFBULXBqOU90SnMxd0xEZVQxb0VmM0NjSlFIb203MHRvMFRieW9hWVBJaGk0OUdvN3ZtNkI5c3haQWNVU0dUeEN6bGN3YzNrc3QydHNyU0xPTjFFRnBRaGtz?oc=5",
-      "lead_source": "Vocal",
-      "canonical_entities": [
-        "solar"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:34:23+00:00",
-      "latest_seen": "2026-12-02T08:34:23+00:00",
-      "age_hours": 2.65,
-      "score": 61.91,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.41,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "d856661364f16e83",
-          "title": "TELF AG on How Heat Recovery Could Transform Solar Energy Systems",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeXNpV094VGZ2THlycW5ReU5jZGFHTVlHbjVVRWJ6UGZRRWQwTlR5aDRPSUk0eklXeXJjOE1QeFBULXBqOU90SnMxd0xEZVQxb0VmM0NjSlFIb203MHRvMFRieW9hWVBJaGk0OUdvN3ZtNkI5c3haQWNVU0dUeEN6bGN3YzNrc3QydHNyU0xPTjFFRnBRaGtz?oc=5",
-          "source": "Vocal",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:34:23+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_ca69a34ff03af9",
-      "topic": "renewables",
-      "lead_title": "Interior Ministry seeks to raise household solar subsidy to 70,000 baht",
-      "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56dFZSWFZDZGVZSDFOV2k3VnF0Y1Y0MjROZ2ZXQmsySGpoTWZYbGk5WHpPT0Ftd2o1YUcyaFIxczRTamFtSUlmS2ZyenhjMmN6UTQ1RFFlbElIWDA0X1pMeA?oc=5",
-      "lead_source": "Nation Thailand",
-      "canonical_entities": [
-        "solar"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:33:00+00:00",
-      "latest_seen": "2026-12-02T08:33:00+00:00",
-      "age_hours": 2.67,
-      "score": 61.9,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.4,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "88bf16db9d8f36ac",
-          "title": "Interior Ministry seeks to raise household solar subsidy to 70,000 baht",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56dFZSWFZDZGVZSDFOV2k3VnF0Y1Y0MjROZ2ZXQmsySGpoTWZYbGk5WHpPT0Ftd2o1YUcyaFIxczRTamFtSUlmS2ZyenhjMmN6UTQ1RFFlbElIWDA0X1pMeA?oc=5",
-          "source": "Nation Thailand",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:33:00+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_76fa07e1d9e55a",
-      "topic": "renewables",
-      "lead_title": "1,040 GW Renewables, 187 GW Storage: BCG Maps India's Energy Expansion",
-      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc3F3SldIWWZ0Z0lCNUNYX3ZJWGM2c29yWGJvN2tlaHlDblNkY2VUVmpyNjlWOENBODRfR3VndTE1QnRTdkp2LTFiLThHVlNRTFdfNktEYllWZm0wT05YaTVjTFg2NXRaLUlJX0xmUXEyY2FkTl9Ia1pJcDNkS3Nrc20yb1RRLTVKOW5GZ2VQNVRNYk54RXNVbkdKN0lNQWJlMTZtZzJlNW9jY1NQcGduTnk0UTljQ043QkR5aw?oc=5",
-      "lead_source": "Saur Energy",
-      "canonical_entities": [
-        "renewable"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:20:48+00:00",
-      "latest_seen": "2026-12-02T08:20:48+00:00",
-      "age_hours": 2.87,
-      "score": 61.78,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.28,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "52b3f704bd43133c",
-          "title": "1,040 GW Renewables, 187 GW Storage: BCG Maps India's Energy Expansion",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc3F3SldIWWZ0Z0lCNUNYX3ZJWGM2c29yWGJvN2tlaHlDblNkY2VUVmpyNjlWOENBODRfR3VndTE1QnRTdkp2LTFiLThHVlNRTFdfNktEYllWZm0wT05YaTVjTFg2NXRaLUlJX0xmUXEyY2FkTl9Ia1pJcDNkS3Nrc20yb1RRLTVKOW5GZ2VQNVRNYk54RXNVbkdKN0lNQWJlMTZtZzJlNW9jY1NQcGduTnk0UTljQ043QkR5aw?oc=5",
-          "source": "Saur Energy",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:20:48+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_93609555d595de",
-      "topic": "renewables",
-      "lead_title": "Levanta, Citicore pick partners for 56-MW Philippine wind project",
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVljZExLWGpnNmJXMkVfamNselhoQnRIOHFSSEFzU2tLNFlaRjdtSGRhcllhSzU1Z0MyNXoyMlpvNWduSzVHdHY4NVFiZGlwLURHZDZrVTJJaDh5T05zMFhUaEtNODkwSTA4YW9feE1jMlpSM3R1VFpBNV9uLTJtUGtENmZYOHd0UGZmQU81d3dBM0xDZlpVenBuLTJQRHItREotWWl3SQ?oc=5",
-      "lead_source": "Renewables Now",
-      "canonical_entities": [
-        "wind"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:19:59+00:00",
-      "latest_seen": "2026-12-02T08:19:59+00:00",
-      "age_hours": 2.89,
-      "score": 61.77,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.27,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "863eafef7fa0fc8f",
-          "title": "Levanta, Citicore pick partners for 56-MW Philippine wind project",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVljZExLWGpnNmJXMkVfamNselhoQnRIOHFSSEFzU2tLNFlaRjdtSGRhcllhSzU1Z0MyNXoyMlpvNWduSzVHdHY4NVFiZGlwLURHZDZrVTJJaDh5T05zMFhUaEtNODkwSTA4YW9feE1jMlpSM3R1VFpBNV9uLTJtUGtENmZYOHd0UGZmQU81d3dBM0xDZlpVenBuLTJQRHItREotWWl3SQ?oc=5",
-          "source": "Renewables Now",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:19:59+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_70d05f66017bc9",
-      "topic": "renewables",
-      "lead_title": "Australia allocates 5.4 GW of renewables in latest CIS tender",
-      "lead_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVkZ2UUFCUTdGRFN3bG5PeGVoU3ZnMDVPZTZCbzJzdWkyUk93TFByd21kOGhlVHl4YTd3Ynp2cnZjNXI5ZWowNXl5TnZPaHFsTmJVSHFkWnhCcExZZkttOHpSVzJOMmZlVHhXTXBTenFBS0F5NDRKVER3TTVSb0dOZU45Sm1jY3RRMzBfd2lVaGJaSVJfdFUxSGlrWHlLWTJaQ3NN?oc=5",
-      "lead_source": "Renewables Now",
-      "canonical_entities": [
-        "renewable"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T08:07:24+00:00",
-      "latest_seen": "2026-12-02T08:07:24+00:00",
-      "age_hours": 3.1,
-      "score": 61.64,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 23.14,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "a28a8fed7b163a96",
-          "title": "Australia allocates 5.4 GW of renewables in latest CIS tender",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVkZ2UUFCUTdGRFN3bG5PeGVoU3ZnMDVPZTZCbzJzdWkyUk93TFByd21kOGhlVHl4YTd3Ynp2cnZjNXI5ZWowNXl5TnZPaHFsTmJVSHFkWnhCcExZZkttOHpSVzJOMmZlVHhXTXBTenFBS0F5NDRKVER3TTVSb0dOZU45Sm1jY3RRMzBfd2lVaGJaSVJfdFUxSGlrWHlLWTJaQ3NN?oc=5",
-          "source": "Renewables Now",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:07:24+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_fd7e3d4e911fb4",
-      "topic": "renewables",
-      "lead_title": "RJ Corp Eyes Renewable Energy as New Growth Avenue Under Devyani Jaipuria",
-      "lead_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTWFNdnZrd2JzNDlITEx1WGtwRmo1R1ZNY0Y0eVNwbS1HT2pOUzdLeWNZQlZpTVVfM1FoM1dicGRKcEdELTRiSVotTXlYNVdMdDlYSmpEa3RxWF8zRWpmVFRxWHdtVTVMXzdaUzR6X1dBcTg1ajF5WWRaU1c0Ym1CWEUzb29tODZxREdybF9EMUZFakw3UHlVTXljYnhzWEtjN0VxU3Q0YW9LWndDVXV6TTg5QlV3dndqWUhhM1RyWFBIRnNRaVE?oc=5",
-      "lead_source": "Saur Energy",
-      "canonical_entities": [
-        "renewable"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T06:52:46+00:00",
-      "latest_seen": "2026-12-02T06:52:46+00:00",
-      "age_hours": 4.34,
-      "score": 60.89,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 22.39,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "626467ff9e1d3963",
-          "title": "RJ Corp Eyes Renewable Energy as New Growth Avenue Under Devyani Jaipuria",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTWFNdnZrd2JzNDlITEx1WGtwRmo1R1ZNY0Y0eVNwbS1HT2pOUzdLeWNZQlZpTVVfM1FoM1dicGRKcEdELTRiSVotTXlYNVdMdDlYSmpEa3RxWF8zRWpmVFRxWHdtVTVMXzdaUzR6X1dBcTg1ajF5WWRaU1c0Ym1CWEUzb29tODZxREdybF9EMUZFakw3UHlVTXljYnhzWEtjN0VxU3Q0YW9LWndDVXV6TTg5QlV3dndqWUhhM1RyWFBIRnNRaVE?oc=5",
-          "source": "Saur Energy",
-          "source_type": "rss",
-          "published_at": "2026-12-02T06:52:46+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_95a63518fcd434",
-      "topic": "renewables",
-      "lead_title": "FICCI Highlights Western Region’s Potential to Accelerate C&I Renewable Energy Adoption",
-      "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0hpeW0zbk9xRkdFZC1jUEJHcVdvVDhhTzVDd0JnSTRuRmpBby1QTTJkM3pKaDV1RFdoaXBrZDlndDAxT0pKZ0RPeXk4MFUyN2FoVWVHUDd2bjl4SEdKRlRjVnJJUk4wbF8zbmktbTVVS09BczRKVVNYMFhfTG1VV0xhNGRXay1sNUpzWWN4ODRQWWdQWVRCZlU4cFQ3a0ZHRzNnTlZiN3lIQ0l6aU5CWnFEUm9DbWtiZEcxd1dURWU?oc=5",
-      "lead_source": "Energetica India Magazine",
-      "canonical_entities": [
-        "renewable"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T06:30:22+00:00",
-      "latest_seen": "2026-12-02T06:30:22+00:00",
-      "age_hours": 4.72,
-      "score": 60.67,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 22.17,
-        "source_quality_points": 19.5,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "7d46d5d89b4c346a",
-          "title": "FICCI Highlights Western Region’s Potential to Accelerate C&I Renewable Energy Adoption",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0hpeW0zbk9xRkdFZC1jUEJHcVdvVDhhTzVDd0JnSTRuRmpBby1QTTJkM3pKaDV1RFdoaXBrZDlndDAxT0pKZ0RPeXk4MFUyN2FoVWVHUDd2bjl4SEdKRlRjVnJJUk4wbF8zbmktbTVVS09BczRKVVNYMFhfTG1VV0xhNGRXay1sNUpzWWN4ODRQWWdQWVRCZlU4cFQ3a0ZHRzNnTlZiN3lIQ0l6aU5CWnFEUm9DbWtiZEcxd1dURWU?oc=5",
-          "source": "Energetica India Magazine",
-          "source_type": "rss",
-          "published_at": "2026-12-02T06:30:22+00:00",
-          "confidence": 0.65
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_4e822ee4a81e78",
-      "topic": "renewables",
-      "lead_title": "Ghana energy budget plans 500MW of solar and storage for $800m",
-      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGpIemhRWGpwMkxkWXZWR24yWl96X2ZJUm9OSVJUemV2d042YWJmeVYyZi1hMC1TeURTUy1LdFhVYU9OdXJjWFA5NFNYRkpUakJBR21oV2gyNm56azJWY1NzWHlfOGxRRFFXNzBQTWRwX2p4NTVDUnlibmFnZWFpV2JTeUNyUUJaWm9zM2t0cFBjcjZIMk15MVNFbkJDbFZ3NUN2dHRZVDVTYmE5?oc=5",
-      "lead_source": "Energy News Network",
-      "canonical_entities": [
-        "solar"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-02T06:07:14+00:00",
-      "latest_seen": "2026-12-02T06:07:14+00:00",
-      "age_hours": 5.1,
+      "earliest_seen": "2026-12-16T17:37:38+00:00",
+      "latest_seen": "2026-12-16T17:37:38+00:00",
+      "age_hours": 5.09,
       "score": 60.44,
       "score_components": {
         "source_count_points": 5,
@@ -999,12 +336,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "be4b1f923e32f1df",
-          "title": "Ghana energy budget plans 500MW of solar and storage for $800m",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGpIemhRWGpwMkxkWXZWR24yWl96X2ZJUm9OSVJUemV2d042YWJmeVYyZi1hMC1TeURTUy1LdFhVYU9OdXJjWFA5NFNYRkpUakJBR21oV2gyNm56azJWY1NzWHlfOGxRRFFXNzBQTWRwX2p4NTVDUnlibmFnZWFpV2JTeUNyUUJaWm9zM2t0cFBjcjZIMk15MVNFbkJDbFZ3NUN2dHRZVDVTYmE5?oc=5",
-          "source": "Energy News Network",
+          "headline_id": "0a68b35dfe39a559",
+          "title": "$10 million solar energy project planned on Milwaukee’s far northwest side",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzI0V3pHc2RjX1BGYk5iRlJROTcyMkZIVy04LTlEZkZfWXlaVGlYSlllZk94SkJRaUhaNkVOMllSNU4xMTNOdkstZ25IQWk5RWJKQUNKVTBvT0dtQi1TQjF2X2ExSnZhLVA3N3VJNGp3WHBaeXJORW1uUHBwMmxLcXZxRktYZkpzSkRRdE43TUxBSWYzbEE1MlNB?oc=5",
+          "source": "BizTimes - Milwaukee Business News",
           "source_type": "rss",
-          "published_at": "2026-12-02T06:07:14+00:00",
+          "published_at": "2026-12-16T17:37:38+00:00",
           "confidence": 0.65
         }
       ],
@@ -1012,11 +349,11 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_6d9d3f4af9bc2b",
+      "cluster_id": "c_5a949b4cc63ea4",
       "topic": "renewables",
-      "lead_title": "Solar’s long boom faces a reckoning as Chinese growth craters",
-      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTE1YYy1zXzdrODVGMk4zZlRsS09rcnRjZk14aFREWG1CM2dFcjlOUkxuTmVVazVPSWh5VnVEVkRYS1V0MmN5dDRvZTREaURZY2R6NUE0cm1rcV9SaWNIY3YwZl9LLXVGckdyZXl2UWY1SHRybWY4cUtuTVRaSzg2NDgyWHJqVmRTNWpjcmRITDdIVkR5U3pWV1kwbEViS0J5REhVRnA4LU1KUnczMy00Tm1PS0ZhTmdhQk9XWGV5akhsT1J5LWFPMtIBzgFBVV95cUxQMms0VXJKVWUxc2RVTk0xS2NwOXFKaE5id3JrRGNtbEpqVGttUUdDN0M0TXJxdUNFU0NOc3d2cDdjOUVmMV9MVURsQXRDR0dheEpjWHkwRmt2WVI5dFA3TXlDTGloa1Z4Sjc3Q0dxQ2JOaXJzb2dwbW5nbjNuMnY1aVhLMVY4Sjl5VVVibG5fOWk0YnZvWkVuVjNXZWhsTFVlTWhTN01ZS3R5bHExc01OZVhKR1YzREM3VGZQMUppLU9XYjBTaVJLMEwzNVREUQ?oc=5",
-      "lead_source": "ET EnergyWorld",
+      "lead_title": "BlueWave closes $149M deal for 12 solar projects in two states",
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnh6SkpYblJsT25pUDBTYW93WnR2VkFxRWZsN3JaQ0tPNUN2anRrb3c5VGoxOHRldW1ZeDBDSFNTX3lLblRUdWtHZjRkdkZIMldhUmQwWHc4dWRxcWd1NXZfbmNuVnQ0RlVDMUNNQ3UzSFZVZ1VMamEyRXZ5WW5PNEdZTkdRazJmZ1NBVE9ySGFjSzNNbFhkUHBZUDVmSE91aVhhYjJkRlI?oc=5",
+      "lead_source": "The Business Journals",
       "canonical_entities": [
         "solar"
       ],
@@ -1025,13 +362,13 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T05:42:42+00:00",
-      "latest_seen": "2026-12-02T05:42:42+00:00",
-      "age_hours": 5.51,
-      "score": 60.19,
+      "earliest_seen": "2026-12-16T16:38:00+00:00",
+      "latest_seen": "2026-12-16T16:38:00+00:00",
+      "age_hours": 6.09,
+      "score": 59.85,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 21.69,
+        "recency_points": 21.35,
         "source_quality_points": 19.5,
         "entity_relevance_points": 4,
         "materiality_points": 10.0
@@ -1040,12 +377,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "a50fd3ebe64977aa",
-          "title": "Solar’s long boom faces a reckoning as Chinese growth craters",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTE1YYy1zXzdrODVGMk4zZlRsS09rcnRjZk14aFREWG1CM2dFcjlOUkxuTmVVazVPSWh5VnVEVkRYS1V0MmN5dDRvZTREaURZY2R6NUE0cm1rcV9SaWNIY3YwZl9LLXVGckdyZXl2UWY1SHRybWY4cUtuTVRaSzg2NDgyWHJqVmRTNWpjcmRITDdIVkR5U3pWV1kwbEViS0J5REhVRnA4LU1KUnczMy00Tm1PS0ZhTmdhQk9XWGV5akhsT1J5LWFPMtIBzgFBVV95cUxQMms0VXJKVWUxc2RVTk0xS2NwOXFKaE5id3JrRGNtbEpqVGttUUdDN0M0TXJxdUNFU0NOc3d2cDdjOUVmMV9MVURsQXRDR0dheEpjWHkwRmt2WVI5dFA3TXlDTGloa1Z4Sjc3Q0dxQ2JOaXJzb2dwbW5nbjNuMnY1aVhLMVY4Sjl5VVVibG5fOWk0YnZvWkVuVjNXZWhsTFVlTWhTN01ZS3R5bHExc01OZVhKR1YzREM3VGZQMUppLU9XYjBTaVJLMEwzNVREUQ?oc=5",
-          "source": "ET EnergyWorld",
+          "headline_id": "da650d18a1f79054",
+          "title": "BlueWave closes $149M deal for 12 solar projects in two states",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnh6SkpYblJsT25pUDBTYW93WnR2VkFxRWZsN3JaQ0tPNUN2anRrb3c5VGoxOHRldW1ZeDBDSFNTX3lLblRUdWtHZjRkdkZIMldhUmQwWHc4dWRxcWd1NXZfbmNuVnQ0RlVDMUNNQ3UzSFZVZ1VMamEyRXZ5WW5PNEdZTkdRazJmZ1NBVE9ySGFjSzNNbFhkUHBZUDVmSE91aVhhYjJkRlI?oc=5",
+          "source": "The Business Journals",
           "source_type": "rss",
-          "published_at": "2026-12-02T05:42:42+00:00",
+          "published_at": "2026-12-16T16:38:00+00:00",
           "confidence": 0.65
         }
       ],
@@ -1053,11 +390,93 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_80268766d51622",
+      "cluster_id": "c_8c59ed27884a19",
       "topic": "renewables",
-      "lead_title": "GRID Alternatives And Google Bring 53 kW Solar Power To 12 Fort Wayne Homes, Delivering $867 Annual Savings Per Household",
-      "lead_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ1dET1dPRmNtWE5VVVdRZTRYVEhwbGxoWHNuakQ1SGpYblF4SXF4Q0ROalE5QTMtWWMzU04teGJGMTVnZ01kaFFDZTBmNVZuTnY2QUEyUFVSakxjeXoyM0ZRV3MwUUZVNEx6WTRPdENON1U2VVhvWFdTM24xb1liZlVtOFRsNkc0SHVlREVISTFyNDJmb0ZpYzdmcXVPajFhVXcyOXNvS01NUUtabWlSOGoya0lHNWl0c04zWDlvd3lXc1ZiV1VNNnk0ZnkwamE3SHFLdmVjVXVXVEZPZVRkaDBuXzJxR3ZYeVlBZw?oc=5",
-      "lead_source": "SolarQuarter",
+      "lead_title": "Rural Bay County targeted for dozens of 600-foot wind turbines: ‘I have not heard one person in favor of it’",
+      "lead_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWnkxTnBKSDAtZ3Q2SUFrNHVkQUctdkhOeVk4Y0NqMERZeGNsRXhEQi02UjVwaFBHbUxTNlAzTWo4REVxMk9VZGRVTW1uUFNOdXBHU3Q5SGl2U3JrUWt0N1ZLQ0NKYWYtNG1NV25JU3Y5WVJGZzhic25nMmY0ZmdGRWlwYzJfQ1o2dFYwVXVpMGNLRldQRlBqY1cwa0E1aEZoQklZV1FmMU9vU09vckY4TlhIT18xRWtVZ3o2UVVYM2dUUmx2ZjF6MGdkUEtSLVNza19UZnRwYkIwM000SmM5VFZTMFFZVU1leTZ5UjlfUFdDN0py?oc=5",
+      "lead_source": "MLive.com",
+      "canonical_entities": [
+        "wind"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T16:30:00+00:00",
+      "latest_seen": "2026-12-16T16:30:00+00:00",
+      "age_hours": 6.22,
+      "score": 59.77,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 21.27,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "e2fbc2832c78f4bb",
+          "title": "Rural Bay County targeted for dozens of 600-foot wind turbines: ‘I have not heard one person in favor of it’",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWnkxTnBKSDAtZ3Q2SUFrNHVkQUctdkhOeVk4Y0NqMERZeGNsRXhEQi02UjVwaFBHbUxTNlAzTWo4REVxMk9VZGRVTW1uUFNOdXBHU3Q5SGl2U3JrUWt0N1ZLQ0NKYWYtNG1NV25JU3Y5WVJGZzhic25nMmY0ZmdGRWlwYzJfQ1o2dFYwVXVpMGNLRldQRlBqY1cwa0E1aEZoQklZV1FmMU9vU09vckY4TlhIT18xRWtVZ3o2UVVYM2dUUmx2ZjF6MGdkUEtSLVNza19UZnRwYkIwM000SmM5VFZTMFFZVU1leTZ5UjlfUFdDN0py?oc=5",
+          "source": "MLive.com",
+          "source_type": "rss",
+          "published_at": "2026-12-16T16:30:00+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_b2c012e01ac2e0",
+      "topic": "renewables",
+      "lead_title": "Inside SLR's Aquisition of Wind Turbine Innovator GICON",
+      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaE5xc1VtT2RzVUlyX2p3U0dXUjJWZG02YmlDVlZGd2lxaTR6LTRrem5oYjdZcld2SlF4UVc2OGNzb0ZfRkx5cEdnV09LaVNadUlkdzFjRENfeGhrTklsQ0dqSlQ2cDFNZGJWQlhQZVh4WGVMY3FFTU1HNXBybjlsYXZCY1k2T3hjX0I0NGw4c3BUUURPak5rVjhrN3cxbU9RTE14MzZvcw?oc=5",
+      "lead_source": "Energy Digital",
+      "canonical_entities": [
+        "wind"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T16:03:21+00:00",
+      "latest_seen": "2026-12-16T16:03:21+00:00",
+      "age_hours": 6.67,
+      "score": 59.5,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 21.0,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "c857c3d32c31f075",
+          "title": "Inside SLR's Aquisition of Wind Turbine Innovator GICON",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaE5xc1VtT2RzVUlyX2p3U0dXUjJWZG02YmlDVlZGd2lxaTR6LTRrem5oYjdZcld2SlF4UVc2OGNzb0ZfRkx5cEdnV09LaVNadUlkdzFjRENfeGhrTklsQ0dqSlQ2cDFNZGJWQlhQZVh4WGVMY3FFTU1HNXBybjlsYXZCY1k2T3hjX0I0NGw4c3BUUURPak5rVjhrN3cxbU9RTE14MzZvcw?oc=5",
+          "source": "Energy Digital",
+          "source_type": "rss",
+          "published_at": "2026-12-16T16:03:21+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_44c1d74e89b608",
+      "topic": "renewables",
+      "lead_title": "Octopus Energy Generation supports US solar farm investments to power over 40,000 American homes",
+      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUDA0UmhvN0pqR0tiM1ZfTkJFRkQ4blJpZXg2TDBfTkp0UG5uYlhfejJxanFhanVOMV81NGtGblZWbnJpQ0lSOU9HY3hPbUtjNTYxd2hEbnpYSWtwTHdWMEZ4aGo5cU16MW13R3VfOVJRMndNbzFkcFNOYVFEMWVCRjA1Qkh2V21aUUtwMmFvNGQ4V2MxSGJodm0xRWRaajNkQXYwRnJ5ckpOQQ?oc=5",
+      "lead_source": "Renewable Energy Magazine",
       "canonical_entities": [
         "solar"
       ],
@@ -1066,13 +485,13 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T05:13:17+00:00",
-      "latest_seen": "2026-12-02T05:13:17+00:00",
-      "age_hours": 6.0,
-      "score": 59.9,
+      "earliest_seen": "2026-12-16T15:47:34+00:00",
+      "latest_seen": "2026-12-16T15:47:34+00:00",
+      "age_hours": 6.93,
+      "score": 59.34,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 21.4,
+        "recency_points": 20.84,
         "source_quality_points": 19.5,
         "entity_relevance_points": 4,
         "materiality_points": 10.0
@@ -1081,12 +500,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "6edf01f6e0bdc90c",
-          "title": "GRID Alternatives And Google Bring 53 kW Solar Power To 12 Fort Wayne Homes, Delivering $867 Annual Savings Per Household",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ1dET1dPRmNtWE5VVVdRZTRYVEhwbGxoWHNuakQ1SGpYblF4SXF4Q0ROalE5QTMtWWMzU04teGJGMTVnZ01kaFFDZTBmNVZuTnY2QUEyUFVSakxjeXoyM0ZRV3MwUUZVNEx6WTRPdENON1U2VVhvWFdTM24xb1liZlVtOFRsNkc0SHVlREVISTFyNDJmb0ZpYzdmcXVPajFhVXcyOXNvS01NUUtabWlSOGoya0lHNWl0c04zWDlvd3lXc1ZiV1VNNnk0ZnkwamE3SHFLdmVjVXVXVEZPZVRkaDBuXzJxR3ZYeVlBZw?oc=5",
-          "source": "SolarQuarter",
+          "headline_id": "236f66c66d3f5d35",
+          "title": "Octopus Energy Generation supports US solar farm investments to power over 40,000 American homes",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUDA0UmhvN0pqR0tiM1ZfTkJFRkQ4blJpZXg2TDBfTkp0UG5uYlhfejJxanFhanVOMV81NGtGblZWbnJpQ0lSOU9HY3hPbUtjNTYxd2hEbnpYSWtwTHdWMEZ4aGo5cU16MW13R3VfOVJRMndNbzFkcFNOYVFEMWVCRjA1Qkh2V21aUUtwMmFvNGQ4V2MxSGJodm0xRWRaajNkQXYwRnJ5ckpOQQ?oc=5",
+          "source": "Renewable Energy Magazine",
           "source_type": "rss",
-          "published_at": "2026-12-02T05:13:17+00:00",
+          "published_at": "2026-12-16T15:47:34+00:00",
           "confidence": 0.65
         }
       ],
@@ -1094,11 +513,134 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_bc0504fb3228b6",
+      "cluster_id": "c_541dcaf366f430",
       "topic": "renewables",
-      "lead_title": "Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids",
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHQ5dDNVNVp1MEpzQjZlSnZFa0ExX3d0NTQ3LURLMHNvVGRxczUyMEtkb0VxMHBoc2ZzLTExMWpYeVJZb29ocTVTeURsZVZjT01PN3lTZXc4V09va0o5WURjZFFBWTNCdEVxTGY2WXQ3Z3dabGpUTWFPV3gxXzJ2dFVFZWRWSXRHeWloemxYVV9Qb3huVmQ3akx5RW92bl9fTlJFcFBWU3Y2YkFQSFIyT0R3RQ?oc=5",
-      "lead_source": "Energy-Storage.News",
+      "lead_title": "DTBird advances the development of AVIST-E, an R&D project for bird protection at wind farms",
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2Y1bzRSNnhBYVpXSEZTRW12X1lpTTJpWjBEakVoYWxuRmlEYWtoYmdraXVjRXhJWHZySXNvY2oxWE5MUHB1QTZQY0NRakx2MF9wbjFOb3pmZWxkUFkwVnQzd0U1S1JiTXplcWc1eTN5bWpQSG45RV9FajBSem9CdlZ1emduRG9nb1FpbkxWWGVTem9UdV84cmF5VjRfbE0?oc=5",
+      "lead_source": "Renewable Energy Magazine",
+      "canonical_entities": [
+        "wind"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T15:47:27+00:00",
+      "latest_seen": "2026-12-16T15:47:27+00:00",
+      "age_hours": 6.93,
+      "score": 59.34,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 20.84,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "9e8e71ce61ad20bc",
+          "title": "DTBird advances the development of AVIST-E, an R&D project for bird protection at wind farms",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2Y1bzRSNnhBYVpXSEZTRW12X1lpTTJpWjBEakVoYWxuRmlEYWtoYmdraXVjRXhJWHZySXNvY2oxWE5MUHB1QTZQY0NRakx2MF9wbjFOb3pmZWxkUFkwVnQzd0U1S1JiTXplcWc1eTN5bWpQSG45RV9FajBSem9CdlZ1emduRG9nb1FpbkxWWGVTem9UdV84cmF5VjRfbE0?oc=5",
+          "source": "Renewable Energy Magazine",
+          "source_type": "rss",
+          "published_at": "2026-12-16T15:47:27+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_900d2e9da1cd76",
+      "topic": "renewables",
+      "lead_title": "Societe Generale expects renewable energy dealmaking boom extending into 2027, SocGen says",
+      "lead_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY29iWDRZRWV2TkIzeHFkYWVPQmtuRjNvcDlhOHU5T2FIdjl2T2tVbFFJREE1NFJjMWRVYUdleUUwVks1YmJpSFJXTGpQYmdJSk9CWmkwUGZ1Zms5YnB1SDZuTkdWblhrVzEtQ3JYTXpNcVVMSEtmY0hHa3hHSUN3Tk1zQlR3OW9LQ2tlcHZoUnU1RWxk?oc=5",
+      "lead_source": "Yahoo Finance UK",
+      "canonical_entities": [
+        "renewable"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T15:42:50+00:00",
+      "latest_seen": "2026-12-16T15:42:50+00:00",
+      "age_hours": 7.01,
+      "score": 59.3,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 20.8,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "cfc3ed5397a42f9d",
+          "title": "Societe Generale expects renewable energy dealmaking boom extending into 2027, SocGen says",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY29iWDRZRWV2TkIzeHFkYWVPQmtuRjNvcDlhOHU5T2FIdjl2T2tVbFFJREE1NFJjMWRVYUdleUUwVks1YmJpSFJXTGpQYmdJSk9CWmkwUGZ1Zms5YnB1SDZuTkdWblhrVzEtQ3JYTXpNcVVMSEtmY0hHa3hHSUN3Tk1zQlR3OW9LQ2tlcHZoUnU1RWxk?oc=5",
+          "source": "Yahoo Finance UK",
+          "source_type": "rss",
+          "published_at": "2026-12-16T15:42:50+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_aa67aa65af622e",
+      "topic": "renewables",
+      "lead_title": "Grupo Enhol inks EUR-243.5m financing deal for Spanish renewables",
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3hkZFFkTVlkN296ckhFdW8xRkVKY3VkZVVYNnhjRkdQNmNNX09tRjdlQ0VQZzNvQmUyMmtjY2NmXzhid0FySE83UG5rRzVQMHB4NjZFbTNuU2ZHd04xX2xDMW9HOHdrQzJGVnVjZG9KbDRSX3F3ODBUTHFNMnJCV1ZYTXBqQXdVQll4VTcyMF9OWmdod2NFZEhwSG1EbDBILVAxRkI0M0M?oc=5",
+      "lead_source": "Renewables Now",
+      "canonical_entities": [
+        "renewable"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T15:36:41+00:00",
+      "latest_seen": "2026-12-16T15:36:41+00:00",
+      "age_hours": 7.11,
+      "score": 59.23,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 20.73,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "2641b97111db1a49",
+          "title": "Grupo Enhol inks EUR-243.5m financing deal for Spanish renewables",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3hkZFFkTVlkN296ckhFdW8xRkVKY3VkZVVYNnhjRkdQNmNNX09tRjdlQ0VQZzNvQmUyMmtjY2NmXzhid0FySE83UG5rRzVQMHB4NjZFbTNuU2ZHd04xX2xDMW9HOHdrQzJGVnVjZG9KbDRSX3F3ODBUTHFNMnJCV1ZYTXBqQXdVQll4VTcyMF9OWmdod2NFZEhwSG1EbDBILVAxRkI0M0M?oc=5",
+          "source": "Renewables Now",
+          "source_type": "rss",
+          "published_at": "2026-12-16T15:36:41+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_c64e7747ff5390",
+      "topic": "renewables",
+      "lead_title": "Climate Champion: The Solar Whisperer",
+      "lead_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zV0tNSWFyWnpGN1VwWFlSRDZhNF9Qdl9IdEtpYUVzTF9kVVBBZXNXVFpPN2ZkQmMxOF9Bdm5oMkxJdEdVZjBTeVdqbjg3OG9TQk5SMUFxanRQeG94T3BYQXhGbGhnZWF0QkFvSFdPeE8wRzhq?oc=5",
+      "lead_source": "East Lansing Info",
       "canonical_entities": [
         "solar"
       ],
@@ -1107,13 +649,13 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-02T04:14:38+00:00",
-      "latest_seen": "2026-12-02T04:14:38+00:00",
-      "age_hours": 6.98,
-      "score": 59.31,
+      "earliest_seen": "2026-12-16T15:30:00+00:00",
+      "latest_seen": "2026-12-16T15:30:00+00:00",
+      "age_hours": 7.22,
+      "score": 59.17,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 20.81,
+        "recency_points": 20.67,
         "source_quality_points": 19.5,
         "entity_relevance_points": 4,
         "materiality_points": 10.0
@@ -1122,12 +664,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "daa0c9b2cb5f01e1",
-          "title": "Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHQ5dDNVNVp1MEpzQjZlSnZFa0ExX3d0NTQ3LURLMHNvVGRxczUyMEtkb0VxMHBoc2ZzLTExMWpYeVJZb29ocTVTeURsZVZjT01PN3lTZXc4V09va0o5WURjZFFBWTNCdEVxTGY2WXQ3Z3dabGpUTWFPV3gxXzJ2dFVFZWRWSXRHeWloemxYVV9Qb3huVmQ3akx5RW92bl9fTlJFcFBWU3Y2YkFQSFIyT0R3RQ?oc=5",
-          "source": "Energy-Storage.News",
+          "headline_id": "5833e9a8594bd851",
+          "title": "Climate Champion: The Solar Whisperer",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zV0tNSWFyWnpGN1VwWFlSRDZhNF9Qdl9IdEtpYUVzTF9kVVBBZXNXVFpPN2ZkQmMxOF9Bdm5oMkxJdEdVZjBTeVdqbjg3OG9TQk5SMUFxanRQeG94T3BYQXhGbGhnZWF0QkFvSFdPeE8wRzhq?oc=5",
+          "source": "East Lansing Info",
           "source_type": "rss",
-          "published_at": "2026-12-02T04:14:38+00:00",
+          "published_at": "2026-12-16T15:30:00+00:00",
           "confidence": 0.65
         }
       ],
@@ -1135,39 +677,535 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_be566f6699e677",
+      "cluster_id": "c_0094cece6051cf",
       "topic": "renewables",
-      "lead_title": "US House approves bipartisan energy permitting bill, sending it to Trump",
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPejR0WUtzYlZFbWczN1E0MDVrVEVvWl9sbS03VUVORkM2cld0NTdOdmhqejFKSXhiOUQ1djBhRC1tVGgtTlB0bFZUTi1IQUhtOWZEd2w3ak1La2ZOaDNPZHdRdXgtTlM5SGg0ZHhxUFdqbTYxQnNYVDZvQ0JMbDd4NXlrekNyUHFXRXRGY0c0eFBDUm5sUHZUbndPWkRPamstSWNGbEU3elpVdzYzY1VlRmJWdw?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [],
+      "lead_title": "Top Wind Energy Stocks to Add to Your Portfolio For Long-Term Gain",
+      "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWpyMnFFRzgwLTBPN2p6N2Y4ZkRqWWx2dkZQQ2ttM3d1Y1JrenZHU2JpajU5akJ4QVZGZVlXQ2FrQjFWNmNpR3JoaWlqdUVPMkpGbzJpQTJOcVYtT2JpUk9ScWtNM3JWSktkaG45U1Z1LW1CNGZXeUtDa3FpQnZIR3ZqWm92Q21hRFFXSGg4LWJHQQ?oc=5",
+      "lead_source": "Nasdaq",
+      "canonical_entities": [
+        "wind"
+      ],
       "source_count": 1,
       "distinct_publishers": 1,
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-01T16:48:00+00:00",
-      "latest_seen": "2026-12-01T16:48:00+00:00",
-      "age_hours": 18.42,
-      "score": 57.45,
+      "earliest_seen": "2026-12-16T15:19:00+00:00",
+      "latest_seen": "2026-12-16T15:19:00+00:00",
+      "age_hours": 7.41,
+      "score": 59.06,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 13.95,
-        "source_quality_points": 28.5,
-        "entity_relevance_points": 0,
+        "recency_points": 20.56,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
         "materiality_points": 10.0
       },
       "novelty": "new",
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "8b82951c80e5edfd",
-          "title": "US House approves bipartisan energy permitting bill, sending it to Trump",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPejR0WUtzYlZFbWczN1E0MDVrVEVvWl9sbS03VUVORkM2cld0NTdOdmhqejFKSXhiOUQ1djBhRC1tVGgtTlB0bFZUTi1IQUhtOWZEd2w3ak1La2ZOaDNPZHdRdXgtTlM5SGg0ZHhxUFdqbTYxQnNYVDZvQ0JMbDd4NXlrekNyUHFXRXRGY0c0eFBDUm5sUHZUbndPWkRPamstSWNGbEU3elpVdzYzY1VlRmJWdw?oc=5",
-          "source": "Reuters",
+          "headline_id": "d2d0a5c5be79ffd1",
+          "title": "Top Wind Energy Stocks to Add to Your Portfolio For Long-Term Gain",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWpyMnFFRzgwLTBPN2p6N2Y4ZkRqWWx2dkZQQ2ttM3d1Y1JrenZHU2JpajU5akJ4QVZGZVlXQ2FrQjFWNmNpR3JoaWlqdUVPMkpGbzJpQTJOcVYtT2JpUk9ScWtNM3JWSktkaG45U1Z1LW1CNGZXeUtDa3FpQnZIR3ZqWm92Q21hRFFXSGg4LWJHQQ?oc=5",
+          "source": "Nasdaq",
           "source_type": "rss",
-          "published_at": "2026-12-01T16:48:00+00:00",
-          "confidence": 0.95
+          "published_at": "2026-12-16T15:19:00+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_cfa977655fe3d5",
+      "topic": "renewables",
+      "lead_title": "Ameresco and Klickitat Valley Health Complete Solar Carport and Ground Source Heat Pump Projects",
+      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZnFPOWJYeS1FMk1sUTFSME5ZMzZrUWFIbi1OTGpRcVVwMDU3T2JfZEhMYlFMTUVTSGZfNnNUaFp5WFI1Z0JIR3BzQi1IN0s3NjFrc0piRnE2MkRERHRHTlkwRFNwSnJJRmJ0cGh0dXp0SDBxMXE5TFN1dGN6UkpuQzB3U3o4UkxwQ283bVBHVmRzXzFaOVVCQ2loZ3M3bThNSUl6SzhYSEQyZElFa0E?oc=5",
+      "lead_source": "Renewable Energy Magazine",
+      "canonical_entities": [
+        "solar"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T15:12:46+00:00",
+      "latest_seen": "2026-12-16T15:12:46+00:00",
+      "age_hours": 7.51,
+      "score": 58.99,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 20.49,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "177f311de464fb94",
+          "title": "Ameresco and Klickitat Valley Health Complete Solar Carport and Ground Source Heat Pump Projects",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZnFPOWJYeS1FMk1sUTFSME5ZMzZrUWFIbi1OTGpRcVVwMDU3T2JfZEhMYlFMTUVTSGZfNnNUaFp5WFI1Z0JIR3BzQi1IN0s3NjFrc0piRnE2MkRERHRHTlkwRFNwSnJJRmJ0cGh0dXp0SDBxMXE5TFN1dGN6UkpuQzB3U3o4UkxwQ283bVBHVmRzXzFaOVVCQ2loZ3M3bThNSUl6SzhYSEQyZElFa0E?oc=5",
+          "source": "Renewable Energy Magazine",
+          "source_type": "rss",
+          "published_at": "2026-12-16T15:12:46+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_21cd4f16838503",
+      "topic": "renewables",
+      "lead_title": "Geronimo Power’s 150 MW Bee Hollow Solar Project Goes Online in Illinois",
+      "lead_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAydWYtWGc3REhYWDlEQmc2WGxUdHJGM3ByN2tCZENWZFAyaVFpZVM1ZXlxc3lQTlJkbllrdmtLTXI2VG1BRTZldnhYcGpWSTVQOEx2XzNKTXhYTklGQ3c?oc=5",
+      "lead_source": "iGrow News",
+      "canonical_entities": [
+        "solar"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T14:55:50+00:00",
+      "latest_seen": "2026-12-16T14:55:50+00:00",
+      "age_hours": 7.79,
+      "score": 58.83,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 20.33,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "2c5e55334e0def5f",
+          "title": "Geronimo Power’s 150 MW Bee Hollow Solar Project Goes Online in Illinois",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAydWYtWGc3REhYWDlEQmc2WGxUdHJGM3ByN2tCZENWZFAyaVFpZVM1ZXlxc3lQTlJkbllrdmtLTXI2VG1BRTZldnhYcGpWSTVQOEx2XzNKTXhYTklGQ3c?oc=5",
+          "source": "iGrow News",
+          "source_type": "rss",
+          "published_at": "2026-12-16T14:55:50+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_efabe969af5ffc",
+      "topic": "renewables",
+      "lead_title": "Press release: Mesgi’g Ugju’s’n 2 Wind Farm Achieves Commercial Operation",
+      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHY2YW9iYUtRekdkc0xBVXJxc01OcEVqd2pwV0wyUzNLcEFBOVFRTldMSEQ0UlZSVFpZQXZaMHVLY19BWUZkbEhiSjkyNnZURFpDci1IaHlkVWV6QTVMbW5wU2VUQkFXbFlOTUV6Q0pnUXphZWhMYnprdHNuV0hPY1NwRmhpYTBlNDNZZVI2RG9NRDNqVElJQ0xXdUZHblAxcTJyR0M3V0N3TmZ4N0lraw?oc=5",
+      "lead_source": "Nordex SE",
+      "canonical_entities": [
+        "wind"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T14:47:38+00:00",
+      "latest_seen": "2026-12-16T14:47:38+00:00",
+      "age_hours": 7.93,
+      "score": 58.74,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 20.24,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "33ee212231d6e44a",
+          "title": "Press release: Mesgi’g Ugju’s’n 2 Wind Farm Achieves Commercial Operation",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHY2YW9iYUtRekdkc0xBVXJxc01OcEVqd2pwV0wyUzNLcEFBOVFRTldMSEQ0UlZSVFpZQXZaMHVLY19BWUZkbEhiSjkyNnZURFpDci1IaHlkVWV6QTVMbW5wU2VUQkFXbFlOTUV6Q0pnUXphZWhMYnprdHNuV0hPY1NwRmhpYTBlNDNZZVI2RG9NRDNqVElJQ0xXdUZHblAxcTJyR0M3V0N3TmZ4N0lraw?oc=5",
+          "source": "Nordex SE",
+          "source_type": "rss",
+          "published_at": "2026-12-16T14:47:38+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_9acf0a2b7fb66d",
+      "topic": "renewables",
+      "lead_title": "At G20, Trump’s Push for Oil and Gas Meets Allies Still Betting on Renewables",
+      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMXZLYzNMUklUdWpJa29ZNUJ3bFNEYzlQR054LUtaQUlSOWNJUEN3X3hjOFUxOGJ0Y1hSRGtKZzNfNW90bFRja2t0UFBud1NlTzhCSWE1dDV0YWhLTW5mU19PVWlRbHBSQU1kcTBqY2lVVXFjSExxOFZQSDJua3VJMkQwbmNjQmczdnBpWTdieFdnQTk0RzdwZG1pZFIzX3JvaHFXX1hYZGdBZzJ2NjFvOQ?oc=5",
+      "lead_source": "The Well News",
+      "canonical_entities": [
+        "renewable"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T14:34:57+00:00",
+      "latest_seen": "2026-12-16T14:34:57+00:00",
+      "age_hours": 8.14,
+      "score": 58.62,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 20.12,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "dd54de9f94bb72ed",
+          "title": "At G20, Trump’s Push for Oil and Gas Meets Allies Still Betting on Renewables",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMXZLYzNMUklUdWpJa29ZNUJ3bFNEYzlQR054LUtaQUlSOWNJUEN3X3hjOFUxOGJ0Y1hSRGtKZzNfNW90bFRja2t0UFBud1NlTzhCSWE1dDV0YWhLTW5mU19PVWlRbHBSQU1kcTBqY2lVVXFjSExxOFZQSDJua3VJMkQwbmNjQmczdnBpWTdieFdnQTk0RzdwZG1pZFIzX3JvaHFXX1hYZGdBZzJ2NjFvOQ?oc=5",
+          "source": "The Well News",
+          "source_type": "rss",
+          "published_at": "2026-12-16T14:34:57+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_db7cb035dc4d4c",
+      "topic": "renewables",
+      "lead_title": "Janta Power takes its first step toward robotics with a solar tower that raises itself",
+      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWxBamd3ZWNoVWlWUDFLU1ZxRk1DaGJFLXg2Y1oyMEZoZTJuck1XbTR5bXVNUXlVbEVlMDY0cmhQTWxNNkJkODk3X29CbDBwT0tOVkRoaFNfel9SSXlNT1J2TkdNelZQRXBubDZwZ1hvM0t3UnduMzQyeWI0YmRnZnpuOGxVcnpVcndSMEhBeEQxUHpJUkRjRDdVRzBEUQ?oc=5",
+      "lead_source": "Renewable Energy Magazine",
+      "canonical_entities": [
+        "solar"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T14:27:34+00:00",
+      "latest_seen": "2026-12-16T14:27:34+00:00",
+      "age_hours": 8.26,
+      "score": 58.54,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 20.04,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "ceef920e56b0b21c",
+          "title": "Janta Power takes its first step toward robotics with a solar tower that raises itself",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWxBamd3ZWNoVWlWUDFLU1ZxRk1DaGJFLXg2Y1oyMEZoZTJuck1XbTR5bXVNUXlVbEVlMDY0cmhQTWxNNkJkODk3X29CbDBwT0tOVkRoaFNfel9SSXlNT1J2TkdNelZQRXBubDZwZ1hvM0t3UnduMzQyeWI0YmRnZnpuOGxVcnpVcndSMEhBeEQxUHpJUkRjRDdVRzBEUQ?oc=5",
+          "source": "Renewable Energy Magazine",
+          "source_type": "rss",
+          "published_at": "2026-12-16T14:27:34+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_6b63516940d9e7",
+      "topic": "renewables",
+      "lead_title": "Geronimo switches on 150-MW solar park in Illinois",
+      "lead_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT3BiNGxGeDdmQTZNWUN4X0pMMG1tSVNyZU92TV91MTJRVmxfMXhzbU1FYXpfVHZTWVI5ZUo3VjdrSGZlbTIxaUg4a0VmdWlnX0Z0a29Na0tKTi1fbzZvY1FVOGlVaXNYaVdFY1E3MGJ2S19wRHpsT25sMHFVM1dWNWJmMTJkeElpTHZOdFRnZmpkUFJ0?oc=5",
+      "lead_source": "Renewables Now",
+      "canonical_entities": [
+        "solar"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T14:12:47+00:00",
+      "latest_seen": "2026-12-16T14:12:47+00:00",
+      "age_hours": 8.51,
+      "score": 58.39,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 19.89,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "77c6fa9434e8d0a3",
+          "title": "Geronimo switches on 150-MW solar park in Illinois",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT3BiNGxGeDdmQTZNWUN4X0pMMG1tSVNyZU92TV91MTJRVmxfMXhzbU1FYXpfVHZTWVI5ZUo3VjdrSGZlbTIxaUg4a0VmdWlnX0Z0a29Na0tKTi1fbzZvY1FVOGlVaXNYaVdFY1E3MGJ2S19wRHpsT25sMHFVM1dWNWJmMTJkeElpTHZOdFRnZmpkUFJ0?oc=5",
+          "source": "Renewables Now",
+          "source_type": "rss",
+          "published_at": "2026-12-16T14:12:47+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_641d108104c789",
+      "topic": "renewables",
+      "lead_title": "Data centres must meet PUE ratio, 30 pct renewable energy targets — MITI",
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1dWMzB0OE5ROVh3cGdJRk1KVHdiandrWEJabkdEdXhDN1d3RW9YS2tlYTFHeU5RcWZDNHJRbkJlYkxIVURiSjRRR2tjY1pVa0MtZXBrMzhhaERiTUQ2VjFEVWU1VXRSVzB3cXZvZnB4bl9JNGZhU2pzQkJNVWlGMVhfZTd1ZjBNOGhVaktvZTVNelQweks0a3F0VUUwTEZFTmJzVlBjSGNOanczdzVz?oc=5",
+      "lead_source": "Newswav",
+      "canonical_entities": [
+        "renewable"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T14:06:59+00:00",
+      "latest_seen": "2026-12-16T14:06:59+00:00",
+      "age_hours": 8.61,
+      "score": 58.34,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 19.84,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "6777c6af583456e3",
+          "title": "Data centres must meet PUE ratio, 30 pct renewable energy targets — MITI",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1dWMzB0OE5ROVh3cGdJRk1KVHdiandrWEJabkdEdXhDN1d3RW9YS2tlYTFHeU5RcWZDNHJRbkJlYkxIVURiSjRRR2tjY1pVa0MtZXBrMzhhaERiTUQ2VjFEVWU1VXRSVzB3cXZvZnB4bl9JNGZhU2pzQkJNVWlGMVhfZTd1ZjBNOGhVaktvZTVNelQweks0a3F0VUUwTEZFTmJzVlBjSGNOanczdzVz?oc=5",
+          "source": "Newswav",
+          "source_type": "rss",
+          "published_at": "2026-12-16T14:06:59+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_54e6b2bed0973d",
+      "topic": "renewables",
+      "lead_title": "Germany adds estimated 1.41 GW of solar in Nov",
+      "lead_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMTNJTzBtQ1htOFdfZHZNRkZDamJjbERvdjUzYzhvY3hVMHVjNm9fWXRLdngyNlU5dEdRLWh0anJKc0twTUxzTjl5cjBPeHkxY0RzaVoxS1QxaW05bC1MT1AtcEdBeF9QMzdDbGR2N1luVFdxZU5ISnZjWmNQZml2MlJ3c05IWkdlY0xUM2xQYw?oc=5",
+      "lead_source": "Renewables Now",
+      "canonical_entities": [
+        "solar"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T14:05:02+00:00",
+      "latest_seen": "2026-12-16T14:05:02+00:00",
+      "age_hours": 8.64,
+      "score": 58.32,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 19.82,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "d7d64f07eac231e5",
+          "title": "Germany adds estimated 1.41 GW of solar in Nov",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMTNJTzBtQ1htOFdfZHZNRkZDamJjbERvdjUzYzhvY3hVMHVjNm9fWXRLdngyNlU5dEdRLWh0anJKc0twTUxzTjl5cjBPeHkxY0RzaVoxS1QxaW05bC1MT1AtcEdBeF9QMzdDbGR2N1luVFdxZU5ISnZjWmNQZml2MlJ3c05IWkdlY0xUM2xQYw?oc=5",
+          "source": "Renewables Now",
+          "source_type": "rss",
+          "published_at": "2026-12-16T14:05:02+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_7d7a3d197461ab",
+      "topic": "renewables",
+      "lead_title": "Masdar and ScottishPower start producing wind energy at UK mega project",
+      "lead_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDN1ZWpRN3VSY0hKWkdoODQwdDFNeHZMaVVrTFBlY2lMaXEtcjNBdG9xbE1fXzNxcU5Uelg2d1FhcHdPRmZqWDIyTTh2RHJ4S2VtNWZ6UEtGenNwdEtjbXlKZTZzQy1oNlhVUkNLWHlkLUZuYTZRQ2JHQ0xJZVE4MnpONlhpMzNKU0RJM1JDWnFWYWdRbTZycWhvNU9mYWEyTlEybXliOFhyM3N6ZDJ3LUNTbjZpYXc4WmY3MThCS0lNamVJNHRWSU9ibw?oc=5",
+      "lead_source": "The National",
+      "canonical_entities": [
+        "wind"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T13:29:33+00:00",
+      "latest_seen": "2026-12-16T13:29:33+00:00",
+      "age_hours": 9.23,
+      "score": 57.96,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 19.46,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "6a259b850035a0c1",
+          "title": "Masdar and ScottishPower start producing wind energy at UK mega project",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDN1ZWpRN3VSY0hKWkdoODQwdDFNeHZMaVVrTFBlY2lMaXEtcjNBdG9xbE1fXzNxcU5Uelg2d1FhcHdPRmZqWDIyTTh2RHJ4S2VtNWZ6UEtGenNwdEtjbXlKZTZzQy1oNlhVUkNLWHlkLUZuYTZRQ2JHQ0xJZVE4MnpONlhpMzNKU0RJM1JDWnFWYWdRbTZycWhvNU9mYWEyTlEybXliOFhyM3N6ZDJ3LUNTbjZpYXc4WmY3MThCS0lNamVJNHRWSU9ibw?oc=5",
+          "source": "The National",
+          "source_type": "rss",
+          "published_at": "2026-12-16T13:29:33+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_9913c850d8e8bd",
+      "topic": "renewables",
+      "lead_title": "Potentia Energy starts wind farm operations in Australia",
+      "lead_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUZ2UFRqZ3p6RDZCV3d6VHVGVG9HVUhxblpfNzFGUkNTQklackhzVnJpTXJFa1N1aGdPaEFaT2lTeGg4YS1nMGlySmpnV1ZyZV9Ubk1xQVJLTWd4Y2hoQ2hWdHcwSVY2b285eEEwVzV4MmFUWnJzS3JmWWhEWHExRnF6YzhTYXU4VS1xSDF6dTJGUjA4Q0RvdWZDN3VGRG9KZGc?oc=5",
+      "lead_source": "Energy Global",
+      "canonical_entities": [
+        "wind"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-16T13:07:45+00:00",
+      "latest_seen": "2026-12-16T13:07:45+00:00",
+      "age_hours": 9.59,
+      "score": 57.74,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 19.24,
+        "source_quality_points": 19.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "12bcdac4e4586941",
+          "title": "Potentia Energy starts wind farm operations in Australia",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUZ2UFRqZ3p6RDZCV3d6VHVGVG9HVUhxblpfNzFGUkNTQklackhzVnJpTXJFa1N1aGdPaEFaT2lTeGg4YS1nMGlySmpnV1ZyZV9Ubk1xQVJLTWd4Y2hoQ2hWdHcwSVY2b285eEEwVzV4MmFUWnJzS3JmWWhEWHExRnF6YzhTYXU4VS1xSDF6dTJGUjA4Q0RvdWZDN3VGRG9KZGc?oc=5",
+          "source": "Energy Global",
+          "source_type": "rss",
+          "published_at": "2026-12-16T13:07:45+00:00",
+          "confidence": 0.65
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_7424cd572ab3e6",
+      "topic": "renewables",
+      "lead_title": "Solar, wind or hydro: Which renewable energy is the best?",
+      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzczOFpKN2l4ZE1tc3B5eHNmT2VkUThDRG1mb2g1VUZFRk1VWTM5V1hVY2tkTElIMVJySlBkLWotVlNWak1FT1psWTNuRG5PSXluVUpJOW5JdXMzS3RRdnZEOWJrczRid1RfeW15WG9BWDR5b2VzTEFlSDNvd3dZSFBXbkxBN1RZdjJFcHRfUzdsV2RkUVE?oc=5",
+      "lead_source": "DW.com",
+      "canonical_entities": [
+        "renewable",
+        "solar",
+        "wind"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-09T09:45:01+00:00",
+      "latest_seen": "2026-12-09T09:45:01+00:00",
+      "age_hours": 180.97,
+      "score": 49.5,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 22.5,
+        "entity_relevance_points": 12,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "e650c933ca71dab9",
+          "title": "Solar, wind or hydro: Which renewable energy is the best?",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzczOFpKN2l4ZE1tc3B5eHNmT2VkUThDRG1mb2g1VUZFRk1VWTM5V1hVY2tkTElIMVJySlBkLWotVlNWak1FT1psWTNuRG5PSXluVUpJOW5JdXMzS3RRdnZEOWJrczRid1RfeW15WG9BWDR5b2VzTEFlSDNvd3dZSFBXbkxBN1RZdjJFcHRfUzdsV2RkUVE?oc=5",
+          "source": "DW.com",
+          "source_type": "rss",
+          "published_at": "2026-12-09T09:45:01+00:00",
+          "confidence": 0.75
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_ec90a196ec3898",
+      "topic": "renewables",
+      "lead_title": "The Hotspot | Power to the people: how Udinese’s stadium became a renewable energy community hub",
+      "lead_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMEhGOGMydjJENHhYalo2N2ZiNXF4cms2WHVnTlNKNnBWU2ZDTFRkVlYxU2FuY2x3MVMtXzA1REUtcjh2NVQyT1laT3FtS1ZyZXNwdFBWd0RaTXZCTHViTTc1bHI2NEJjS1lZN2ZMQ0JqVDBrdnFwVm53d091c2Rma1M2QnNMb3g5SjJkVGo1RDhhZVdrS3B3aV9rWTBHQXFic1hyNUNidXRLd3d4NmZpNGs0aS01RHRwS0tzMzN0UTVtNWJnWUtlQllhMkVXQkMtRkVsNVNNY1g1bXZETzdR?oc=5",
+      "lead_source": "The Guardian",
+      "canonical_entities": [
+        "renewable"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-14T13:39:00+00:00",
+      "latest_seen": "2026-12-14T13:39:00+00:00",
+      "age_hours": 57.07,
+      "score": 44.5,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 25.5,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "156a609ad2e099ec",
+          "title": "The Hotspot | Power to the people: how Udinese’s stadium became a renewable energy community hub",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMEhGOGMydjJENHhYalo2N2ZiNXF4cms2WHVnTlNKNnBWU2ZDTFRkVlYxU2FuY2x3MVMtXzA1REUtcjh2NVQyT1laT3FtS1ZyZXNwdFBWd0RaTXZCTHViTTc1bHI2NEJjS1lZN2ZMQ0JqVDBrdnFwVm53d091c2Rma1M2QnNMb3g5SjJkVGo1RDhhZVdrS3B3aV9rWTBHQXFic1hyNUNidXRLd3d4NmZpNGs0aS01RHRwS0tzMzN0UTVtNWJnWUtlQllhMkVXQkMtRkVsNVNNY1g1bXZETzdR?oc=5",
+          "source": "The Guardian",
+          "source_type": "rss",
+          "published_at": "2026-12-14T13:39:00+00:00",
+          "confidence": 0.85
         }
       ],
       "top_tier": false,

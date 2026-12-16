@@ -1,19 +1,89 @@
 {
   "topic": "breaking",
-  "generated_at": "2026-12-02T11:13:16.703219+00:00",
+  "generated_at": "2026-12-16T22:43:18.300613+00:00",
   "count": 30,
   "sources_used": [
     "rss"
   ],
   "stories": [
     {
+      "id": "575234f984694fc7",
+      "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-12-16T20:15:54+00:00",
+      "fetched_at": "2026-12-16T22:43:18.298584+00:00",
+      "topic": "breaking",
+      "entities": [
+        "attack"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "id": "41db427408d2b155",
+      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3?oc=5",
+      "source": "Bloomberg",
+      "source_type": "rss",
+      "published_at": "2026-12-16T17:26:50+00:00",
+      "fetched_at": "2026-12-16T22:43:18.298512+00:00",
+      "topic": "breaking",
+      "entities": [
+        "attack"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "id": "3075ad4284fd195d",
+      "title": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
+      "source": "Bloomberg.com",
+      "source_type": "rss",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299130+00:00",
+      "topic": "breaking",
+      "entities": [
+        "attack"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "id": "7dc6a1ba1b45415f",
+      "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ?oc=5",
+      "source": "Bloomberg.com",
+      "source_type": "rss",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.298894+00:00",
+      "topic": "breaking",
+      "entities": [
+        "attack"
+      ],
+      "confidence": 1.0
+    },
+    {
       "id": "4ea0e54b360abf8e",
       "title": "Oil Swings With Rising Middle East Attacks in Focus",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEF4d0tiR3NCTXlCaXhVNFZFY0lNMFdMQ1NWTDBIcnZESE1WNmdST1Q1TmYwV181RVdkUTNNSndGUVRqeHdzdDg1RUNZX2YxV3JNZk9xSmVaaDBWTGRkRnZXbHRNb0JCdWpySEVzMjl3d2VDcjNKWTJiMVljbWxEODBRTGpnUVpTQ1E1TnJMekotS0IxWlpHZjFTcS1vdw?oc=5",
       "source": "Bloomberg.com",
       "source_type": "rss",
-      "published_at": "2026-11-27T20:29:46+00:00",
-      "fetched_at": "2026-12-02T11:13:16.701736+00:00",
+      "published_at": "2026-11-27T08:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299014+00:00",
+      "topic": "breaking",
+      "entities": [
+        "attack"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "id": "bdf65999ab786c3a",
+      "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-11-26T08:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299056+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -27,39 +97,10 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-11-17T08:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.701810+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299315+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
-      ],
-      "confidence": 1.0
-    },
-    {
-      "id": "e3cae746c654e78e",
-      "title": "Oil Steadies With Iranian Attack on Base in Bahrain in Focus",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTlsTGpib2E2Sm9JYXBzRlBxWTZNbGFEWHhjaHk3MG5ab1VybmtNNlAyaWtWYnFranRoZFRWNmY1clprM3lzeXJETGtTRW5oeldDa0NqdFJrWF9SZWkwUUZnSnNoVXJBcTk3ZmVNODB6Z21ZMVJLejZPSjI5S0pybXByY1hJNGEtWm5mNmVqZlJzVGxrblBCdVBiQVFNQQ?oc=5",
-      "source": "Bloomberg.com",
-      "source_type": "rss",
-      "published_at": "2026-11-16T08:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.701909+00:00",
-      "topic": "breaking",
-      "entities": [
-        "attack"
-      ],
-      "confidence": 1.0
-    },
-    {
-      "id": "2c75c4ae800cdf46",
-      "title": "Oil settles $3 higher on attacks on Saudi energy sites, Strait of Hormuz disruptions",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSVNfOWE4dnhlMzA3cExiOE1nR0FNQXFJejNsQTExRExKTlVKNjNjcFRGMWQxMGNmYnNOWFdLaUp0OUo2SHFlNVoxMUo0Y21WazFhVmhZU1VxYlRuWVRfZEtiQ0NGWENEejFpMFRzaUtNbVV3TEhKUHp2aUc0SHJ2VkNzM1BHNU5VeGNNbnRldWZaZUFkTWdDNm9ibk5kQXlOQlRRWHRhdGk5ZEtPZjVjMjE1Q1BJaTZ1NmplRWJVSDlvRFBUQnc?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.701944+00:00",
-      "topic": "breaking",
-      "entities": [
-        "attack",
-        "disruption"
       ],
       "confidence": 1.0
     },
@@ -70,7 +111,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-10-22T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702035+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299276+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -84,7 +125,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-10-12T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702382+00:00",
+      "fetched_at": "2026-12-16T22:43:18.300299+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -98,7 +139,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-10-08T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702018+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299354+00:00",
       "topic": "breaking",
       "entities": [
         "disruption"
@@ -109,10 +150,10 @@
       "id": "d3cef2cd733aab52",
       "title": "Oil Steadies With Focus on Hormuz Shipments and Vessel Attacks",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzdlb3lpajBSUkVBNjlSU3lEaDE4YV9USW01TzExVFBZTkMxbl9jd2pBVmZmUmdiTEdzZ2YySEd6R2wwYTVDZm9MQVVxUFBWYlliSkhxN2Z1X05ablhsLUFKQ0dFbzZETVdBWElSbVctNHNDX1k0WmxVSW4wU3RCYXZvN2VWR2VSbk5oTi1mQ3RhcXZDTFROVmQ1U0o?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "source_type": "rss",
       "published_at": "2026-10-07T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702334+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299594+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -126,7 +167,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-10-05T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702114+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299636+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -140,21 +181,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-09-24T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702511+00:00",
-      "topic": "breaking",
-      "entities": [
-        "attack"
-      ],
-      "confidence": 1.0
-    },
-    {
-      "id": "5a0972ccd5d7648f",
-      "title": "Houthis attack Saudi Arabia as Gulf-Iran talks are postponed",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmxSZmUzZzdYUkJrQ2l3RzRTQklHdjFOWmVYZ2NDcmZmOW9UUVBoZkk0bC0wcHhveWNHNldiU2E0WV9PYkFtWGVaUUdMVUlieFBZMVRjVHFkTTZ6YjVWXzVLUlA2QXE2LURQczRJN010RGR1Y3Jkb0JpS1lhdF9fZVdJT0hMV3A5QXNNcllfalNoem0wS3VMNUlNQUgwbG9sUU1XN2R1aUpkaXZDekZ6bnlqN2RiN0t3X3d3?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-09-14T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702526+00:00",
+      "fetched_at": "2026-12-16T22:43:18.300435+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -168,25 +195,11 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-09-13T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702082+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299811+00:00",
       "topic": "breaking",
       "entities": [
         "attack",
         "disruption"
-      ],
-      "confidence": 1.0
-    },
-    {
-      "id": "4826e6d594290c59",
-      "title": "Oil surges 6%, Brent and US crude both surpass $100 on more tanker attacks",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVTlKVk5vOWlpYndFb2Flck9IczhtU2k5X1I3a0tlMjA2dkRmMEJncVFZdWctZW9wX05NaU9vUzNwMU5ld3UycklJMjhHaHB3WDdZVF81Z0t1WWNZak8tTFFwdDZtTHZvUnozMnVpUmtEanVsN2ZxM1A2QkxZS3IydDByTlQtd3RFYThzVnlwVmR0eGMyT1RQQldPZVp4VE1oSm5TcHBXVTd1dXM?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702774+00:00",
-      "topic": "breaking",
-      "entities": [
-        "attack"
       ],
       "confidence": 1.0
     },
@@ -197,21 +210,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-09-09T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702253+00:00",
-      "topic": "breaking",
-      "entities": [
-        "attack"
-      ],
-      "confidence": 1.0
-    },
-    {
-      "id": "bced8604755bc1d2",
-      "title": "Iran and US hit tankers in biggest wave of attacks on shipping since war began",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2FPaUNRYjRBWnd2cmxkT044cmZYbENZYnhTWXAzUGxadUpEZ3N3aHpVSEtodVVsWUt6djBaeFhjUm5JOGVrNEE1SXlaUkxoSzBVaUpaWjZTdkdXZzItRTFOaGtMZWVtbEhpdUFSUWgwczNXa2VqZ3ktdzVhajBmYllFNVJIaUxnMDBLazE4S0VSTzZSbVFxMDZSUVY4aHIxVmhkcUpZeF85TzZYV2tqWkE5bVNWM29qWlE?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-09-09T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.703177+00:00",
+      "fetched_at": "2026-12-16T22:43:18.300047+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -225,7 +224,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-09-08T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702284+00:00",
+      "fetched_at": "2026-12-16T22:43:18.300101+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -236,10 +235,10 @@
       "id": "fa7a54b51b05e342",
       "title": "Oil Jumps on New Houthi Attacks, Reported Kharg Island Blasts",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRTZTRQX252SUNEZkhjZEEtQWdZVFlYWDdmR3haZHNrd0lybzlKNW1JNnZJc1daY19wUHozWm83R2hkTFg2eWcxbzNLSmJXeHZhODNFMTBjQlQzWDZuOXkwWmkyMkdqV3c3V3F4NHAwUXd3TTFJaVVJazZHcGVZWmVtSjQ2NVd5czhZYmdVOENsaE50ektTUDlILUctQQ?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "source_type": "rss",
       "published_at": "2026-09-08T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702656+00:00",
+      "fetched_at": "2026-12-16T22:43:18.300546+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -247,27 +246,13 @@
       "confidence": 1.0
     },
     {
-      "id": "5e169ec2a7c2820a",
-      "title": "Oil settles over $100 as Houthi attacks intensify Middle East supply risks",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcEZlQTh2dnVnblEzaVc4eE81SE92UFhTN2VJSXQ4RGdOQVFLU2FuUTB6d19yWWotOFZzQTRaRmlPanZpYkdPZ18waTVpd0lsaWJPRU9aZkd5VU9lZ3RvYi00RGh3TUFsV3JYTGpNc21BOE54N01TbmtCOWh2UWtUTFhZQVlfVHBNS2F1ZDhJS01RT001UDRBQ3MwYTFqM25uaUcxX1E4R3JTX1k?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-07-23T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.703014+00:00",
-      "topic": "breaking",
-      "entities": [
-        "attack"
-      ],
-      "confidence": 1.0
-    },
-    {
-      "id": "224d3efd65644cee",
-      "title": "Oil Prices Rise as Attacks on Shipping Renew Supply Concerns",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckJjSE5rQ2p3VFQ4RURQLW1ISVRjdHZmaXhBM0JVUUQwZm5zY2twQlppSDByWEZfVkttTEt1WFdfb1VIU0hNWG1GTEp3SnhtMlNDdEIzLVpxWXBoa2VsOEljVzBYcUlUM3lmcVU1WXpmX2JrclF4QVE3TDZfOFBXa2pPSEFiSXFYdkFiaVV3cVB1aENXblhOaThoMkxMUTdxNTktOXZTXzhyRXZSLVE?oc=5",
+      "id": "0294eed4d383c2cd",
+      "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2JTdzk0Z1pqaUxESkNKVG90WHd6VW1WdUgwV2pXUGhvSzh6NmRycThVREdhUFlvRjkwWGNnWjE3bEVEM2t5ZmNPTW1jZEVXdGtieThMUVdTcDdRNlhqVmpvY3ktYWVzYUE0dV9IOU9DRDZYLVVIUFh6b2VsZUM1bTdiLVVJM3lDZy1FOEtWNnhqWTVjWTE5STNVRW9LVnB1cTJWc2lPQ3Qxd1Mt?oc=5",
       "source": "WSJ",
       "source_type": "rss",
-      "published_at": "2026-12-02T07:22:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.701478+00:00",
+      "published_at": "2026-12-15T02:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.298538+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -281,7 +266,7 @@
       "source": "WSJ",
       "source_type": "rss",
       "published_at": "2026-10-04T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702642+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299747+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -294,8 +279,8 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOTh5a1hseS1CbkNiSGhxVkVEaGwtbDFRdzZhbDNuV2c4QlFKOGtFSG9md1doQ2liV2tnWTZ1bU9TVmpGUk5nRkhoSFBSMGZZWkstUndrd1NkMVRBbWFrOHMzOWpYR2ZselgwczVCeVpfZWVqV24ySXkybmtuX0xPb01jYjBGRXZtUzAwMHcxSE1RU3dfZFV6VHZ2cTZRNW0yV2FzTHNMM0FiLXZjYkhOMDhRbmdvUFktY3pTcVJ6Tm9MaFk2SVBieGZQTGNCMy1m?oc=5",
       "source": "WSJ",
       "source_type": "rss",
-      "published_at": "2026-09-08T09:11:47+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702901+00:00",
+      "published_at": "2026-09-08T07:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.300253+00:00",
       "topic": "breaking",
       "entities": [
         "attack"
@@ -303,13 +288,25 @@
       "confidence": 0.97
     },
     {
-      "id": "9000a1bdce0d9da8",
-      "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNU1fcDNLdUhuZlc1eXV1V2g4T3k5UHBIUEQybndLWXo0UnZ0LXlxMm1TRzRIUzZTWG9qdHVEYmZEMDlLRnQ0SVFmUTlmNjNVSDM3aWttY2g2RnZJdGdWX1d3NUtsT0pJckRwUnNRdHp2VzNHSFFsb1pvd05LMHZMcUpLbHMwUG5pMVFhX1YxV2JyVzl4TjZtSWpYOE9zaHl1Qy1RREJlaTgzRENJZmtHdHlSYy1RZFhka09OYQ?oc=5",
+      "id": "d169024d60f55495",
+      "title": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEhRSC1RZDI4a3lkSVNPa0JOZXRSdTIyZ0N0bjIyNXFTb1UzNU5PdmNPMmRGdmpycGxibDlObWs4SDlHYWR0WU1iblFKNldlWHJlYlVwYnl2OVBBU0lUaHVqSGVFMUlEMmdlYUhjbEYzYU5FVGRlQnJxRUNoUjZRWldFNFhMckhfcUEzcFpUYm1UTXhvRHdwWS1vSG1Ndw?oc=5",
+      "source": "Bloomberg",
+      "source_type": "rss",
+      "published_at": "2026-12-16T20:06:11+00:00",
+      "fetched_at": "2026-12-16T22:43:18.298604+00:00",
+      "topic": "breaking",
+      "entities": [],
+      "confidence": 0.95
+    },
+    {
+      "id": "1beec13b42fd8319",
+      "title": "Oil steady, near 4-month lows on forecasts of oil surplus",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
       "source": "Reuters",
       "source_type": "rss",
-      "published_at": "2026-12-02T08:31:16+00:00",
-      "fetched_at": "2026-12-02T11:13:16.701506+00:00",
+      "published_at": "2026-12-14T22:44:31+00:00",
+      "fetched_at": "2026-12-16T22:43:18.298816+00:00",
       "topic": "breaking",
       "entities": [],
       "confidence": 0.95
@@ -320,20 +317,56 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjdvZ0J3Y3A3WFlMa1Qxbi1HVFhOUmRlZ1F6dy03SjBBUWVtVmtyelUwTzBVSlJNYTFZX1RDSktsbFFtNnkyNnZjQmdjamZuUlczSVRWVDc5NWhjcEUydFZmdnNvRlotbnViWmEwWGlDV2ozSHNPMS1EWDZxSnk4VFlqZGxWZ2pHcWdySV9WME9hUUlYT0d6Ukcxck0?oc=5",
       "source": "Bloomberg.com",
       "source_type": "rss",
-      "published_at": "2026-12-01T20:06:24+00:00",
-      "fetched_at": "2026-12-02T11:13:16.701670+00:00",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299111+00:00",
       "topic": "breaking",
       "entities": [],
       "confidence": 0.95
     },
     {
-      "id": "5c1cb61187377966",
-      "title": "Oil settles lower as recovering Middle East exports bolster surplus outlook",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXlabl9ocWtiOEZLcnc2SGNVSEh2bjltWURkWU1RSDVTejZWMEtNYTR4QW9sT19DQy05SVhHVmphTEtIQXdtVzlUS25Vdk1oS0hjdWZ0MHpUb01NQUp4dzlBcE55anIwR0hKVmhCUDRsT3V3ek9jTURVYkcySDNBM1B0RmJ3emdUaHpPVWpENENfZ2JGRHB3MlJuekVfUWlFa2lfUQ?oc=5",
+      "id": "f0417e1513d0fbc7",
+      "title": "Oil falls and marks first monthly loss since June on Middle East exports",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
       "source": "Reuters",
       "source_type": "rss",
-      "published_at": "2026-11-16T08:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.701894+00:00",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299094+00:00",
+      "topic": "breaking",
+      "entities": [],
+      "confidence": 0.95
+    },
+    {
+      "id": "5f3dc7ed74c03622",
+      "title": "Oil falls almost $2 as Middle East talks help ease supply worries",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamRMeXF1dF9xaFlNcFlIalRnaGZBQUs2SUwtNThkNExtMzBQa2dYdExLbnJVckRGM3BpMWpjWkhGbEdQUGFHQ1FOWER6SUhadU04ams5RkNXR0tOVDdRTkExX2xnRWhCd3gxUl9icTE4Sk5nSHZFVU1vXzVidVRhOEdESWJCRGR2M3Z3NDVVY2JjZ1dQdjRGelQwTTVnakd6ckIzd2x4bEo5VnFnTjNRaHdNajdIZElQb2pnampYMDZnZW81OTR0NQ?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-10-27T07:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299240+00:00",
+      "topic": "breaking",
+      "entities": [],
+      "confidence": 0.95
+    },
+    {
+      "id": "9b21a9fb2f66a219",
+      "title": "Oil Steadies as Traders Weigh Conflicting Signals on Iran Talks",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNblJWeWlxaDBENVkyZVNvTWhzNVFvNldZd01GVE9venlBdk5IRkw1RHpJQ2UtaWFrQmtnR1NNbVpsb0hzcTR2X0VBaWdhckRVd3BwYkphakFYcWJtZk1IZWZlcDAwMmxGbkpOaTk0M1hiaTFpMmZPVFRMUXhEZFpoazZtSnoyczE5akRHNVpBYnBPcHl6dDFoSHV6MjJ4UQ?oc=5",
+      "source": "Bloomberg.com",
+      "source_type": "rss",
+      "published_at": "2026-10-21T07:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299529+00:00",
+      "topic": "breaking",
+      "entities": [],
+      "confidence": 0.95
+    },
+    {
+      "id": "cbd72c199a113882",
+      "title": "Brent falls as Iran's president discusses mediation with Pakistani army chief",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZlA3RXBMd0lXRU1feWpodXpZQ2tnUERkUHFQSlFGX2hCMjdrOVdhRVd2eVk3dmhLYklUdVM1WGtoXzc0cUt2OG44WjBYVFVZazFvQWo1UmJWRlliNzJHWlZBU1hScTU1RU9sVEdDVllsSWE4UXh5b0ZHX0VlU01fNDc3ckpxRkw3ZGdaM0xxMW1qOEhWck1XYUlSVkJWeVZyZWRRSkpqdTFQSmZhejlBRmkxZUJmMGtPVWx6Ym82SnNTcElaWGc?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-10-20T07:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299964+00:00",
       "topic": "breaking",
       "entities": [],
       "confidence": 0.95
@@ -345,19 +378,19 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-10-06T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702350+00:00",
+      "fetched_at": "2026-12-16T22:43:18.300119+00:00",
       "topic": "breaking",
       "entities": [],
       "confidence": 0.95
     },
     {
-      "id": "6ccdd902f510e1ff",
-      "title": "Gulf oil flows rise to average 81% of pre-war rate in September, data shows",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2hMakllZ0pvbW1KWG9GT2loLS1WNVg0SFM0TnVpOWU5cXFIMjhiRk9Gc1FBMkpMN2VsSnpyUWR4bURCdVhOWmxjQzQ0ZnhNZ0R3WGVtWmRlYzlxSEFVUnIzVjA0ZVVNTHBoZ29VTjJYOWs2MDExaEgwVkxiSk1aTUhvTFF2RDh2aGN5UHdPWlJRY29SREg5S2xHMGZDS1AzMnJBb1Z3SzZpcGFLTjB6elFaM296dXc?oc=5",
+      "id": "516c3df35c068523",
+      "title": "Oil slips on rising Mideast crude exports, G7 stocks release",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZm4yN3lGTlZFWFRCMmNTSFJSUWE4MnJqSGc5aGVKMXBWR3lrcXYtSEpTRWpncXNuUHc5QVVKeDVRa0NuTWpuXzBSRUxqXzcyUklYUlU2NUdLNTkwS2FndzlLdXBaQThKZThGT2d3cjRkN0FBVjFQcEJzR2NrbEpDa1RvSlJ3a3d2bUoxcnAwSF9jVnZXY0J4V0s4WjM5Y3hRVWlhY3dSQ0J0WkMxZ3c?oc=5",
       "source": "Reuters",
       "source_type": "rss",
-      "published_at": "2026-10-06T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.703081+00:00",
+      "published_at": "2026-10-05T07:00:00+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299828+00:00",
       "topic": "breaking",
       "entities": [],
       "confidence": 0.95
@@ -369,43 +402,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-09-14T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702097+00:00",
-      "topic": "breaking",
-      "entities": [],
-      "confidence": 0.95
-    },
-    {
-      "id": "324fcea64ba0f392",
-      "title": "Houthi advance along Yemeni coast threatens Saudi oil exports",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1VBYmFiQnhuQWRpWDFRNjQ3ZzBFUTEzUmxneFZQTmtfOHducTVIZlU3LXFwRjVSbS1EYTNjMVY1dGlzODdfblBPSzFqWm90bWhfeFBUVVlDdjN2YUFoS1VNekY4U1VHcW1WTXQzS1ZTYjI2YzZ1OFFaZzJMZm9DTEpWY25jMlJsOHNUYklSbkR3Z2pNc1ZUcUNhN3VnWHdIV2U5RklKVldodktsWE5rczRlMVFfZzJZV3VJSzlhdEpRV1VzLXc2Sw?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-09-11T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702181+00:00",
-      "topic": "breaking",
-      "entities": [],
-      "confidence": 0.95
-    },
-    {
-      "id": "a45eb469e352fb66",
-      "title": "Oil nears $100 as fresh Middle East strikes raise supply risks",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUzVwcURFOW5QT2VTVW5YdFV2a2NPRGh1YkFoaTV2VUE0MXhES2gwR1ptSldNN29OZUZOLUQ2NlFUZUNpYjRFV25nTTR5cW03ZEFmX1BzMzViNGI5VXhWMWhtZHU1SDNxQ1Iyc2lDcEZOYnVpU3JMUVE4Uk9IUkVyYUdjd2ppV01LbDZESEQzWDBaZHZyOEpCem9yRkw0YUhnTVpuSVlzc01jVWszdVJSWg?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-09-11T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.702269+00:00",
-      "topic": "breaking",
-      "entities": [],
-      "confidence": 0.95
-    },
-    {
-      "id": "d785be8889ce2427",
-      "title": "Oil Extends Rally as Iran Says Ready for More Intense Conflict",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVy1GQmhVUF91Y1pFeG02SF9pOVZ4NklBelE2YjMxNHdaTU1reElSTHJMZmpIX1RscGRQNC13aklYbU9lRnJZV1R0T1lUNlVDWkVWN0FwRVV2dE94X3lGRmVHUWo1V3R5VWhFZHlCcjFGaWh6SlZlcExJeFN1ZzZwX0ZzV3BDc3l1djJrNElsaEYya01uRnh1a243RlpTOEU?oc=5",
-      "source": "Bloomberg.com",
-      "source_type": "rss",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "fetched_at": "2026-12-02T11:13:16.703161+00:00",
+      "fetched_at": "2026-12-16T22:43:18.299689+00:00",
       "topic": "breaking",
       "entities": [],
       "confidence": 0.95
