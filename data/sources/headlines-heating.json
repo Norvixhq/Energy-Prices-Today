@@ -1,6 +1,6 @@
 {
   "topic": "heating",
-  "generated_at": "2026-12-17T02:54:00.143380+00:00",
+  "generated_at": "2026-12-17T09:33:03.275618+00:00",
   "count": 30,
   "sources_used": [
     "rss"
@@ -13,7 +13,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.142993+00:00",
+      "fetched_at": "2026-12-17T09:33:03.275400+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -27,7 +27,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-10-21T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.143306+00:00",
+      "fetched_at": "2026-12-17T09:33:03.275574+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -41,7 +41,7 @@
       "source": "S&P Global",
       "source_type": "rss",
       "published_at": "2026-11-24T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.142455+00:00",
+      "fetched_at": "2026-12-17T09:33:03.275124+00:00",
       "topic": "heating",
       "entities": [
         "heating oil",
@@ -50,46 +50,30 @@
       "confidence": 0.98
     },
     {
+      "id": "7110a7a0e2172bf7",
+      "title": "India's November crude oil imports fall to lowest since August",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-12-16T08:33:39+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274390+00:00",
+      "topic": "heating",
+      "entities": [],
+      "confidence": 0.95
+    },
+    {
       "id": "a561fde82b0caae3",
       "title": "Heating oil prices are up 59% from last winter. The spike is 'crushing folks,' Maine nonprofit says",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMTQ1NGRLd1VlZDF4a2t5eS1ZbGFkcWtPdGNDR1NhNjJPbkJQWG5IWGVlQmVHM3hCLVZEdmwxVGFKTjhUWElnM09kYlZmRjd3YnJQTmlFWGM4YzFqZnZtenRSNGUtT1FTVzN1RWZ6dHJKUTh2djIxMFNQNjdCTjVSeDl1NjPSAYoBQVVfeXFMT2JSbzV2akh2THVteUh0am1tcWx1UDVOUGxTc19wQkdYUHh5MDh6cTh0NTdFbDQtSHRUOUNRTE45SjBNQzNhaEJfSGZSX2JUVzBZSm1HUkRjT3NTQkpjUV9OOUZWNERuZ2x1REpWUnZCODJGY2dDdmhsYTJEeDIzOGdLejI3cjhjdXdR?oc=5",
       "source": "CNBC",
       "source_type": "rss",
       "published_at": "2026-11-14T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.142430+00:00",
+      "fetched_at": "2026-12-17T09:33:03.275142+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
       ],
       "confidence": 0.93
-    },
-    {
-      "id": "3d0fdd61249b1e4a",
-      "title": "New regulation for heating oil market, but no price controls",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyR0lmNTB1WDJ3dFhGelZFUWVJT3J6aTBLd3RuWXQ4dW9lcXJKZHhIWW1qTlo5aUFHXzRFQU9ZQkUteS1CNEZGZThHQzhDWFBUaDRsQ2pzMjBfWEE?oc=5",
-      "source": "BBC",
-      "source_type": "rss",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.143192+00:00",
-      "topic": "heating",
-      "entities": [
-        "heating oil"
-      ],
-      "confidence": 0.9
-    },
-    {
-      "id": "50c7081753df78d4",
-      "title": "Shropshire heating oil users face tough choices as prices rise",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtbWtGeDFKVHlBRFZrWG1BY0ZWRkJJMFBmNWFoTXp2eXNmeGtEUzZoZjlBU2t5TTZFYVdNYVAwU2dEYmV0bjRudlBKcHFLbWVPYkhObFpZdC1PckU?oc=5",
-      "source": "BBC",
-      "source_type": "rss",
-      "published_at": "2026-10-14T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.143038+00:00",
-      "topic": "heating",
-      "entities": [
-        "heating oil"
-      ],
-      "confidence": 0.9
     },
     {
       "id": "58c350392e53369a",
@@ -98,19 +82,34 @@
       "source": "BBC",
       "source_type": "rss",
       "published_at": "2026-12-06T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141221+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274128+00:00",
       "topic": "heating",
       "entities": [],
       "confidence": 0.85
     },
     {
-      "id": "0cea509063d2be3a",
-      "title": "Crichton demands urgent overhaul of heating oil support after hundreds refused",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY21ES1VBR1laRjJveHE5NTVhMlFocndmaDcwd05nYXNYTzVCRkJiOGEwTTJTVkwtU3Z2OTRnN29DZXVfLUwyeGppZGNpWmxGS3FpRnB2THAxX1N1cHpsWXQzbzFOYnlTd3hYR0RpZGRYV0JCRkZaMW82T0MzRm44ZURIdFRoZzEzOEZpOFNlT3I3ZUtVMVhZ?oc=5",
-      "source": "Hebrides News",
+      "id": "4cbf6b1f4407cdbc",
+      "title": "At the pump: Diesel and heating oil prices drop on Tuesday",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUnRxajB4X09IVmdRY25udGtnaHk5MWR5T2Y5MDUyeXpRa21HYkJ5TzBDdzY2WEUxb0dMa2djWEJ0T0l3VzFVcEhEZGFDUTJwNXd6STRGdGxJLVpFR096NlktM2kxTGN3aGFhQXBIOXgybm5MVWtMQm1vOGI1QVpmd0ptQ2FWUFB1OEljbmtwU3ZSYjE4STJNOA?oc=5",
+      "source": "RTL Today",
       "source_type": "rss",
-      "published_at": "2026-12-16T20:59:03+00:00",
-      "fetched_at": "2026-12-17T02:54:00.142880+00:00",
+      "published_at": "2026-12-14T18:02:04+00:00",
+      "fetched_at": "2026-12-17T09:33:03.275558+00:00",
+      "topic": "heating",
+      "entities": [
+        "heating oil",
+        "diesel"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "81ff607ac86e5899",
+      "title": "Resilience package: Government prolongs electricity, gas, and heating oil support until 2027",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUUFNU2ZLeFludGdrUVl3WlhYVmxaS2V3LWxwbktfTktraEYwbDNqXzFGVFRXSlNXa010RlJRS0dRWlJNUk1waXM3NG9pWlh1VlBvVi1iZFA5d3pzRXFfcmJJWHUtTURpUWt3WGZnYWRIdVcyRXpkRWpwam5MZlM0MEtqUWlJSHI5LXQyVXJtTDZCTWh6RHhZM0ZDZXY2YUdrTk45TFNGV3M5STl5MHVhYWtZTHFxN3pzMFE?oc=5",
+      "source": "RTL Today",
+      "source_type": "rss",
+      "published_at": "2026-12-17T07:06:52+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274374+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -124,21 +123,7 @@
       "source": "The Journal News | lohud.com",
       "source_type": "rss",
       "published_at": "2026-12-16T19:42:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.140864+00:00",
-      "topic": "heating",
-      "entities": [
-        "heating oil"
-      ],
-      "confidence": 0.65
-    },
-    {
-      "id": "4f6f5ffbc09dcee8",
-      "title": "Weekly New York No. 2 Heating Oil Residential Price (Dollars per Gallon)",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZWdfcUZtbnFZQ0FJeEF3ZmwteklDU3ZEZmo1aFVJMDFhYzJDZ3dZM1F0M2JpMzcxVXpQOHZxZXowbHU1UjFGWjBTUHBaYTFEOHY3NmFsU3hVYWY1Q2dmUS1nWllESmp4LWNYVTcySHp3cEdHWjdlRGtOd3JwSEo4ZkhESG9RNy1SWXc?oc=5",
-      "source": "U.S. Energy Information Administration (EIA) (.gov)",
-      "source_type": "rss",
-      "published_at": "2026-12-16T16:17:34+00:00",
-      "fetched_at": "2026-12-17T02:54:00.140906+00:00",
+      "fetched_at": "2026-12-17T09:33:03.273882+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -152,7 +137,7 @@
       "source": "Newsquawk",
       "source_type": "rss",
       "published_at": "2026-12-16T15:50:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.140941+00:00",
+      "fetched_at": "2026-12-17T09:33:03.273970+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -166,7 +151,7 @@
       "source": "Newsquawk",
       "source_type": "rss",
       "published_at": "2026-12-16T15:50:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141355+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274196+00:00",
       "topic": "heating",
       "entities": [
         "distillate"
@@ -180,10 +165,24 @@
       "source": "Newsquawk",
       "source_type": "rss",
       "published_at": "2026-12-16T15:50:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141407+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274317+00:00",
       "topic": "heating",
       "entities": [
         "distillate"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "id": "be2c8d4facef2e26",
+      "title": "Russia Finds New Buyers for Diesel Rejected by the U.S.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXg3Ym1lN0xaQ2JDR09aWm5rb2tGWjJwMGFqdlRkNmdac0ExZ3JvamFnbmpGMEkzNTFqeWxHT1NTOXR1eUd1bmdwYWUweUxIOTZ5dUtpUDJ0eFRyUjNRb2VlOTZRYm5xOVNVNEN3WWlYLXZPYk9wWURWY05sdHZFMHZSYmVzRDktcFhsUnYtcEF5bzFHMHRFSVJtX1Z2N0oxam9CdkdVX2UwcFhXZnfSAbMBQVVfeXFMTlE5TmJjSzR5MThvM0dfRXE3WWNjX1pVaWlnS0tpR1hmVVlrTXR2cm0wYUg1YjFlT2JJYlR5ek9KV19oc2lSYjdOd0tvUjQtTUpLUjlLOXZ0clB4V0xQY3ZPc1RXbjJEYkNWSGJCbVRSTXJaM3NWeDRCdmZRb2tpUDhfRW0yeE5rZUdkRkJQaG1kTXlodXZxTzlfcDhXMTNGa1A3TzZtNkFCYnU4TXZGZHVBMkE?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "source_type": "rss",
+      "published_at": "2026-12-16T09:20:00+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274610+00:00",
+      "topic": "heating",
+      "entities": [
+        "diesel"
       ],
       "confidence": 0.65
     },
@@ -194,7 +193,7 @@
       "source": "EnergyNow.com",
       "source_type": "rss",
       "published_at": "2026-12-15T23:06:44+00:00",
-      "fetched_at": "2026-12-17T02:54:00.140969+00:00",
+      "fetched_at": "2026-12-17T09:33:03.273911+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -208,7 +207,7 @@
       "source": "FreightWaves",
       "source_type": "rss",
       "published_at": "2026-12-15T19:11:08+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141680+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274483+00:00",
       "topic": "heating",
       "entities": [
         "diesel"
@@ -222,21 +221,7 @@
       "source": "The Maine Wire",
       "source_type": "rss",
       "published_at": "2026-12-15T12:09:13+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141021+00:00",
-      "topic": "heating",
-      "entities": [
-        "heating oil"
-      ],
-      "confidence": 0.65
-    },
-    {
-      "id": "b501c7b08031288e",
-      "title": "Scottish households offered third £300 payment to help with heating oil bills",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOenNtTkkyZzlnSkM5azhUM2VEVkJwSnVjRTFsd1VLUzgweTVkNWhEZS1jVzRFeHdzdlk5NVJOUXNPV09NTC1SWk84Mmg1LWpUOFBXSnJzM3F2R0dIdUlPMTRfRDFja3haN3RrUEE2UWJIUl9EM18zblhES1hBUUR5R0RtTlJQZ1ozVk5kSGxhNDhXU0U4T0ZDcnE1NGFUbEU?oc=5",
-      "source": "The National Scot",
-      "source_type": "rss",
-      "published_at": "2026-12-15T09:42:20+00:00",
-      "fetched_at": "2026-12-17T02:54:00.143148+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274009+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -250,7 +235,7 @@
       "source": "WFSB",
       "source_type": "rss",
       "published_at": "2026-12-14T18:54:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141136+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274059+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -264,7 +249,7 @@
       "source": "Patch",
       "source_type": "rss",
       "published_at": "2026-12-14T18:50:47+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141429+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274227+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -278,7 +263,7 @@
       "source": "Inspenet",
       "source_type": "rss",
       "published_at": "2026-12-14T17:27:43+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141793+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274625+00:00",
       "topic": "heating",
       "entities": [
         "diesel"
@@ -292,7 +277,7 @@
       "source": "Patch",
       "source_type": "rss",
       "published_at": "2026-12-14T15:10:55+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141304+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274179+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -306,7 +291,7 @@
       "source": "Українські Національні Новини (УНН)",
       "source_type": "rss",
       "published_at": "2026-12-14T08:15:07+00:00",
-      "fetched_at": "2026-12-17T02:54:00.142576+00:00",
+      "fetched_at": "2026-12-17T09:33:03.275161+00:00",
       "topic": "heating",
       "entities": [
         "diesel"
@@ -320,7 +305,7 @@
       "source": "NBC Connecticut",
       "source_type": "rss",
       "published_at": "2026-12-13T20:28:45+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141046+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274043+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -334,7 +319,7 @@
       "source": "Maine Public",
       "source_type": "rss",
       "published_at": "2026-12-13T12:00:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141068+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274073+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -348,7 +333,7 @@
       "source": "Yahoo Finance",
       "source_type": "rss",
       "published_at": "2026-12-13T00:18:57+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141973+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274892+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -362,7 +347,7 @@
       "source": "WABI",
       "source_type": "rss",
       "published_at": "2026-12-11T17:48:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141164+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274089+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -376,7 +361,7 @@
       "source": "Bangor Daily News",
       "source_type": "rss",
       "published_at": "2026-12-11T11:49:47+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141279+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274146+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -390,10 +375,24 @@
       "source": "CME Group",
       "source_type": "rss",
       "published_at": "2026-12-11T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.140991+00:00",
+      "fetched_at": "2026-12-17T09:33:03.273988+00:00",
       "topic": "heating",
       "entities": [
         "ULSD"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "id": "bfbeeb35215ab1c3",
+      "title": "Winter Heating Costs 2026-27: Heating Oil Up 25% (EIA) | GOS",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1h4N2FRcTBDOEI5S0Z5UUFQTnBDVW1kV2FGNUFPcFQzdVhPRW5OdXJ0MDNWd1ZoTm5zbXhyeEtiYzJ4VklLSU9LX1Brcl9jN3lVSnRESGxQbmtfNmdjbndtSnNJMzNFNFNZRXZiZDFqMWgtZU82UExvdnpFLXNLNEVTR2FZX2dHcnQ4?oc=5",
+      "source": "globaloilshock.com",
+      "source_type": "rss",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274277+00:00",
+      "topic": "heating",
+      "entities": [
+        "heating oil"
       ],
       "confidence": 0.65
     },
@@ -404,7 +403,7 @@
       "source": "WMTW",
       "source_type": "rss",
       "published_at": "2026-12-08T22:47:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.141746+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274515+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"
@@ -418,7 +417,7 @@
       "source": "The Journal News | lohud.com",
       "source_type": "rss",
       "published_at": "2026-12-08T09:03:00+00:00",
-      "fetched_at": "2026-12-17T02:54:00.142231+00:00",
+      "fetched_at": "2026-12-17T09:33:03.274908+00:00",
       "topic": "heating",
       "entities": [
         "heating oil"

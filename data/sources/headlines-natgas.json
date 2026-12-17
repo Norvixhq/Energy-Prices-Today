@@ -1,6 +1,6 @@
 {
   "topic": "natgas",
-  "generated_at": "2026-12-17T02:53:46.760678+00:00",
+  "generated_at": "2026-12-17T09:32:49.838960+00:00",
   "count": 30,
   "sources_used": [
     "rss"
@@ -13,7 +13,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-11-23T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759821+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838091+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas"
@@ -27,7 +27,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-11-20T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758671+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837549+00:00",
       "topic": "natgas",
       "entities": [
         "Henry Hub"
@@ -41,7 +41,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-10-21T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759683+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838310+00:00",
       "topic": "natgas",
       "entities": [
         "Henry Hub"
@@ -55,7 +55,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-10-07T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759250+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838002+00:00",
       "topic": "natgas",
       "entities": [
         "Henry Hub"
@@ -69,21 +69,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-08-19T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.760013+00:00",
-      "topic": "natgas",
-      "entities": [
-        "Henry Hub"
-      ],
-      "confidence": 0.87
-    },
-    {
-      "id": "efaa7d583b39d662",
-      "title": "USA EIA Lowers Henry Hub Price Forecast for 2026, 2027",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeHFISDlCS280eS1oRnhvRUdtLVVaZWtaaWVHSnFNQnVnekhOb3BwcTZ2cV9PU0ZGcGtGMWNYNXFDSjl3U1VVR2ZqeEE5Z2NvNU5IVnctV0owMF9HMFNuRktXZWF0VEdnUkhoWHRYMHRDUkxDNFVZRWVoMG5IamhYN1BENF80OVZvSjhibnhYaWNGbnpxTU9xaEtjRTROSTFSNUxlQkkybldFZC1TdEJB?oc=5",
-      "source": "Rigzone",
-      "source_type": "rss",
-      "published_at": "2026-05-20T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.760189+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838515+00:00",
       "topic": "natgas",
       "entities": [
         "Henry Hub"
@@ -97,7 +83,7 @@
       "source": "FXEmpire",
       "source_type": "rss",
       "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759592+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837947+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -113,7 +99,7 @@
       "source": "Natural Gas Intelligence",
       "source_type": "rss",
       "published_at": "2026-07-16T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759014+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837794+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -128,8 +114,8 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3QwS1VxUS1WamU0ZG1zcUJpQXliSTB2X1lZYU9Fa0xpNGdJSTNhdzhSSWQyT0FuXzhPM0pVUThMYk54WVNZMUh2cW93YXd0Wmc1bExaYWdWYkp5TTlDRHI1Y1lxRGtMSF9hOHZiaXE3a1VRT0pIM2dqcUw2enZUS0NfVXhiQ2dvNVhEaFpMd2tpQ1dQdENlaTUwSlYwaGVhMWNrUXlxaXBrMnpUbWo5cG00TWw?oc=5",
       "source": "TradingNEWS",
       "source_type": "rss",
-      "published_at": "2026-12-16T21:02:51+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758287+00:00",
+      "published_at": "2026-12-16T21:12:05+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837248+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -144,7 +130,22 @@
       "source": "Yahoo Finance UK",
       "source_type": "rss",
       "published_at": "2026-12-16T12:16:26+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758601+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837463+00:00",
+      "topic": "natgas",
+      "entities": [
+        "natural gas",
+        "Henry Hub"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "34f96edf749e7556",
+      "title": "Henry Hub Natural Gas (Physical (NGTZ27.NYM) interactive stock chart",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xVGgteFBBV1g4MEdOMUJLNU9mSlNVS3plS1U5NXJKSnA1QkZxYUhVODdUc0VYcW9vWVR2VEtrMVRuYzNxd0pWbWcyZDJZWjhNSGlmUFdkVWY2RnhCdE1LejlR?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_type": "rss",
+      "published_at": "2026-12-16T12:14:32+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837514+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -159,7 +160,7 @@
       "source": "Yahoo Finance UK",
       "source_type": "rss",
       "published_at": "2026-12-16T12:12:59+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758463+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837386+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -174,7 +175,7 @@
       "source": "Yahoo Finance UK",
       "source_type": "rss",
       "published_at": "2026-12-16T11:34:38+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758217+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837223+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -189,7 +190,7 @@
       "source": "TradingNEWS",
       "source_type": "rss",
       "published_at": "2026-12-15T21:05:07+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758829+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837636+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -204,7 +205,7 @@
       "source": "TradingNEWS",
       "source_type": "rss",
       "published_at": "2026-12-14T21:21:38+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758754+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837614+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -219,7 +220,7 @@
       "source": "Natural Gas Intelligence",
       "source_type": "rss",
       "published_at": "2026-12-14T17:06:02+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758362+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837119+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -234,7 +235,7 @@
       "source": "globaloilshock.com",
       "source_type": "rss",
       "published_at": "2026-12-14T08:14:04+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758494+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837367+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -249,7 +250,7 @@
       "source": "globaloilshock.com",
       "source_type": "rss",
       "published_at": "2026-12-14T08:11:37+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758252+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837204+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -258,13 +259,13 @@
       "confidence": 0.7
     },
     {
-      "id": "d5ff1be0cde7b47f",
-      "title": "Henry Hub Natural Gas Futures",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
+      "id": "b2c7dc0f3dfdaae6",
+      "title": "Henry Hub Natural Gas",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LTmhPSHVKYzJTNTlwZUFDbmRiTl9FZFNBMGUzcDNoa1daTnBpNHp3ZU5hTGJlSzhpQVN0eUU4dF8tRl9PSkpkaFlsLTJud0FtM2RtMjJDXzhTQlMzU2EyY0JDQU0xZ0IwZzNCTXJQb2JrMnlOSVpNWUlQWDI?oc=5",
       "source": "CME Group",
       "source_type": "rss",
-      "published_at": "2026-12-12T17:10:54+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758188+00:00",
+      "published_at": "2026-12-11T22:39:49+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837172+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -279,7 +280,7 @@
       "source": "FXEmpire",
       "source_type": "rss",
       "published_at": "2026-12-10T13:57:13+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758337+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837287+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -294,22 +295,7 @@
       "source": "Natural Gas Intelligence",
       "source_type": "rss",
       "published_at": "2026-12-08T20:11:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758777+00:00",
-      "topic": "natgas",
-      "entities": [
-        "natural gas",
-        "LNG"
-      ],
-      "confidence": 0.7
-    },
-    {
-      "id": "7082124737990b98",
-      "title": "Natural Gas Futures Price Forecast — NGF27 ($3.485) $3.70 Upside Target on Short Squeeze and LNG",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGFQcW4yejhRVG5aNTlpVkdLeGxaeHhBWEJNOW1FMkRTanBybm1kMHlxSGRKLWd3eTFKSDF6VTE5RF90dGp5Qk5uUTB3V2ZRNFZPVUNBeUZfMzF4SVlESGlrQTdOTlJsSWRPQ25iT0xtamRaZ3JJRW9EX2dWeTNsenZiOW5sYml0bDNNWkZwcGwxaElfQXZiRHVzemxQOVJ4a2swZktzSFpHVmw0akV0b1pfa3I5c0wwbTVMNTFFekdpZ3RFYkE?oc=5",
-      "source": "TradingNEWS",
-      "source_type": "rss",
-      "published_at": "2026-12-01T21:03:06+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759203+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837654+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -324,7 +310,7 @@
       "source": "Pipeline and Gas Journal",
       "source_type": "rss",
       "published_at": "2026-10-27T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759638+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838280+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -339,7 +325,7 @@
       "source": "FXEmpire",
       "source_type": "rss",
       "published_at": "2026-10-27T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.760625+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838879+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -354,7 +340,7 @@
       "source": "Natural Gas Intelligence",
       "source_type": "rss",
       "published_at": "2026-10-13T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759328+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838057+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -369,7 +355,7 @@
       "source": "Natural Gas Intelligence",
       "source_type": "rss",
       "published_at": "2026-10-13T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.760103+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838414+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -384,7 +370,7 @@
       "source": "Natural Gas Intelligence",
       "source_type": "rss",
       "published_at": "2026-10-08T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759038+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837830+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -399,7 +385,7 @@
       "source": "Natural Gas Intelligence",
       "source_type": "rss",
       "published_at": "2026-10-06T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759706+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838342+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -414,7 +400,7 @@
       "source": "Natural Gas Intelligence",
       "source_type": "rss",
       "published_at": "2026-09-28T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759971+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838485+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -429,7 +415,7 @@
       "source": "U.S. Energy Information Administration (EIA) (.gov)",
       "source_type": "rss",
       "published_at": "2026-09-25T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.758313+00:00",
+      "fetched_at": "2026-12-17T09:32:49.837269+00:00",
       "topic": "natgas",
       "entities": [
         "natural gas",
@@ -444,10 +430,25 @@
       "source": "Enverus",
       "source_type": "rss",
       "published_at": "2026-09-23T07:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:46.759567+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838233+00:00",
       "topic": "natgas",
       "entities": [
         "LNG",
+        "Henry Hub"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "63c38ad2bb010b2d",
+      "title": "US Natural Gas Storage Picture Likely to Tighten Even as Henry Hub Slides",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY254dTNITVVTQVBMRkRjZWV1UzhXWHNNSmlwOXA0QnpQeXh2OU1rcmxoUTBvVldKcTVLRU9GYmNnTDJkbDhOX2Jtb0cxTC1QZkpfazRoTUtDSjBjME9ZUWxnSGZJeFhWdVEzVW1vOWZReE1VbjF2YnRhYjJ5YXNJeVFsaXpCclhaMGZWTy1sWnNHTWZuOU1hVGt0aUlyV3ZBS1RRdjNWc2UtUGc?oc=5",
+      "source": "Natural Gas Intelligence",
+      "source_type": "rss",
+      "published_at": "2026-09-14T07:00:00+00:00",
+      "fetched_at": "2026-12-17T09:32:49.838326+00:00",
+      "topic": "natgas",
+      "entities": [
+        "natural gas",
         "Henry Hub"
       ],
       "confidence": 0.7

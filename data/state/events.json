@@ -1,28 +1,29 @@
 {
   "version": 2,
-  "generated_at": "2026-12-17T02:54:46.471673+00:00",
-  "previous_generated_at": "2026-12-16T22:43:18.463317+00:00",
-  "resolver_run_count": 227,
+  "generated_at": "2026-12-17T09:33:53.835226+00:00",
+  "previous_generated_at": "2026-12-17T02:54:46.471673+00:00",
+  "resolver_run_count": 228,
   "events": {
     "hormuz_status": {
       "key": "hormuz_status",
       "display_name": "Strait of Hormuz Status",
       "category": "chokepoint",
       "status": "CONTESTED",
-      "status_detail": "Oil settles $3 higher on attacks on Saudi energy sites, Strait of Hormuz disruptions",
+      "status_detail": "Oil Edges Lower as Expanding Supply Vies With Hormuz Attacks",
       "status_tag": "Tankers at risk",
       "risk_level": "ELEVATED",
-      "confidence": 0.954,
-      "last_confirmed": "2026-12-16T20:06:11+00:00",
-      "source_count": 3,
-      "summary_short": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks",
-      "summary_long": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks. Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+      "confidence": 0.956,
+      "last_confirmed": "2026-12-17T09:19:51+00:00",
+      "source_count": 4,
+      "summary_short": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin",
+      "summary_long": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin. Oil Edges Lower as Expanding Supply Vies With Hormuz Attacks",
       "evidence_cluster_ids": [
-        "c_c38ea193b84ebf",
-        "c_298f79956356f4",
-        "c_4a8d2ffdb279a5"
+        "c_7d5dbe28207923",
+        "c_e77e1dbb5f8582",
+        "c_1e1c6697a7084d",
+        "c_45be83e1e8be5c"
       ],
-      "evidence_count": 3,
+      "evidence_count": 4,
       "affected_pages": [
         "index.html",
         "oil-prices.html",
@@ -39,11 +40,11 @@
       "freshness": "fresh",
       "stale_after_hours": 24,
       "rationale": [
-        "cluster c_4a8d2ffdb2 → CONTESTED (kw='attack', weight=0.11)",
-        "winning=CONTESTED (0.11/0.11), conf=0.954"
-      ],
-      "previous_status": "OPEN",
-      "last_changed": "2026-12-17T02:54:46.471557+00:00"
+        "cluster c_e77e1dbb5f → CONTESTED (kw='attack', weight=0.10)",
+        "cluster c_1e1c6697a7 → CONTESTED (kw='attack', weight=0.10)",
+        "cluster c_45be83e1e8 → CONTESTED (kw='attack', weight=0.10)",
+        "winning=CONTESTED (0.29/0.29), conf=0.956"
+      ]
     },
     "us_iran_ceasefire": {
       "key": "us_iran_ceasefire",
@@ -54,18 +55,18 @@
       "status_tag": "In effect",
       "risk_level": "ELEVATED",
       "confidence": 0.5,
-      "last_confirmed": "2026-12-17T01:06:00+00:00",
-      "source_count": 8,
-      "summary_short": "Oil Extends Gain as Iran Tanker Attacks Dampen Supply Optimism",
-      "summary_long": "Oil Extends Gain as Iran Tanker Attacks Dampen Supply Optimism. Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+      "last_confirmed": "2026-12-17T09:19:51+00:00",
+      "source_count": 5,
+      "summary_short": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin",
+      "summary_long": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin. Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
       "evidence_cluster_ids": [
+        "c_7d5dbe28207923",
+        "c_072ce2407307f7",
         "c_a1f089b8faeddf",
         "c_cadee7f99262be",
-        "c_4ab72f850f8c02",
-        "c_db2b041a2af5f2",
-        "c_29f2689f880c97"
+        "c_b8aac185f285b1"
       ],
-      "evidence_count": 8,
+      "evidence_count": 5,
       "affected_pages": [
         "index.html",
         "category/geopolitics.html",
@@ -144,22 +145,20 @@
         "category/geopolitics.html",
         "oil-prices.html",
         "markets.html"
-      ],
-      "previous_status": "LOW",
-      "last_changed": "2026-12-17T02:54:46.471557+00:00"
+      ]
     },
     "top_story": {
       "key": "top_story",
       "display_name": "Current Top Story",
       "category": "news_event",
-      "cluster_id": "c_da106976d38d0e",
-      "lead_title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-      "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "cluster_id": "c_dfa6076fc111d6",
+      "lead_title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
+      "lead_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
       "lead_source": "Reuters",
       "topic": "oil",
-      "score": 91.02,
+      "score": 100.0,
       "novelty": "new",
-      "source_count": 4,
+      "source_count": 5,
       "confidence": 0.95,
       "dependent_modules": [
         "homepage.breaking-banner.primary"
@@ -169,46 +168,9 @@
       ]
     }
   },
-  "changes_since_last_run": [
-    {
-      "event_key": "hormuz_status",
-      "field": "status",
-      "from": "OPEN",
-      "to": "CONTESTED",
-      "detected_at": "2026-12-17T02:54:46.471557+00:00",
-      "meaningful": true,
-      "triggers_publish": true
-    },
-    {
-      "event_key": "hormuz_status",
-      "field": "risk_level",
-      "from": "LOW",
-      "to": "ELEVATED",
-      "detected_at": "2026-12-17T02:54:46.471557+00:00",
-      "meaningful": true,
-      "triggers_publish": true
-    },
-    {
-      "event_key": "global_risk_level",
-      "field": "status",
-      "from": "LOW",
-      "to": "ELEVATED",
-      "detected_at": "2026-12-17T02:54:46.471557+00:00",
-      "meaningful": true,
-      "triggers_publish": false
-    },
-    {
-      "event_key": "global_risk_level",
-      "field": "risk_level",
-      "from": "LOW",
-      "to": "ELEVATED",
-      "detected_at": "2026-12-17T02:54:46.471557+00:00",
-      "meaningful": true,
-      "triggers_publish": false
-    }
-  ],
+  "changes_since_last_run": [],
   "resolution_log": [
-    "hormuz_status: resolved=CONTESTED, confidence=0.954, fresh=fresh",
+    "hormuz_status: resolved=CONTESTED, confidence=0.956, fresh=fresh",
     "us_iran_ceasefire: resolved=HOLDING, confidence=0.5, fresh=fresh",
     "opec_plus_policy: resolved=HOLDING, confidence=0.5, fresh=fresh"
   ]

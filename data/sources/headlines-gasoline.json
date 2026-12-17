@@ -1,6 +1,6 @@
 {
   "topic": "gasoline",
-  "generated_at": "2026-12-17T02:53:35.057050+00:00",
+  "generated_at": "2026-12-17T09:32:38.370478+00:00",
   "count": 30,
   "sources_used": [
     "rss"
@@ -13,7 +13,7 @@
       "source": "Bloomberg",
       "source_type": "rss",
       "published_at": "2026-12-16T15:32:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.055958+00:00",
+      "fetched_at": "2026-12-17T09:32:38.370061+00:00",
       "topic": "gasoline",
       "entities": [
         "gasoline",
@@ -28,7 +28,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-12-16T17:00:17+00:00",
-      "fetched_at": "2026-12-17T02:53:35.055451+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369750+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.95
@@ -40,19 +40,7 @@
       "source": "Bloomberg",
       "source_type": "rss",
       "published_at": "2026-12-16T00:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056069+00:00",
-      "topic": "gasoline",
-      "entities": [],
-      "confidence": 0.95
-    },
-    {
-      "id": "30316ad06d5661ef",
-      "title": "EXCLUSIVE: Indonesia weighs fuel price hike of up to 30% as subsidy bill bites, sources say",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNEloc0xLVjJaU2ZDamZaSGtWNmJyaUktaHBUbDB3ci1MYWdPWW9HNVNpd2pWUERfYldjZFNmSHRGT1ZMcGV2TUZlb0lEbHhWenFqNldSSmQ5dEt4N2xLNDdoN25hczFOSmczbVJrTFVqSVFudEdBRjd6djhxT0hncWN0UmZLZHhjb0prU3ZoR1FiVmhQaDBEaDUwZFpLa3UxOW1rdk9NSU82bXUwYjFEV29CSVo1MnVWNU9oaURR?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-12-15T04:46:15+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056484+00:00",
+      "fetched_at": "2026-12-17T09:32:38.370047+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.95
@@ -64,22 +52,67 @@
       "source": "CNBC",
       "source_type": "rss",
       "published_at": "2026-12-15T16:35:01+00:00",
-      "fetched_at": "2026-12-17T02:53:35.054662+00:00",
+      "fetched_at": "2026-12-17T09:32:38.368822+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.88
     },
     {
-      "id": "89a3bd8c6e69dc68",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90cUhsVlZVNm5fTEgzZjltU3piV3I3NHV3VGlQbDVXSGY0QlR1VVBORXJhcGpRYkh6OUJiYTY3dzAxSUI2NkhrU0pnd0RXaG5Rc0hQbG9NTUVHSm8?oc=5",
-      "source": "BBC",
+      "id": "caeeafa8529eaad4",
+      "title": "AAA: El Paso gas prices fall sharply, giving drivers relief at the pump",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnc2aGJkeVE2OUV2eC0tX1YyQTZhemdEazR2OVVmSVVrWjgwTlRGRmpFcy1WNW8tcU1Hdzd5SjJUVUtQeDR1SkdsRVNzMFQ3RVhrdjRObm9vV2RrZG1zaEF5SmVPLXpHRTVTdW1RaGFxZUV4X0pSZTM2SE0tVGU0dlhhZm5jaVJhbFI0QnNEbHlvejhvYmM3WVlXMmdYbnpaZTJlX1lOYlJoUzhaRm84cHpQdVRCRzFtUkZyRWZ3?oc=5",
+      "source": "KFOX",
       "source_type": "rss",
-      "published_at": "2026-12-16T09:11:30+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056986+00:00",
+      "published_at": "2026-12-17T04:46:47+00:00",
+      "fetched_at": "2026-12-17T09:32:38.368874+00:00",
       "topic": "gasoline",
-      "entities": [],
-      "confidence": 0.85
+      "entities": [
+        "pump",
+        "AAA"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "25e7f13db7e6c317",
+      "title": "Retail sales flatten in November as gas prices ease",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTl6SkxCcWl5b19NdjdXRWJOVmxBNjV2NkdrVnFwcUx0NHpYMjFvNm9sa29MRnVmeXFyU3NObVB6R3pYZjQ2QzJqSWQ2Z0Q5dk5LQ3JSVVFzNTQ5V1NlSjllOHdmcVhQdWR2WjMxaDRIY3NsSDY1N2RpSllyYTFzQS1TazRJNVcweGI4SXdJVjVJM3UxSWh2dA?oc=5",
+      "source": "TelegraphHerald.com",
+      "source_type": "rss",
+      "published_at": "2026-12-17T06:30:00+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369019+00:00",
+      "topic": "gasoline",
+      "entities": [
+        "retail"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "id": "7d7bfaa4d0f1a600",
+      "title": "Lower gas prices masked strong retail spending elsewhere",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYUR3cV9uNEFGdUloQU9vMEJyaEw4czgwbG1XcVhvQmR3TU1wb18ta2gweGN6SFc0TUxJRG9JSUJUQ1dLRGhKVl9CYVhkUnZsRFYteDNjZWFLY2ZBLV9jMVoyS09rUG96Zk4wa3U1MTVsd1ZWTEZTN0dqSVJ6RlJCQURCdmdSS3ViaFk0YkdBb2dHZmIxMmRyNFVSdm5BTFpmTjJsOWVJUzlTaWR2QncyTUZZWUZpRXdCZ1BpTkxsQXdwQ3N3RTlrT0pZOVN1S3ZPR0FNOF9SSWR5WENZZ0E?oc=5",
+      "source": "timesdaily.com",
+      "source_type": "rss",
+      "published_at": "2026-12-17T06:00:00+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369551+00:00",
+      "topic": "gasoline",
+      "entities": [
+        "retail"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "id": "483ffb58e5a7ffbe",
+      "title": "Gas prices are down, but how long will it last? AAA spokesman speaks",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVi1XWV9iOVVrZ2Z0LTJiY0ozbElXWHlCbW9DNDFoczRuQmEwLWR5TUltMEhVb29pQ213R0dzUGRrOERCajRFSG12TXpuQndKRUh5NWUxX2liTDd3T2hiNUFjQWNKMDVZMU5UZ3Q3ZWJ4cDJvcmx4b3FzZkhTbjlUcl94dEQwQzlwUE9OOVNFcEg3VVloYURXYllKUdIBrwFBVV95cUxOelBoN29ubHBFWGFOTEYzd2U3WE44SFNKa3oxRl9UVWdaQlp0Wk5GazVSaHRmOEQ0dXUzTkJSWHJkU0JCV2p5VFZrV0U3and0bDdpUGZORDhVMXBEMlpOQlU4TGttV3BXUDkyYXpRQXdyRFJDT0ItckRCeDkwM2I0YlVwYmdoeGtXSlQ2RWR2Ym9iZlNYQ0RGbm5CckRhNmV2Tjh6anhLc1QtTHdZUVAw?oc=5",
+      "source": "WDAM-TV",
+      "source_type": "rss",
+      "published_at": "2026-12-17T02:28:00+00:00",
+      "fetched_at": "2026-12-17T09:32:38.368854+00:00",
+      "topic": "gasoline",
+      "entities": [
+        "AAA"
+      ],
+      "confidence": 0.65
     },
     {
       "id": "b8997ea54bd50da9",
@@ -88,10 +121,24 @@
       "source": "KPBS",
       "source_type": "rss",
       "published_at": "2026-12-16T22:23:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.055002+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369275+00:00",
       "topic": "gasoline",
       "entities": [
         "pump"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "id": "0440ace01accc8df",
+      "title": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUW9mN0FrSWxwWkU2UnJZRDNwYUpGZHVfUVdmSkZUZ3RvNExoM3pfX1RRVHRJcVhJYlFKSFZxdF9QUk5fRWFZLTdod1FlVWI3alcwQ2xJRFFYNFBiTVNoV3BFMmpmUnVKRzBJOEdJUURIeGZwb09MemQ3aFBnanBtZFlPbkdtN1R0YWh4WXNLcElDRHpKQ0ZnQnIyWVZYeE53TEZ4TTJ2cE9rV1NhSVdubERwcGZRZWY4ODZadWhlRGFWbkdTak5qd3p6cmJSM09pbFJ3RFA2aGVsVk0tdG01dDJEcjkxaEcwRmFhTlgyU0pwRXpIQ0k5YW54Tks3TzF0aDBrODA0dmtuZ2FtOWJMcVVyTko2OXBKOGFr?oc=5",
+      "source": "Charleston Gazette-Mail",
+      "source_type": "rss",
+      "published_at": "2026-12-16T20:58:00+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369082+00:00",
+      "topic": "gasoline",
+      "entities": [
+        "retail"
       ],
       "confidence": 0.65
     },
@@ -102,35 +149,7 @@
       "source": "upi",
       "source_type": "rss",
       "published_at": "2026-12-16T18:47:03+00:00",
-      "fetched_at": "2026-12-17T02:53:35.054915+00:00",
-      "topic": "gasoline",
-      "entities": [
-        "retail"
-      ],
-      "confidence": 0.65
-    },
-    {
-      "id": "0440ace01accc8df",
-      "title": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORWlJaE55UU0yV2VSelA1R2tfdnJ2NE10MEt6SnljekNYREUtUlpTRFFtdnRjLTFYSS1NLW9XMS1CZHBFM3FpVUd2QmVfRTk5dDlSUkZOMjR3NHdDT2l0VmtGNjUwcWRZZE1mSE1uME1pN04xeF9mcDkxWS1HMUJoeXg4NHk5enNKZjZCSHczaUhnMUlvOElVOVJuWXRjbm9rMWhraTdFVnhUcm4ySGJEZE12VlJuT3lfLXgtaGMtUTgybVB4aDJDcURfcU9uQ2JlekgtLXk3SDVjdWJzMHYzWlVvY0NxQ3VReVFvOXF0S0VZZWJqVGVqMGZPTU00WTkwRnhNVHFMdDRfd3FCUEhuRDBpSWNkc1FYT2IzV1VaZ05GUQ?oc=5",
-      "source": "Idaho State Journal",
-      "source_type": "rss",
-      "published_at": "2026-12-16T17:02:56+00:00",
-      "fetched_at": "2026-12-17T02:53:35.055120+00:00",
-      "topic": "gasoline",
-      "entities": [
-        "retail"
-      ],
-      "confidence": 0.65
-    },
-    {
-      "id": "2a0a1dce9a21c1ba",
-      "title": "U.S. retail sales hold steady in November as gas prices fall",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tVzlIWGM5ZnZYQVk5WlFFUjl2ZGxTQVlnSWtaVUpvZDZod1ZPTFM2R2xPWHoxVFpmcDB2R2dmOFJHa2taT2Yzd3JXVWRkd2xScm9fX3Fxd18tUDh5SmczdDVQLUwzYjNNNWFfeTN1eGZUQUVvTzdjWG5n?oc=5",
-      "source": "Quartz",
-      "source_type": "rss",
-      "published_at": "2026-12-16T14:23:04+00:00",
-      "fetched_at": "2026-12-17T02:53:35.055343+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369111+00:00",
       "topic": "gasoline",
       "entities": [
         "retail"
@@ -144,7 +163,7 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "source_type": "rss",
       "published_at": "2026-12-16T14:09:01+00:00",
-      "fetched_at": "2026-12-17T02:53:35.055298+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369888+00:00",
       "topic": "gasoline",
       "entities": [
         "retail"
@@ -158,7 +177,7 @@
       "source": "The Detroit News",
       "source_type": "rss",
       "published_at": "2026-12-16T13:56:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.055044+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369306+00:00",
       "topic": "gasoline",
       "entities": [
         "retail"
@@ -172,7 +191,7 @@
       "source": "MarketWatch",
       "source_type": "rss",
       "published_at": "2026-12-16T13:46:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.054938+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369227+00:00",
       "topic": "gasoline",
       "entities": [
         "retail"
@@ -186,24 +205,10 @@
       "source": "WTAJ",
       "source_type": "rss",
       "published_at": "2026-12-15T23:12:49+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056237+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369919+00:00",
       "topic": "gasoline",
       "entities": [
         "pump"
-      ],
-      "confidence": 0.65
-    },
-    {
-      "id": "ad53bfe828f7f02f",
-      "title": "AAA: TN Gas Prices Fall Seven Cents",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwcUVaSnB5dkVPVVd3X2hEa1VQVWkxTDdlRnNvak5ZQzFuN293SENRRGNGRm5LMU5BQnYzanlrckZ2cnZTVGpwYXFXU3RUaTIyNVdEdVF6VV9xa2ltbm1OZ3JmVEVJQWMxSEVfUVZXUUZ1Zw?oc=5",
-      "source": "Rutherford Source",
-      "source_type": "rss",
-      "published_at": "2026-12-15T21:38:16+00:00",
-      "fetched_at": "2026-12-17T02:53:35.057002+00:00",
-      "topic": "gasoline",
-      "entities": [
-        "AAA"
       ],
       "confidence": 0.65
     },
@@ -214,10 +219,24 @@
       "source": "AAA Fuel Prices",
       "source_type": "rss",
       "published_at": "2026-12-10T17:18:22+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056388+00:00",
+      "fetched_at": "2026-12-17T09:32:38.370130+00:00",
       "topic": "gasoline",
       "entities": [
         "pump"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "id": "5ae476fd0228c83b",
+      "title": "Gasoline prices fall: $2.99 now 'most common price' at gas stations, GasBuddy says",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORW1pV0JtTkxKcjZxN3hFSjNDVTZNZVRuTGlBNG90M3QxMzZJcldIbFYzcTJuTndoMjNNbXh0YjhRLU91cGZpU0ZMXzFCVlZ6d08yb3BFcU8xejJ6QjFoZEVSRlFPOGo2SWtKSXB3SFRQSzY1TGwwUl96ZjU4OWhhSWFoZWZIc2JwOHhGVXFvQ3hIVVRFWHFsUmNpS1FXd2kxNmMwSnRHcFJIMGhXRG1ZUlhRVUdzN3ppS21ZbUwzRGMwcXcxb0dzR2F4UTRMdw?oc=5",
+      "source": "Yahoo Finance",
+      "source_type": "rss",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369735+00:00",
+      "topic": "gasoline",
+      "entities": [
+        "gasoline"
       ],
       "confidence": 0.65
     },
@@ -228,7 +247,7 @@
       "source": "Forbes",
       "source_type": "rss",
       "published_at": "2026-11-28T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056163+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369963+00:00",
       "topic": "gasoline",
       "entities": [
         "gasoline"
@@ -236,27 +255,25 @@
       "confidence": 0.65
     },
     {
-      "id": "7cc555769f029310",
-      "title": "Does the blue wave mean lower gasoline and diesel prices soon? Don’t hold your breath",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOekxPaHpZcmZobERCQUxZUFQ5Z1kwYzZDRklvZG1SMWtadnNuRXpzbUNZV0ZfNm1xU05Oa1JGblVBZE5aWUtxT3ctaVhJVUVhbEkzdU1sTGJyUGlqOUtLWUNWSXVVUFowUE9Qc0tldkNaME85YmpRVXVLaVlyNktmWkxoaGtoUQ?oc=5",
-      "source": "NPR",
+      "id": "483aeb6f8b24803f",
+      "title": "Fuel prices in Ukraine on December 17: Diesel drops nearly UAH 4 since month’s start",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4bS15RmlaS1FYWjlGMDVLUGM0TXJYTU1jeEF0cHRvaUplS0xrQUd5U2N4NnhoXzdNUGdwT3h2TlRHa0dyaUpSOVNORnFNZWJHN0lieXQ1TldLS0xSVUxkR2xibWo4Q0E0ZG1NaHd5Rm14bXZfSDhlWEJPUEM?oc=5",
+      "source": "UkrMedia News",
       "source_type": "rss",
-      "published_at": "2026-11-05T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056873+00:00",
+      "published_at": "2026-12-17T06:34:56+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369419+00:00",
       "topic": "gasoline",
-      "entities": [
-        "gasoline"
-      ],
-      "confidence": 0.65
+      "entities": [],
+      "confidence": 0.6
     },
     {
-      "id": "cdaf4b72590610f6",
-      "title": "Holiday Online Surge Lifts Short-term Sales, While Gas Prices Mask Headline Gains",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjJQS1NYUXFpMGh0YnFoVFdpWUJoaTBpZGRsNWVpanBQV3YzdkFYbzBsMURpTGdtZDF0bndxVFZvcXFiYTRCTmRWbzE2QWNBQkFNVWZKcUd6d0FPTEZmYTVIWVN5RGZKYlVEYWk1d1RCN3RBY0dJa2YwMENUZng4bld4ZlBFU3hUbWpmTndYaTRDZw?oc=5",
-      "source": "Briefs Finance",
+      "id": "46d8281018bd070a",
+      "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
+      "source": "IEA - International Energy Agency",
       "source_type": "rss",
-      "published_at": "2026-12-17T02:20:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056217+00:00",
+      "published_at": "2026-12-17T06:00:00+00:00",
+      "fetched_at": "2026-12-17T09:32:38.368990+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.6
@@ -267,8 +284,32 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQjU1aFRRUDJJd3pHeDY5WjdOcnZucHE2eGQ1NkNxSnR1R3pwQjhBZjdXMHZtS09LYXhzMV9STkxBUDV3VTJnMDdtZVhDQkszeUd2empqT3c1MjhjYUlDb25LbTZsTUxpeWE4RDMycFRCLUpfTWtUVGZDRGpCenJ3bzREWlVud1BuX1cyeXE4anhTYnBaVEZVemdNQ1B2d0pqWlhabGN6SW40ZDFBN2VwNUxVSnRmcjljQ1E?oc=5",
       "source": "RBN Energy",
       "source_type": "rss",
-      "published_at": "2026-12-17T02:01:58+00:00",
-      "fetched_at": "2026-12-17T02:53:35.055430+00:00",
+      "published_at": "2026-12-17T06:00:00+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369571+00:00",
+      "topic": "gasoline",
+      "entities": [],
+      "confidence": 0.6
+    },
+    {
+      "id": "5aa830738fca007c",
+      "title": "WATCH: Gas Price Patrol with Leighton Leatherman Dec. 16, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcTlCNVhHbm1mX0ltUlZCZU1EQzNXOU1NTmluanBvdTV6M0RpTi03U284RV8zUk9YZFROdks2WUJUeE9MNlNuTEh5Y3hhNFdEdEp4Nm01WTVCeXBiN3cxTEpMQUJuVnVPaFZfaEFDY3hzUWY5TGFVaDZ4QXRVNFQ0SXZ5SHRadFJobmplUjRXS1FHTXlaQ2k5THkwMmY2V01HdzQw?oc=5",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "source_type": "rss",
+      "published_at": "2026-12-17T03:03:00+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369208+00:00",
+      "topic": "gasoline",
+      "entities": [],
+      "confidence": 0.6
+    },
+    {
+      "id": "cdaf4b72590610f6",
+      "title": "Holiday Online Surge Lifts Short-term Sales, While Gas Prices Mask Headline Gains",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjJQS1NYUXFpMGh0YnFoVFdpWUJoaTBpZGRsNWVpanBQV3YzdkFYbzBsMURpTGdtZDF0bndxVFZvcXFiYTRCTmRWbzE2QWNBQkFNVWZKcUd6d0FPTEZmYTVIWVN5RGZKYlVEYWk1d1RCN3RBY0dJa2YwMENUZng4bld4ZlBFU3hUbWpmTndYaTRDZw?oc=5",
+      "source": "Briefs Finance",
+      "source_type": "rss",
+      "published_at": "2026-12-17T02:20:00+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369903+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.6
@@ -280,19 +321,19 @@
       "source": "The Black Chronicle",
       "source_type": "rss",
       "published_at": "2026-12-17T01:44:59+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056688+00:00",
+      "fetched_at": "2026-12-17T09:32:38.370322+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.6
     },
     {
       "id": "19173d8c7eb4eef7",
-      "title": "Drivers notice a dip in California Gas Prices",
+      "title": "Drivers Notice a Dip in California Gas Prices",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU1NKZUZ2RHFZZXp5OWF1eF9FSnJsdnlobTFISEZLMVhFSGQzbDBhOXg0anN1SW92QU9tSVg4Mk5YSXlod1ludm5jdmZzTWxkYVBUNFNuTzk3Y1VfcExUaXVKTDNOMThEMmpCMEthODBvY0doS0Q2bHh6dlZtRDBRc0ljaGV0Y2xUSmZrczc1aXpMOTBjd3c?oc=5",
       "source": "News Channel 3-12",
       "source_type": "rss",
       "published_at": "2026-12-17T01:33:28+00:00",
-      "fetched_at": "2026-12-17T02:53:35.054816+00:00",
+      "fetched_at": "2026-12-17T09:32:38.368972+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.6
@@ -304,7 +345,7 @@
       "source": "RTO Insider",
       "source_type": "rss",
       "published_at": "2026-12-17T00:45:27+00:00",
-      "fetched_at": "2026-12-17T02:53:35.055856+00:00",
+      "fetched_at": "2026-12-17T09:32:38.370020+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.6
@@ -316,7 +357,7 @@
       "source": "FODMAP Everyday",
       "source_type": "rss",
       "published_at": "2026-12-17T00:43:46+00:00",
-      "fetched_at": "2026-12-17T02:53:35.055692+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369830+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.6
@@ -328,7 +369,7 @@
       "source": "Energy News Beat",
       "source_type": "rss",
       "published_at": "2026-12-16T23:49:31+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056302+00:00",
+      "fetched_at": "2026-12-17T09:32:38.370266+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.6
@@ -340,7 +381,7 @@
       "source": "St. Cloud Times",
       "source_type": "rss",
       "published_at": "2026-12-16T21:40:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.054855+00:00",
+      "fetched_at": "2026-12-17T09:32:38.369064+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.6
@@ -352,43 +393,7 @@
       "source": "CFO Dive",
       "source_type": "rss",
       "published_at": "2026-12-16T21:35:53+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056426+00:00",
-      "topic": "gasoline",
-      "entities": [],
-      "confidence": 0.6
-    },
-    {
-      "id": "75aac1445fd7b18d",
-      "title": "Average regular unleaded gas prices fall below $3 in Iowa and Missouri",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNekJESFh1Z3RQZTZ0bHF2elFUajlmZVdkcGlSc2ZYS3hYZlVhMlB3UDBRcWR3S1hZZVAxb1Ztd0hfb2RxM19icXNkRUxBLXIyRFo3LTZBTjU4d20zaTV3b3RZTGctVEdlR1dMYlN0YTgyTWhibzNISzBuVlhwVklsSDl5dXFrck1mSU8wVzlLLTBCRlZxTWllN2k5ckx5UjYtSU04dmZKMjVMUzhDTDBGSGhPZ0lOOC1BbzcxNVRBMWljazMtb0hTcWJKWktiZEk2ajY5Z05CR1VNbWJMQUpaM2R6a1JkZw?oc=5",
-      "source": "KTVO",
-      "source_type": "rss",
-      "published_at": "2026-12-16T20:51:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.054958+00:00",
-      "topic": "gasoline",
-      "entities": [],
-      "confidence": 0.6
-    },
-    {
-      "id": "933704f0a26c6b31",
-      "title": "Colder US Weather Forecasts Boost Nat-Gas Prices",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNDZBUF96aE9MWkUxQ2dKcGVIVTBlazZ2aUtRbVh4MGxoTnhZWS0xOGYxei1zdXUzX253YXhKT243ZDZoSzJJSUFNM0kzVEhxZzJSSG8zelpPZ1I1Sjd2OENaU0xXeV9RS1Rxa3gyZ1VSZjVELTg2ZjZCUk5sdmEwT1lnTWU5LU5GdDV2SGpETU1vb1gy?oc=5",
-      "source": "Yahoo Finance",
-      "source_type": "rss",
-      "published_at": "2026-12-16T20:14:20+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056051+00:00",
-      "topic": "gasoline",
-      "entities": [],
-      "confidence": 0.6
-    },
-    {
-      "id": "cafe72253951dba2",
-      "title": "What is the average price of a gallon of gas in each U.S. state?",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFYzNVU3RFpmUmJiWGNZc2g5ZUFXODhpWGxXbjJtZ1Z5LW1nMkdHU20xNlBqU0tCdHl4OTg2WFVGM0lDN0stZHQzXzBLR3cxNUxmemR5cUF1NWJVYl9ySG9EVHAwVzR4ampaampLSG1rRkhxTFc3aUFXa29TQ19peHhfNjE3eHl1WjRFNThTY0VfR3RmRFZPRmM1aDlwWU93Mk8w?oc=5",
-      "source": "List Wire",
-      "source_type": "rss",
-      "published_at": "2026-12-16T19:13:00+00:00",
-      "fetched_at": "2026-12-17T02:53:35.056504+00:00",
+      "fetched_at": "2026-12-17T09:32:38.370173+00:00",
       "topic": "gasoline",
       "entities": [],
       "confidence": 0.6

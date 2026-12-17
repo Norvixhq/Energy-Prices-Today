@@ -1,19 +1,34 @@
 {
   "topic": "geopolitics",
-  "generated_at": "2026-12-17T02:53:12.096774+00:00",
+  "generated_at": "2026-12-17T09:32:13.298435+00:00",
   "count": 30,
   "sources_used": [
     "rss"
   ],
   "stories": [
     {
+      "id": "c1fc13e2141ea08d",
+      "title": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSV92dHZLa3I4eDBIeWxmNUMxZjZVY1NHWjk3dGYxQVFkM3lraW5OZk9hdjZsclRNb2FZdDZsb1RtX09tcmJSRlFQMXkzSWZDSl85bE9EVVRPa0U0QmNjSHQ2UHZBamowS3hPN19ObUF3VWJSLXdCWGxlNDNZSk80djN3ZjJINTV2U0k0Y1FjQXdXRklTNk1WbQ?oc=5",
+      "source": "Bloomberg.com",
+      "source_type": "rss",
+      "published_at": "2026-12-17T09:19:51+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297086+00:00",
+      "topic": "geopolitics",
+      "entities": [
+        "Iran",
+        "Hormuz"
+      ],
+      "confidence": 1.0
+    },
+    {
       "id": "25cbeb11971d61f5",
       "title": "Oil Extends Gain as Iran Tanker Attacks Dampen Supply Optimism",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "source_type": "rss",
-      "published_at": "2026-12-17T01:06:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.094824+00:00",
+      "published_at": "2026-12-17T05:13:00+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297018+00:00",
       "topic": "geopolitics",
       "entities": [
         "Iran"
@@ -27,7 +42,7 @@
       "source": "Bloomberg",
       "source_type": "rss",
       "published_at": "2026-12-16T17:26:50+00:00",
-      "fetched_at": "2026-12-17T02:53:12.094544+00:00",
+      "fetched_at": "2026-12-17T09:32:13.296810+00:00",
       "topic": "geopolitics",
       "entities": [
         "Iran"
@@ -41,7 +56,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-12-16T04:30:09+00:00",
-      "fetched_at": "2026-12-17T02:53:12.094997+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297230+00:00",
       "topic": "geopolitics",
       "entities": [
         "Iran"
@@ -55,7 +70,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-12-10T09:57:27+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095016+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297245+00:00",
       "topic": "geopolitics",
       "entities": [
         "Iran"
@@ -69,12 +84,26 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-11-24T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.096008+00:00",
+      "fetched_at": "2026-12-17T09:32:13.298058+00:00",
       "topic": "geopolitics",
       "entities": [
         "Iran"
       ],
       "confidence": 1.0
+    },
+    {
+      "id": "e79c59d577ef602e",
+      "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5",
+      "source": "WSJ",
+      "source_type": "rss",
+      "published_at": "2026-12-17T02:00:00+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297068+00:00",
+      "topic": "geopolitics",
+      "entities": [
+        "Iran"
+      ],
+      "confidence": 0.97
     },
     {
       "id": "651c6c232568aa0a",
@@ -83,7 +112,7 @@
       "source": "WSJ",
       "source_type": "rss",
       "published_at": "2026-12-15T20:57:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.094671+00:00",
+      "fetched_at": "2026-12-17T09:32:13.296869+00:00",
       "topic": "geopolitics",
       "entities": [
         "Hormuz"
@@ -97,7 +126,7 @@
       "source": "Financial Times",
       "source_type": "rss",
       "published_at": "2026-12-14T13:00:05+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095175+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297306+00:00",
       "topic": "geopolitics",
       "entities": [
         "OPEC"
@@ -111,7 +140,7 @@
       "source": "WSJ",
       "source_type": "rss",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095967+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297992+00:00",
       "topic": "geopolitics",
       "entities": [
         "OPEC"
@@ -119,13 +148,37 @@
       "confidence": 0.97
     },
     {
-      "id": "0345708e13b858b0",
+      "id": "8692528eba4bd7ca",
+      "title": "Watch Young: Oil Oversupply Contingent on Mideast Security",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeV9XX01XdUtMM01fT2RPS2dPTHF4VTZmTUREcFZlQ2stdlhwQk93dm9hUHdmVHpIVHh0RWxYM2dDazVXUm9kMklfTWJyazNHRy10NmV3U25KNE40Ukp0SzRLSWtNejNYRXZnWl9oRjlfUVFCaU9sQUhjWTFoSUFZa2I4SUNOM0kya05KN3k5ZlFfTmI5LV9EZEZ6eUZoRUNjeXg2SGhOVVdTdw?oc=5",
+      "source": "Bloomberg",
+      "source_type": "rss",
+      "published_at": "2026-12-17T07:52:42+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297839+00:00",
+      "topic": "geopolitics",
+      "entities": [],
+      "confidence": 0.95
+    },
+    {
+      "id": "032499c995c9e4be",
+      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-12-17T07:43:31+00:00",
+      "fetched_at": "2026-12-17T09:32:13.296762+00:00",
+      "topic": "geopolitics",
+      "entities": [],
+      "confidence": 0.95
+    },
+    {
+      "id": "d0aa53b2e006c0df",
       "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
       "source": "Reuters",
       "source_type": "rss",
-      "published_at": "2026-12-16T20:17:22+00:00",
-      "fetched_at": "2026-12-17T02:53:12.094916+00:00",
+      "published_at": "2026-12-17T04:07:17+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297104+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.95
@@ -137,19 +190,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-12-16T20:15:54+00:00",
-      "fetched_at": "2026-12-17T02:53:12.094579+00:00",
-      "topic": "geopolitics",
-      "entities": [],
-      "confidence": 0.95
-    },
-    {
-      "id": "1329680d29b851ad",
-      "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUJ2ZmxHcVNuenZsNVpiTVZva2RMQ05ueWdhR3RYSmJGYlhwbmptY29qTS1MOS1sdlhTWHdQejlrNFQ5TXVUTXFCd3JOMFRwRnpCQ0cwaGV1cXF3dk51bXBPeGpZZW9JSE15SEZ1QlE2OXhsYUxvaXNuZk95Qm1QZGsxd203YUZxSGM0LUFTajdQaURkcTVZYkR5T1BFWm40T2ZvVDgxRHBMX1dDTEVrY25qYmo0UQ?oc=5",
-      "source": "Bloomberg",
-      "source_type": "rss",
-      "published_at": "2026-12-16T09:20:23+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095418+00:00",
+      "fetched_at": "2026-12-17T09:32:13.296921+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.95
@@ -161,19 +202,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-12-15T19:30:24+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095478+00:00",
-      "topic": "geopolitics",
-      "entities": [],
-      "confidence": 0.95
-    },
-    {
-      "id": "7f0fac56a12a377c",
-      "title": "Oil prices rise as Middle East supply concerns offset demand fears",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-12-08T21:58:59+00:00",
-      "fetched_at": "2026-12-17T02:53:12.096365+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297908+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.95
@@ -185,7 +214,7 @@
       "source": "Bloomberg",
       "source_type": "rss",
       "published_at": "2026-12-04T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095154+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297321+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.95
@@ -197,64 +226,22 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-11-30T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095438+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297603+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.95
     },
     {
-      "id": "6c7b978cbfa07ede",
-      "title": "Oil slumps to 3-month low on increased Middle East flows, Libyan pipeline restart",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb016TW1Rc3N2Q0h6TVJZUFBSeXZqWklRWXgwZ2QyUnRCa0tnWnI4b0Z2YkVVZlVGWTJwa0E3SEVqNnotSE4zOFpOdjJUSE5GcjB5RHJxaklsM0I2U1owemZ4aUJmYkRhUUM2VjVFd09paWhIWHhFUWxmcmhzT3Y5RWhCTENfNE00a3RaYnhnOGgweEJoNEVtNTVKS0pLTWNiY2ZfM1pvbFNieG5DbWpGcUdOM19xZFF5QXl5LWZXNVRrZw?oc=5",
+      "id": "e52e6d29ef4f0534",
+      "title": "COMMENTARY: Middle East oil price war heralds post-conflict glut",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWWdUbTZOMkxOdnRzOHBPdHRWSFBmNG1jZnFISWQ0MVFaWEc1MUlkTjRuNlhSQzdMQWQxaXQzYTBOTGtBd0NkYnRNTFNHaDlNZ0xwVU1JODVSMFdLZnREeGttWWlEdmE3ZnJwODdnMG5iQnJwRlZBbDZvOEU5UjczRC1UcGo5S0p4U01KZWMzcVBjNEdnWW42clRaR1U5QXpoMHh1bnE0T2phU1I1OEpUVFJJUHN2LThoMFd3WGJR?oc=5",
       "source": "Reuters",
       "source_type": "rss",
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.096407+00:00",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "fetched_at": "2026-12-17T09:32:13.298393+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.95
-    },
-    {
-      "id": "daa682993fbb6210",
-      "title": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tYkNYdHpDbW5sdzBWYkZlVHN1MFBPeEdqYlFBdGZqY1ZCR2ZuRndrRzVHVWRweDlIZmFTYkVON3kxb0k5WUhNQy00VC1VU3VzWC14U1FiQkVqa1piVmRWdm1hNkVFdmhoODJ6alVTWk5ON3hwbU51UdIBfkFVX3lxTE14dkFwc0U5a0ZTZjNGOW5ZM1RFTnY5alhSdUxnaHdibkx5Nm80Yl9UZ2lvUVhYbXdNaGxicndEc1FSWGk3eHpVMUI3el9aYjUtS3FLOWw1SXcxRmtRQnV2eTVDcVRjU1dxM3VuQ1ZRNy1PTXQ5QWw0S1drcVNBZw?oc=5",
-      "source": "CNBC",
-      "source_type": "rss",
-      "published_at": "2026-12-15T03:03:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095356+00:00",
-      "topic": "geopolitics",
-      "entities": [
-        "Saudi"
-      ],
-      "confidence": 0.93
-    },
-    {
-      "id": "0389831e6cc47a79",
-      "title": "Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBpemoxOFl4RTVfT2RFQ2NKTUdlTmxrU2lNTTZQQ01zMGgzcU5oTUctQzRhWG53QXBXbVFmQ2dlWUVBTXM3OTk2RmFZWVhHdjhvSGVSY1JCQUtfU1duMnlMWThmeGVwak5UeWFBTVNoLVhkWUhkSl9PWVZITFdPQ2pDQdIBiAFBVV95cUxPSkdLd01vQnlLVklZNDB5WnBwT1A2NGtDRTE5bVMxNFlNTFFrQmswQWd2ZEN2ZHpnOW5IVGtHYUk2ejJPRzZ5RWNpRXhPREZ0UmJRRDh2N2UtN0hvOW81UVRUQkF3U1AtQUJkZndjMW5xbS0xMXA4RzlrQ3ItbkRGS3FqM3NuQ1Mt?oc=5",
-      "source": "CNBC",
-      "source_type": "rss",
-      "published_at": "2026-11-28T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.096161+00:00",
-      "topic": "geopolitics",
-      "entities": [
-        "Iran"
-      ],
-      "confidence": 0.93
-    },
-    {
-      "id": "4804bdcd97a4d8f6",
-      "title": "Oil prices rise after Houthis say they attacked Saudi refinery",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sRU8tcFZoX2s0ckhDanczdzFPYndhQW9yeWdHdm51MlI2TElhR1MwM1I2MElSeGhmbzhiRk1Bamh0MGdBbE1FSkpnSjRNMXJseEVSZnZpMUhBUFRIY0JxNXIzUmtZSmptQmlQMGhreFRXdENfZ1d6UdIBfkFVX3lxTE5sVkRYS2FOQ1VncmwyVlgxNEpDWEtzaS15SlVVUTR1bThrMlRqT053QTAtTnlLYk1mRTdhWWtlbXFLZmZqa1pFc2xTdGwwcjlvc1RGRk9HVFpVaHQxVktfSXFfbTIyRWVTWWowOUhiNGN0WUg1WVNXSkx0MU8xUQ?oc=5",
-      "source": "CNBC",
-      "source_type": "rss",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.096327+00:00",
-      "topic": "geopolitics",
-      "entities": [
-        "Saudi"
-      ],
-      "confidence": 0.93
     },
     {
       "id": "e04898f55a4b8c8f",
@@ -263,31 +250,7 @@
       "source": "WSJ",
       "source_type": "rss",
       "published_at": "2026-12-16T14:36:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.094954+00:00",
-      "topic": "geopolitics",
-      "entities": [],
-      "confidence": 0.92
-    },
-    {
-      "id": "8ba23a1c003080b3",
-      "title": "Oil Futures End Little Changed as Gulf Risks Temper Oversupply Fears",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUTNqU1dmQkpCV1FSbFIwUE8wbU5zYmdUdUlkV3gzTGRWRjctVnoxalBZdC1qVkxvNldoYWRKbUl4aEtBdzFiSDQxS0dfVTlJZWJDNVJtcG1DbW5MclNJT19BMnR2cFJJMjg2czdzYVdkU3RDQk5DV3NidUxkRW02YjhmU19HWGtGVGZBc0M5dUdYT0NrS2l2YlppMGF0dDdXd2ZVS1AtcmRtRFdQUnI4em0zTWNnd3ZvRzhodlBB?oc=5",
-      "source": "WSJ",
-      "source_type": "rss",
-      "published_at": "2026-12-14T20:44:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095038+00:00",
-      "topic": "geopolitics",
-      "entities": [],
-      "confidence": 0.92
-    },
-    {
-      "id": "dcc5e324df90f11a",
-      "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2N2NFV5UGJxTU9ka1ByWGc5Q0hVLTJsdF8wQ3B4UVp6M3Bwc0VWT0VlTmtJZWJSdWhOVi1VNzZabWFZSEJ1ZnpaSU9zQkQ2Zm5tTnN4LXVRaExkUVpoSE4yaXVKNlpGTndhX0hqMklaM1F6dlEzSkpuX2FiN1hoR0Y0Q0ZfWDMtUnRwSi1PTVNtekRDY1RzUUUzbDNHQnJUSnVMYVVQMkNWYzJSTDl3UGFTRTZYbzZiZlE?oc=5",
-      "source": "WSJ",
-      "source_type": "rss",
-      "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.096467+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297276+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.92
@@ -299,7 +262,7 @@
       "source": "WSJ",
       "source_type": "rss",
       "published_at": "2026-12-01T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095546+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297725+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.92
@@ -311,7 +274,7 @@
       "source": "WSJ",
       "source_type": "rss",
       "published_at": "2026-12-01T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095727+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297825+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.92
@@ -323,7 +286,7 @@
       "source": "WSJ",
       "source_type": "rss",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095457+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297544+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.92
@@ -334,35 +297,23 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2lmRnNkZk4xMmU5a3lHTWEwV3JfZ2pfUW55aTJUNi04clZpa2E4dDJacWRnQVRjMzRFX3FfSFA1c203SFhvd0tHOTZWTUloNmhtTm91QS1raEwwNWJKaUpaZktCbGlFRzRlMXA1ZTFUVHZKWGMxVWswU0JyUWRSNEtxSFBBUnN2ZGxfazFpTEw2QkJpUC1WUHJ5TnRxaFVSa0VZaFJodmZrUkJZNXY0OEVsYXNGek4wTHp2OEczai0?oc=5",
       "source": "WSJ",
       "source_type": "rss",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.096227+00:00",
+      "published_at": "2026-11-25T07:19:23+00:00",
+      "fetched_at": "2026-12-17T09:32:13.298277+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.92
     },
     {
-      "id": "82be18636ce06e42",
-      "title": "Crude Posts Back-to-Back Gains on Middle East Tension",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbVlpZnAybHVSc2FubFZDcXE2VkkwaWRUcXZaSnlWUzU0Nlp4YnFHdEtTaUlfYzlfVjZ1eTNIOEZsVGZsYlhiU0gzV25SZTFvRHgwQTE2cENhVHZpd19IcjFJU3JvLUUtUkZKNDVnM0h0SDQzVzY2cE1yNGVjRG44R1laRmx5OUt3VzNPTlRSZTc0d0RTT1VVel9hazVLQkFOWU1ORVBWcE8wRUxlTER6WHozOXMyLVE?oc=5",
-      "source": "WSJ",
+      "id": "74b85a254924f3d2",
+      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dd0RjX2xVVXQyQ0pHcjFiQy1ULVhPZGZoSlZPOGE1WDlyb1E1ZTVyUjh3ay1Ic0FlbE1lemNocURYb2NOLWgzVklPamZSSlNvRU5hVVpQNHpCbG1jcTk5TUhNNThEczBQRmV1VDhYZkwwbGxQejRoatIBfkFVX3lxTE1OVTBHWGRkUEJJQW1FanVOVnM2UTFnN21hVnZzMmRWcDZIRlF2anY5YWxyVGFweTl5WmRzYmlmcGpCTDg2WjM5UzhQZE4zdFZfZEI4VHJwZzlUcFB0Q1VtRktpS1dKcGMzSGZuclpTc0ZsM0N2cVRDdDYtbUM2UQ?oc=5",
+      "source": "CNBC",
       "source_type": "rss",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.096545+00:00",
+      "published_at": "2026-12-17T02:37:00+00:00",
+      "fetched_at": "2026-12-17T09:32:13.296789+00:00",
       "topic": "geopolitics",
       "entities": [],
-      "confidence": 0.92
-    },
-    {
-      "id": "146813f018ec2dd3",
-      "title": "Oil Prices Rebound as Shipping Risks Persist",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkpRNmtac0F4dkZ2QTRqVEhSc2piS0Vpd1JNaHVScnZZYmRfdzBEbWZXOUFjb0dhR29XZURYZnRUcTVkQW41Y3pOT1plS0ZDOU5NTm1Qel9OUWRMNU53Y2ZoUjBWU045YUczZFRfZGswa0UtY2hVMVJMS2g0b29qUmw3YjN4VHF0aGVTYjVZdl94WjcwdXkxZ3diaVNXSWZwcE9tM2V3b3JLcTRTU0o0aw?oc=5",
-      "source": "WSJ",
-      "source_type": "rss",
-      "published_at": "2026-11-24T08:00:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.096562+00:00",
-      "topic": "geopolitics",
-      "entities": [],
-      "confidence": 0.92
+      "confidence": 0.88
     },
     {
       "id": "fd5c54e776c25bac",
@@ -371,7 +322,7 @@
       "source": "CNBC",
       "source_type": "rss",
       "published_at": "2026-12-16T03:32:00+00:00",
-      "fetched_at": "2026-12-17T02:53:12.094935+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297213+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.88
@@ -383,7 +334,55 @@
       "source": "CNBC",
       "source_type": "rss",
       "published_at": "2026-12-15T16:35:01+00:00",
-      "fetched_at": "2026-12-17T02:53:12.095377+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297635+00:00",
+      "topic": "geopolitics",
+      "entities": [],
+      "confidence": 0.88
+    },
+    {
+      "id": "3d08196c3596154c",
+      "title": "Oil edges higher from 4-month lows on worries about Middle East supply",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SM3FoTlhiMVZtRUZySEUwWmo4MmN5c0t5aDljVC1fYWZsd0VEYjV0cmRhSDNxT01FWEVNSkx5YXJmNWNqUUZ3WUdsZHZxVDZ0dWFtVW5hUFpoUTBFQWpqTWRvMHdYMFJ3RktjcWVDWXVhWTJRelZZM9IBfkFVX3lxTE9tQzJDbGZNbEswLVI3UjBNQVVWbXlNWlJ1Rk9Xc2JHaEVpYWZPSEFqMnlGeWZ4UkpTdjRSR2k1QTZMQ2FySWIwQmxjMUlkYU5yTk00VUZETktOaDYwb2tDY01NSUFhbDFKUjVWVWRhUHZrUWNfQ21RRU02blZ2UQ?oc=5",
+      "source": "CNBC",
+      "source_type": "rss",
+      "published_at": "2026-12-14T05:07:00+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297051+00:00",
+      "topic": "geopolitics",
+      "entities": [],
+      "confidence": 0.88
+    },
+    {
+      "id": "9674de264e148b76",
+      "title": "Oil rises nearly 5% as demand rebounds, Middle East supply disrupted",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzhJTEdzdkJPVUE5ejBhaURXc1J5SGR5dHJzTmdLb2FGMEUxY2xxOHV3c0tEekxFVXRQb2R6U1JZNklfVlZQVVRpTkxtS0FUZllieG1QX2ZnREF2OTFHNTU5bEVNdHlfMkxzM0VUR0l3ejc1QjlrZTdFYVE5b3QzdURXdjRBdWhOWlRsUtIBkgFBVV95cUxOZzBLTUhZWWllS2YtclE2VG50LW1QU25EcE83d245ZzlNU092c2RoRGIzNFB1bGNMUC0tVUFydzBmWGU5TExNZlBtaVI3Y2tCOXBxbUN3bmdJa1VmcW9XaXJYSUJoLWJXYmcwYTZhMUZEOGNpd0lzRk1qVUx5bWdjM3MwRWdaX3dpbEVGRnQ1ZFJPUQ?oc=5",
+      "source": "CNBC",
+      "source_type": "rss",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "fetched_at": "2026-12-17T09:32:13.298332+00:00",
+      "topic": "geopolitics",
+      "entities": [],
+      "confidence": 0.88
+    },
+    {
+      "id": "5cf059ab43dfe43e",
+      "title": "Oil heads for first monthly loss in five on Middle East exports",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLWR5N3RHNFlHSkFDX2dYbzZDRDBOTklXRXFwdHZrMVFGWUpHU3U3WE5Ud3pyaGlWMTA0NjNfQURlaFA3akQyWWJEVlg5OGNzd0RuOVZ1NkdSampJdlRoWV9kTFF1OVBvb1g5MjZMR0VOeFpXd3Q4bkkyVEJPQzBHaVdZNNIBiAFBVV95cUxNT2xFNmsxNHJQZ0c0bUs3UWlCRENHdWNPS2gxdVYwWXExZFBRV3B2dkYyRHNqdDhqMEV3NEVfdnlGX1VfMVF2OS11dU1BUVktZXFBTGlQUkRxVWZOZUIzZUp6MVVpWmFFV21FX0hZRU1rNDMzQXNjazNkejQ2Y3VtNzF4RjFBczRN?oc=5",
+      "source": "CNBC",
+      "source_type": "rss",
+      "published_at": "2026-11-29T08:00:00+00:00",
+      "fetched_at": "2026-12-17T09:32:13.297119+00:00",
+      "topic": "geopolitics",
+      "entities": [],
+      "confidence": 0.88
+    },
+    {
+      "id": "f0637f8581ce6b35",
+      "title": "Oil drops on increased Middle East flows, Libyan pipeline restart",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON2JsaEJOX256SlFLM0NnM3c4RnBFWjFySkJJQ21kRW8tdVhOQllsSWZlamU0dTg1UzBKYmVyQkVVbjQxOUw4Zl9jRHRELVpyQzN6Ym53SXFVQWlyUW5OSkQ1cFptblBRTVRoeXFjb2JrRTlEdWlINTlmOExGM2xjbmFxczRoSjZvaVNxbFJrbFRRUFFJaGlrWlVXUUVqbXNaVG1kTmZ6QW9LYU1EVzdV0gG0AUFVX3lxTE51QnR5bnlLZkhTUVNIQmV2U1RMTGZ4X3NOcEJSX1hyejdsZndvbENwTkJDbVZQQTc5dE54SHFwb1NwXzg2bkNVQVdpTERhLXR5ckhCYlY5TmRzazNya3BVaUw5enRDcXZsUVh6WUNGWjVzS1BOd3Y4SWtkUURoSndTdDNHemVYT2V6LVBOS2dVbGJFUzdOT1poQS1YaFB0Ti11ZGxZUFU0akd2ajNLTXJHeUFKTw?oc=5",
+      "source": "CNBC",
+      "source_type": "rss",
+      "published_at": "2026-11-23T08:00:00+00:00",
+      "fetched_at": "2026-12-17T09:32:13.298263+00:00",
       "topic": "geopolitics",
       "entities": [],
       "confidence": 0.88

@@ -2275,3 +2275,13 @@
 [2026-12-17T02:54:46.506186+00:00] [detect]   • commodity_prices: status failed -> fresh
 [2026-12-17T02:54:46.506386+00:00] autopilot: no-op — no meaningful changes (affected=8)
 [2026-12-17T02:54:46.547895+00:00] [health] [write_health] status=degraded codes=[OBSERVER_FAILED, NIGHTLY_AUDIT_MISSING]
+[2026-12-17T09:31:00.774655+00:00] ════════════════════════════════════════════════════════════
+[2026-12-17T09:31:00.775067+00:00] autopilot: start
+[2026-12-17T09:31:01.205801+00:00] [observers] commodity_prices: OK — Kept previous snapshot; marked status=failed
+[2026-12-17T09:31:44.182201+00:00] [observers] gas_prices: OK — ERROR: no data available and no previous snapshot to preserve
+[2026-12-17T09:33:53.715793+00:00] [observers] headlines: OK — [fetch_headlines] ✓ cache updated (300 total stories, 0 failed topics)
+[2026-12-17T09:33:53.802127+00:00] [cluster] [cluster_stories] ✓ clusters rebuilt across 10 topics
+[2026-12-17T09:33:53.840615+00:00] [resolver] ════════════════════════════════════════════════════════════
+[2026-12-17T09:33:53.867831+00:00] [detect]   • commodity_prices: status fresh -> failed
+[2026-12-17T09:33:53.868044+00:00] autopilot: no-op — no meaningful changes (affected=8)
+[2026-12-17T09:33:53.906528+00:00] [health] [write_health] status=degraded codes=[COMMODITY_STALE, OBSERVER_FAILED, NIGHTLY_AUDIT_MISSING]

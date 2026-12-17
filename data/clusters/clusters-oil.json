@@ -1,6 +1,6 @@
 {
   "topic": "oil",
-  "generated_at": "2026-12-17T02:54:46.381823+00:00",
+  "generated_at": "2026-12-17T09:33:53.758875+00:00",
   "sources_scanned": [
     "rss"
   ],
@@ -8,45 +8,37 @@
   "clusters_found": 18,
   "clusters": [
     {
-      "cluster_id": "c_da106976d38d0e",
+      "cluster_id": "c_dfa6076fc111d6",
       "topic": "oil",
-      "lead_title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-      "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "lead_title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
+      "lead_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
       "lead_source": "Reuters",
       "canonical_entities": [
         "Brent",
         "WTI",
+        "barrel",
         "crude",
         "oil"
       ],
-      "source_count": 4,
-      "distinct_publishers": 3,
+      "source_count": 5,
+      "distinct_publishers": 5,
       "source_types": [
         "rss"
       ],
       "earliest_seen": "2026-12-16T14:20:06+00:00",
-      "latest_seen": "2026-12-17T00:51:43+00:00",
-      "age_hours": 2.05,
-      "score": 91.02,
+      "latest_seen": "2026-12-17T08:32:45+00:00",
+      "age_hours": 1.02,
+      "score": 100.0,
       "score_components": {
-        "source_count_points": 15,
-        "recency_points": 23.77,
-        "source_quality_points": 26.25,
-        "entity_relevance_points": 16,
+        "source_count_points": 20,
+        "recency_points": 24.39,
+        "source_quality_points": 25.8,
+        "entity_relevance_points": 20,
         "materiality_points": 10.0
       },
       "novelty": "new",
       "first_seen_cluster": true,
       "evidence": [
-        {
-          "headline_id": "575234f984694fc7",
-          "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-12-16T20:15:54+00:00",
-          "confidence": 1.0
-        },
         {
           "headline_id": "f42e0a7fa9a43359",
           "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
@@ -57,12 +49,30 @@
           "confidence": 1.0
         },
         {
-          "headline_id": "61174fe23553fa43",
-          "title": "Oil Prices Today: Brent Crude Holds Above $86 After 3% Rally As Tanker Attacks Raise Supply Concerns",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRmQ3amhxYnJZWlBvOEtvV0ZGd0xVTUp2bE1YN2VxdzhTS3BtUURZQmphSWp5cXJzN2JXOGpPd0ZneXJod29yZl93RjdDS3Q1Q1p2cUZjSmhCVVM2TlVZeHJmWHIwejNFVW53R3hjRnZReEN1eVdfSXl5aHFfSzNnVEJUNGdjdmthRmJkRDRXTnNDTGMtdmZRTGM0SHV3amNDTXZsOFp5N01CUVdwekxseElwVlpsZjdIVHlHQTFQOTJBaFAtWGhoRkFNRWREV3VpQXI2RHoxLXXSAeABQVVfeXFMUDFfUWNBNUx1cDFyQWpUTXh2VUVtRXFJeGVWWGJDTkZVLURieFRESE1uMzVvc3owdnlTRElGX2hxN2NiVENEUlRMM0dJRll2bzJJQm1BRWVPNGo5TlhjUkgxNVpMMzhzS21kZ3VwOEFwNzV3VDVPZlE2NzV6MjJTZm52SWlKdFd1M3p2S2tLaXg1bHlPcE8zTnpla05Kd2VKMGJ1b0hXeHFJcFVMNXYtYU9vSnFRWm5sUndFN3ZraHRvRmVBcXpEZ1dlZC1oTFBROVpOa0pWTHlsM0hRdWphc3I?oc=5",
-          "source": "NDTV Profit",
+          "headline_id": "d28be851b0ff7d3a",
+          "title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejhHRDYybE03N3VXU1lHamV5YThlbFFueFRiNE45NVRHb3ItM1JBWEdVT1BOclBuMHZhcEllRDhXcjlHMl9IYUR0b29HUVRZb0YxWDZpb01PR1RNVWk0Y2JQd19JeDVLS1EtUVE0ZW1BaTgxSGJNUkdYX1FQQkQxdVMxVHlhQnNjM1ItbTdWYk5fd2dkaDAyTw?oc=5",
+          "source": "WSJ",
           "source_type": "rss",
-          "published_at": "2026-12-17T00:51:43+00:00",
+          "published_at": "2026-12-16T16:37:12+00:00",
+          "confidence": 1.0
+        },
+        {
+          "headline_id": "8ff677daef381e84",
+          "title": "Crude Oil Prices Increase, Brent Nears US$88 Per Barrel",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZU92cERfM083SkVEbk5RRUFqUF82UUVjZGVFX3JhbndpSWVsQjBhYTRtSkl4MnZBVzNLUmZNdHlLOWZiNGhaMk5GUEdjVUxwM2luQm04YjU2OF9KdDdfRWtidDZ3SXN1dkJTOE1QajZZcjA2VG5DVHhRYUVuSnJ3YkNZUnZuUzA?oc=5",
+          "source": "MarketForces Africa",
+          "source_type": "rss",
+          "published_at": "2026-12-17T08:32:45+00:00",
+          "confidence": 0.8
+        },
+        {
+          "headline_id": "5203d30e874ece10",
+          "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies Amid Fresh Attacks In the Middle East",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMTEzMkpUUzVnRjFGaF9seHdTQjNYQkI3aTkzbF9UbldtLS1vTlp1STFleDYtSy1udjNYWkJvOThsN0hsMXpqSnpVX3lBQ3F5X3V6emNFQ1pBT2lzeDROVlNhRnB6aTk4dlNIR1pSZU9iTHl1RFk0TU4yY0tMeE8wOTRkVlkwSmRiakRBcEtYcnFiU1V5ZUl1NmpPZ1Z3djZ4TXBPVms3YVgtT1VzbFNBeXdJTzdLU0kwLS1OdGdhdDhhaHRxcVdTbkVuV2VXUXF3bVBlZmd4aw?oc=5",
+          "source": "FXEmpire",
+          "source_type": "rss",
+          "published_at": "2026-12-17T03:12:00+00:00",
           "confidence": 0.75
         },
         {
@@ -79,52 +89,51 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_7b5e57c633db38",
+      "cluster_id": "c_8b54fcd60a14e9",
       "topic": "oil",
-      "lead_title": "U.S. crude oil inventories decrease by 2.1 million barrels",
-      "lead_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MRGZrZFJDOGFjTm0yb2NwSjBqallJcTZiR0ZLbjFSM2tnY1ljX2RkeFdFZENvTWxuWkl0U0ktV1kzdnRQWnhMcWpSYURDOFJVRVFGUk5INjFVQURxRUtoWTlKSQ?oc=5",
-      "lead_source": "Oil & Gas 360",
+      "lead_title": "WTI Crude Oil futures bounce off 4-month lows after EIA draw.",
+      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOUZGRzVhb3BVTDFOVWxHcHVPODA3SHdiVHVrSHJERzdJN2dKeFBiZmJuM1VJWDUyX0U0T01xeDdjWFh3ZTZ5XzVkMU1DTS1QcGRpellWODdzcEhDRUNWS0lZWnF6b3JQWjFGcHZ4d3c3YXpvSDBIV3BCd3dfQVBPYlVSWV9uQ0FSMl9UcHdZN0ZOUUd4RXhBM2FQZWdpZW96bDNnQjQ3UDJTbGJnblozWg?oc=5",
+      "lead_source": "CME Group",
       "canonical_entities": [
         "WTI",
-        "barrel",
         "crude",
         "oil"
       ],
-      "source_count": 5,
-      "distinct_publishers": 5,
+      "source_count": 4,
+      "distinct_publishers": 3,
       "source_types": [
         "rss"
       ],
       "earliest_seen": "2026-12-15T14:16:27+00:00",
-      "latest_seen": "2026-12-16T17:40:41+00:00",
-      "age_hours": 9.23,
-      "score": 87.96,
+      "latest_seen": "2026-12-17T08:08:21+00:00",
+      "age_hours": 1.43,
+      "score": 83.64,
       "score_components": {
-        "source_count_points": 20,
-        "recency_points": 19.46,
+        "source_count_points": 15,
+        "recency_points": 24.14,
         "source_quality_points": 22.5,
-        "entity_relevance_points": 16,
+        "entity_relevance_points": 12,
         "materiality_points": 10.0
       },
       "novelty": "new",
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "eeb97775f3a9eab4",
-          "title": "U.S. crude oil inventories decrease by 2.1 million barrels",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MRGZrZFJDOGFjTm0yb2NwSjBqallJcTZiR0ZLbjFSM2tnY1ljX2RkeFdFZENvTWxuWkl0U0ktV1kzdnRQWnhMcWpSYURDOFJVRVFGUk5INjFVQURxRUtoWTlKSQ?oc=5",
-          "source": "Oil & Gas 360",
+          "headline_id": "6fca9b945dcc6347",
+          "title": "WTI Crude Oil futures bounce off 4-month lows after EIA draw.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOUZGRzVhb3BVTDFOVWxHcHVPODA3SHdiVHVrSHJERzdJN2dKeFBiZmJuM1VJWDUyX0U0T01xeDdjWFh3ZTZ5XzVkMU1DTS1QcGRpellWODdzcEhDRUNWS0lZWnF6b3JQWjFGcHZ4d3c3YXpvSDBIV3BCd3dfQVBPYlVSWV9uQ0FSMl9UcHdZN0ZOUUd4RXhBM2FQZWdpZW96bDNnQjQ3UDJTbGJnblozWg?oc=5",
+          "source": "CME Group",
           "source_type": "rss",
-          "published_at": "2026-12-16T17:40:41+00:00",
+          "published_at": "2026-12-17T08:08:21+00:00",
           "confidence": 0.75
         },
         {
-          "headline_id": "5186f7f2459e6f9e",
-          "title": "Energy Substantiation's WTIC Lists on Bullish, Opening Global Institutional Access to Physically Backed Crude Oil",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRTA1Q2tGLXRsNU5DMkE3TmRHQnJabE1Qa0FEbm00bnFEcTNiQV82dUFKZHljeG9TQUVJc25EamFjU3VjTHVidEc2SEF6SHhRRDhNZU00N2o4TXdlekhXdGVLZ05SS3EtUHR3MDh6V29fQ0J0dVFtY2RocVc1SVN4c1ZOblRMcldKd0VwaDUxVGI4M2N0bnctVzBhOFB5SF9jcFNzU1RQRVNXQjlYTDVwcmFtbzVHNFl5S2J0QV9IVmwyWU1RTm9oS285NnlKYnhkV0Z5SGw1NGQwNmtaU1ZMWFE4eWI3bDJ3YWk2MzZGQjVuMlp3?oc=5",
-          "source": "CoinDesk",
+          "headline_id": "4f2bbb6891663d2d",
+          "title": "WTI Crude Oil futures hit August lows despite Saudi cuts.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlJzRlQ4SFdEUUFVeUJUUVZYZlRUUzFwQUlpSlNJSEN3RUdMUUZJRENYeWk0c0ZGeVZ1aUFkWV9BUmZrSWtoRk12UFhDSDVuVWFEVWNYbzNXUXpRQWlJREpSTE9FelNhTFduc0lFN3JNT2pRdE5LV0t1dlFBME5UeDBuckZmTW1va0lnMnRENUZNa3pBSW5zQXctblZzVWdWaERCeUpqZHlmcEI4QjBlUw?oc=5",
+          "source": "CME Group",
           "source_type": "rss",
-          "published_at": "2026-12-16T13:10:27+00:00",
+          "published_at": "2026-12-16T06:00:00+00:00",
           "confidence": 0.75
         },
         {
@@ -134,15 +143,6 @@
           "source": "Seeking Alpha",
           "source_type": "rss",
           "published_at": "2026-12-15T20:38:27+00:00",
-          "confidence": 0.75
-        },
-        {
-          "headline_id": "33242fceb162d415",
-          "title": "Crude oil forecast: WTI threatens trend break amid 2027 surplus fears | Technical Tuesday",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWhXNjYzTzgyUHNtMWFRcTJGcG1rM0FhRWNHZkZLMGJlaDBfQ3loYWh6bE9ZMWM2bGVYWXg3MVFyMmlMZXgwRjNqZVdvcnZ0WVBLRU5ySkZnZXN3Y3RGZFFURFBtbjR3TndiOE45bk5lMVVpcmNpSEZKZk1sSXBRbF9ydnFhM21fS1FGSUFlam9iUFZjaERDLUN3ekc3cnhMam04T1UwelRCREh3M0pUSnNTSEVEY1pTREVVRTE2ai1FZll2ZWI2TlFOUGNWZw?oc=5",
-          "source": "Forex.com",
-          "source_type": "rss",
-          "published_at": "2026-12-15T15:51:26+00:00",
           "confidence": 0.75
         },
         {
@@ -159,11 +159,11 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_e18f26d520dd6d",
+      "cluster_id": "c_dd1f9a718d6b3a",
       "topic": "oil",
-      "lead_title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
-      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejhHRDYybE03N3VXU1lHamV5YThlbFFueFRiNE45NVRHb3ItM1JBWEdVT1BOclBuMHZhcEllRDhXcjlHMl9IYUR0b29HUVRZb0YxWDZpb01PR1RNVWk0Y2JQd19JeDVLS1EtUVE0ZW1BaTgxSGJNUkdYX1FQQkQxdVMxVHlhQnNjM1ItbTdWYk5fd2dkaDAyTw?oc=5",
-      "lead_source": "WSJ",
+      "lead_title": "India's November crude oil imports fall to lowest since August",
+      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5",
+      "lead_source": "Reuters",
       "canonical_entities": [
         "barrel",
         "crude",
@@ -174,29 +174,20 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-15T04:45:31+00:00",
-      "latest_seen": "2026-12-16T16:35:00+00:00",
-      "age_hours": 10.33,
-      "score": 77.05,
+      "earliest_seen": "2026-12-15T04:42:00+00:00",
+      "latest_seen": "2026-12-16T17:40:41+00:00",
+      "age_hours": 15.89,
+      "score": 82.47,
       "score_components": {
         "source_count_points": 20,
-        "recency_points": 18.8,
-        "source_quality_points": 26.25,
+        "recency_points": 15.47,
+        "source_quality_points": 25.0,
         "entity_relevance_points": 12,
-        "materiality_points": 0.0
+        "materiality_points": 10.0
       },
-      "novelty": "ongoing",
-      "first_seen_cluster": false,
+      "novelty": "new",
+      "first_seen_cluster": true,
       "evidence": [
-        {
-          "headline_id": "d28be851b0ff7d3a",
-          "title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejhHRDYybE03N3VXU1lHamV5YThlbFFueFRiNE45NVRHb3ItM1JBWEdVT1BOclBuMHZhcEllRDhXcjlHMl9IYUR0b29HUVRZb0YxWDZpb01PR1RNVWk0Y2JQd19JeDVLS1EtUVE0ZW1BaTgxSGJNUkdYX1FQQkQxdVMxVHlhQnNjM1ItbTdWYk5fd2dkaDAyTw?oc=5",
-          "source": "WSJ",
-          "source_type": "rss",
-          "published_at": "2026-12-16T16:35:00+00:00",
-          "confidence": 1.0
-        },
         {
           "headline_id": "7110a7a0e2172bf7",
           "title": "India's November crude oil imports fall to lowest since August",
@@ -212,8 +203,17 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGpGVHBhbXh1TnZqQ2xyV2owckxfNUZyQk1XZm9WOUJfNktjd2l3QmpJd3d5LU1MZWJ0SFU4ZXo5enN4Vlh6cHpzQXJkRnhIblVmVUpDaUpvWl9IVGpnTmdwbmswRF9pSTFKSy16YWVXRE5mdS1GcnppZ1dOeFB6am9vWjRvd3FpcGxOaWVlVkY0X3hqNVFVNlZvYXJXSl9OeHVJWjR1TGFsNHJ2ZGt1aFVMdmQtZFZJZ3c?oc=5",
           "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-12-15T04:45:31+00:00",
+          "published_at": "2026-12-15T04:42:00+00:00",
           "confidence": 1.0
+        },
+        {
+          "headline_id": "eeb97775f3a9eab4",
+          "title": "U.S. crude oil inventories decrease by 2.1 million barrels",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MRGZrZFJDOGFjTm0yb2NwSjBqallJcTZiR0ZLbjFSM2tnY1ljX2RkeFdFZENvTWxuWkl0U0ktV1kzdnRQWnhMcWpSYURDOFJVRVFGUk5INjFVQURxRUtoWTlKSQ?oc=5",
+          "source": "Oil & Gas 360",
+          "source_type": "rss",
+          "published_at": "2026-12-16T17:40:41+00:00",
+          "confidence": 0.75
         },
         {
           "headline_id": "b679a80837253d64",
@@ -247,10 +247,10 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_ed31ee98fd096c",
+      "cluster_id": "c_4454ca70267102",
       "topic": "oil",
-      "lead_title": "Indian shares poised for quiet start; rising oil overshadows EU trade pact",
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
+      "lead_title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
       "lead_source": "Reuters",
       "canonical_entities": [
         "oil"
@@ -260,13 +260,13 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-17T02:26:48+00:00",
-      "latest_seen": "2026-12-17T02:26:48+00:00",
-      "age_hours": 0.47,
-      "score": 73.72,
+      "earliest_seen": "2026-12-17T07:43:31+00:00",
+      "latest_seen": "2026-12-17T07:43:31+00:00",
+      "age_hours": 1.84,
+      "score": 72.9,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 24.72,
+        "recency_points": 23.9,
         "source_quality_points": 30.0,
         "entity_relevance_points": 4,
         "materiality_points": 10.0
@@ -275,12 +275,135 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "fcb0e0f72869d22e",
-          "title": "Indian shares poised for quiet start; rising oil overshadows EU trade pact",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
+          "headline_id": "032499c995c9e4be",
+          "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
           "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-12-17T02:26:48+00:00",
+          "published_at": "2026-12-17T07:43:31+00:00",
+          "confidence": 1.0
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_0e0ce9d30bf183",
+      "topic": "oil",
+      "lead_title": "Big Oil faces spending tightrope as cash piles grow",
+      "lead_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORG9ad0d4b0dPUFdzZ0Z2Q0VvN2dvQ2lXN0hYZzVPR012VzVfTzVFUXY4Uko3VGRGS2J2NGthSmMyXzZta0tBVS0zWlFOMW53eUFmSWF5S2FZSGtGclNHOXh3YnFJQlpZei1TekwwU2ctRW1Kd2xwYm1sLWxrc09xWWxVMk1DUmM0TnFmRmNFNFRYN1AwODBzSDZpSEZ1Z0lacGc?oc=5",
+      "lead_source": "Reuters",
+      "canonical_entities": [
+        "oil"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-17T06:16:01+00:00",
+      "latest_seen": "2026-12-17T06:16:01+00:00",
+      "age_hours": 3.3,
+      "score": 72.02,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 23.02,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "4dbe2e710ec95035",
+          "title": "Big Oil faces spending tightrope as cash piles grow",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORG9ad0d4b0dPUFdzZ0Z2Q0VvN2dvQ2lXN0hYZzVPR012VzVfTzVFUXY4Uko3VGRGS2J2NGthSmMyXzZta0tBVS0zWlFOMW53eUFmSWF5S2FZSGtGclNHOXh3YnFJQlpZei1TekwwU2ctRW1Kd2xwYm1sLWxrc09xWWxVMk1DUmM0TnFmRmNFNFRYN1AwODBzSDZpSEZ1Z0lacGc?oc=5",
+          "source": "Reuters",
+          "source_type": "rss",
+          "published_at": "2026-12-17T06:16:01+00:00",
+          "confidence": 1.0
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_ed5d559072e9f2",
+      "topic": "oil",
+      "lead_title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
+      "lead_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+      "lead_source": "Reuters",
+      "canonical_entities": [
+        "oil"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-17T04:07:17+00:00",
+      "latest_seen": "2026-12-17T04:07:17+00:00",
+      "age_hours": 5.44,
+      "score": 70.73,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 21.73,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "d0aa53b2e006c0df",
+          "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+          "source": "Reuters",
+          "source_type": "rss",
+          "published_at": "2026-12-17T04:07:17+00:00",
+          "confidence": 1.0
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_561d489bc06041",
+      "topic": "oil",
+      "lead_title": "Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US",
+      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2JTTDBmNTY1a1pZWkRWd2k3TTdLYnY5YlFnb011WmNDekI0MWZVcTVoc0pUODFPSEVGX19XTmw5dXVZdy0wdmRRNFZrVzY5aDlSRVBqRm9tUURXYjJSYjNTTklzaGRZUlhhWGd1ZEp2Y1FETXQ4dFp4S3h5dzhjeUFOUHJSaV84TmlHWlNDYkFJbGxwR2dRYXZnWlpaMzkya1FPcUxkSHJTa04tSE9tNEdn?oc=5",
+      "lead_source": "Bloomberg",
+      "canonical_entities": [
+        "oil"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-17T02:25:00+00:00",
+      "latest_seen": "2026-12-17T02:25:00+00:00",
+      "age_hours": 7.15,
+      "score": 69.71,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 20.71,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "c9bdef6ee88aa441",
+          "title": "Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2JTTDBmNTY1a1pZWkRWd2k3TTdLYnY5YlFnb011WmNDekI0MWZVcTVoc0pUODFPSEVGX19XTmw5dXVZdy0wdmRRNFZrVzY5aDlSRVBqRm9tUURXYjJSYjNTTklzaGRZUlhhWGd1ZEp2Y1FETXQ4dFp4S3h5dzhjeUFOUHJSaV84TmlHWlNDYkFJbGxwR2dRYXZnWlpaMzkya1FPcUxkSHJTa04tSE9tNEdn?oc=5",
+          "source": "Bloomberg",
+          "source_type": "rss",
+          "published_at": "2026-12-17T02:25:00+00:00",
           "confidence": 1.0
         }
       ],
@@ -303,17 +426,17 @@
       ],
       "earliest_seen": "2026-12-16T23:48:27+00:00",
       "latest_seen": "2026-12-16T23:48:27+00:00",
-      "age_hours": 3.11,
-      "score": 72.14,
+      "age_hours": 9.76,
+      "score": 58.15,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 23.14,
+        "recency_points": 19.15,
         "source_quality_points": 30.0,
         "entity_relevance_points": 4,
-        "materiality_points": 10.0
+        "materiality_points": 0.0
       },
-      "novelty": "new",
-      "first_seen_cluster": true,
+      "novelty": "ongoing",
+      "first_seen_cluster": false,
       "evidence": [
         {
           "headline_id": "3fd00235705f2963",
@@ -323,90 +446,6 @@
           "source_type": "rss",
           "published_at": "2026-12-16T23:48:27+00:00",
           "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_d8fa55a90de93c",
-      "topic": "oil",
-      "lead_title": "Oil-Patch Hunt for Scale Limited by Shrinking Number of Targets",
-      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjdvQXN6bjBXWWQ2MjVIakFLNTQzNl9oOVVlU0dvTnhjbHlFZDNBbldaVTV5YUJtUFJESjgtdHc3aEpVVEU0NUgtb1VPaWNlbXc1UFA4T1k4QnRhcHlNMTNfOUp4ci1ZN295SVQtUFdwOXhuOFFibVBPN2twSWpqVTU2OWZWU19PdWJZTFhwd1c3VFJyVTc2SVhvdzRsbjNtOUNEZF9zSUhtYUJYZV96VUVNcm0?oc=5",
-      "lead_source": "Bloomberg",
-      "canonical_entities": [
-        "oil"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-16T18:41:25+00:00",
-      "latest_seen": "2026-12-16T18:41:25+00:00",
-      "age_hours": 8.22,
-      "score": 69.07,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 20.07,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "49274d428c65998b",
-          "title": "Oil-Patch Hunt for Scale Limited by Shrinking Number of Targets",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjdvQXN6bjBXWWQ2MjVIakFLNTQzNl9oOVVlU0dvTnhjbHlFZDNBbldaVTV5YUJtUFJESjgtdHc3aEpVVEU0NUgtb1VPaWNlbXc1UFA4T1k4QnRhcHlNMTNfOUp4ci1ZN295SVQtUFdwOXhuOFFibVBPN2twSWpqVTU2OWZWU19PdWJZTFhwd1c3VFJyVTc2SVhvdzRsbjNtOUNEZF9zSUhtYUJYZV96VUVNcm0?oc=5",
-          "source": "Bloomberg",
-          "source_type": "rss",
-          "published_at": "2026-12-16T18:41:25+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_68a3ca6e9f79a3",
-      "topic": "oil",
-      "lead_title": "WTI Crude Oil futures hit August lows despite Saudi cuts.",
-      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlJzRlQ4SFdEUUFVeUJUUVZYZlRUUzFwQUlpSlNJSEN3RUdMUUZJRENYeWk0c0ZGeVZ1aUFkWV9BUmZrSWtoRk12UFhDSDVuVWFEVWNYbzNXUXpRQWlJREpSTE9FelNhTFduc0lFN3JNT2pRdE5LV0t1dlFBME5UeDBuckZmTW1va0lnMnRENUZNa3pBSW5zQXctblZzVWdWaERCeUpqZHlmcEI4QjBlUw?oc=5",
-      "lead_source": "CME Group",
-      "canonical_entities": [
-        "WTI",
-        "crude",
-        "oil"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-16T06:00:00+00:00",
-      "latest_seen": "2026-12-16T06:00:00+00:00",
-      "age_hours": 20.91,
-      "score": 61.95,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 12.45,
-        "source_quality_points": 22.5,
-        "entity_relevance_points": 12,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "4f2bbb6891663d2d",
-          "title": "WTI Crude Oil futures hit August lows despite Saudi cuts.",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlJzRlQ4SFdEUUFVeUJUUVZYZlRUUzFwQUlpSlNJSEN3RUdMUUZJRENYeWk0c0ZGeVZ1aUFkWV9BUmZrSWtoRk12UFhDSDVuVWFEVWNYbzNXUXpRQWlJREpSTE9FelNhTFduc0lFN3JNT2pRdE5LV0t1dlFBME5UeDBuckZmTW1va0lnMnRENUZNa3pBSW5zQXctblZzVWdWaERCeUpqZHlmcEI4QjBlUw?oc=5",
-          "source": "CME Group",
-          "source_type": "rss",
-          "published_at": "2026-12-16T06:00:00+00:00",
-          "confidence": 0.75
         }
       ],
       "top_tier": false,
@@ -428,11 +467,11 @@
       ],
       "earliest_seen": "2026-12-16T22:06:36+00:00",
       "latest_seen": "2026-12-16T22:06:36+00:00",
-      "age_hours": 4.8,
-      "score": 61.12,
+      "age_hours": 11.45,
+      "score": 57.13,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 22.12,
+        "recency_points": 18.13,
         "source_quality_points": 30.0,
         "entity_relevance_points": 4,
         "materiality_points": 0.0
@@ -454,12 +493,14 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_5796aca9ba114b",
+      "cluster_id": "c_5b78484206ae92",
       "topic": "oil",
-      "lead_title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
-      "lead_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
-      "lead_source": "Reuters",
+      "lead_title": "Crude oil forecast: WTI threatens trend break amid 2027 surplus fears | Technical Tuesday",
+      "lead_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTlzdVRZM2dLdEp0LWFBX21BUk1tRTlpVzFpYWNBaWNGbE0yYXJVSDRTWTJPMTZJS3VrTWp2RlplWWdScUw5ZG1zQ0l2Zmh3b1hoQ3JaUjdEQTRzVG5BNHo1X3JzSWszaUEwalpMOHFhMHZjY3A3QTJiX2Q2eGs5QTdGbUduSUtYdmJGbVZIVzVfYUtqMkJZTVRlQm0xUk0yWmVFeERyX3FaYlI2MktZZTVkaEdFU2cxLTNLSjF5MVNkNXZOMmxZZUR1OG1nQQ?oc=5",
+      "lead_source": "Forex.com",
       "canonical_entities": [
+        "WTI",
+        "crude",
         "oil"
       ],
       "source_count": 1,
@@ -467,28 +508,157 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-16T20:17:22+00:00",
-      "latest_seen": "2026-12-16T20:17:22+00:00",
-      "age_hours": 6.62,
-      "score": 60.03,
+      "earliest_seen": "2026-12-15T18:00:04+00:00",
+      "latest_seen": "2026-12-15T18:00:04+00:00",
+      "age_hours": 39.56,
+      "score": 50.76,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 21.03,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": 0.0
+        "recency_points": 1.26,
+        "source_quality_points": 22.5,
+        "entity_relevance_points": 12,
+        "materiality_points": 10.0
       },
-      "novelty": "ongoing",
-      "first_seen_cluster": false,
+      "novelty": "new",
+      "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "0345708e13b858b0",
-          "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
-          "source": "Reuters",
+          "headline_id": "33242fceb162d415",
+          "title": "Crude oil forecast: WTI threatens trend break amid 2027 surplus fears | Technical Tuesday",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTlzdVRZM2dLdEp0LWFBX21BUk1tRTlpVzFpYWNBaWNGbE0yYXJVSDRTWTJPMTZJS3VrTWp2RlplWWdScUw5ZG1zQ0l2Zmh3b1hoQ3JaUjdEQTRzVG5BNHo1X3JzSWszaUEwalpMOHFhMHZjY3A3QTJiX2Q2eGs5QTdGbUduSUtYdmJGbVZIVzVfYUtqMkJZTVRlQm0xUk0yWmVFeERyX3FaYlI2MktZZTVkaEdFU2cxLTNLSjF5MVNkNXZOMmxZZUR1OG1nQQ?oc=5",
+          "source": "Forex.com",
           "source_type": "rss",
-          "published_at": "2026-12-16T20:17:22+00:00",
-          "confidence": 1.0
+          "published_at": "2026-12-15T18:00:04+00:00",
+          "confidence": 0.75
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_0e516ae3c1f128",
+      "topic": "oil",
+      "lead_title": "Crude Oil Forecast: Could Renewed Strikes in Iran Take WTI Back to $90?",
+      "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWFVUjQ1VEh2czYtYWVfUW51RDVrOEYxU1FrN1dFT2Rtem1MQVcyaUREd0w0T3VjYUMyeXVwQ2ZKTUY1WmZnMjQ3ODg1b1pTX2htTi1MRTBtNTVKYWNRVFV0V21GUzdvZHBXVVlpWHBwRkpiZ2tWMll3UnFVYTlrOEJ3VHZ4UWkwVGM3OEszNTNpU0JPNlEyaXUzM09zM25OMHBQY0xwaHRMcUdQVHFLLUU3NWN2TEE?oc=5",
+      "lead_source": "stonex.com",
+      "canonical_entities": [
+        "WTI",
+        "crude",
+        "oil"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-13T17:21:06+00:00",
+      "latest_seen": "2026-12-13T17:21:06+00:00",
+      "age_hours": 88.21,
+      "score": 49.5,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 22.5,
+        "entity_relevance_points": 12,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "22bd91b93134e059",
+          "title": "Crude Oil Forecast: Could Renewed Strikes in Iran Take WTI Back to $90?",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWFVUjQ1VEh2czYtYWVfUW51RDVrOEYxU1FrN1dFT2Rtem1MQVcyaUREd0w0T3VjYUMyeXVwQ2ZKTUY1WmZnMjQ3ODg1b1pTX2htTi1MRTBtNTVKYWNRVFV0V21GUzdvZHBXVVlpWHBwRkpiZ2tWMll3UnFVYTlrOEJ3VHZ4UWkwVGM3OEszNTNpU0JPNlEyaXUzM09zM25OMHBQY0xwaHRMcUdQVHFLLUU3NWN2TEE?oc=5",
+          "source": "stonex.com",
+          "source_type": "rss",
+          "published_at": "2026-12-13T17:21:06+00:00",
+          "confidence": 0.75
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_4637d9187512c5",
+      "topic": "oil",
+      "lead_title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+      "lead_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMV92alhPMzEzbEtUWVpmSWRvN1RWOW0xejcxaHdxZHIwaW4yUHd5QS1haVctV2E1UlNnc1VfLUJ6dTVqb2xjV1d0YkdDSFNKTWhTS1AwZTBadWhhVHB0Q0ZHbF9xUWVwR2pKdmh6aTVYck9pTHcycnpZYm5NQVJ5c2FqOWZDaDBsbnV0RW54bUo?oc=5",
+      "lead_source": "Yahoo Finance",
+      "canonical_entities": [
+        "WTI",
+        "crude",
+        "oil"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-10T13:26:14+00:00",
+      "latest_seen": "2026-12-10T13:26:14+00:00",
+      "age_hours": 164.13,
+      "score": 49.5,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 22.5,
+        "entity_relevance_points": 12,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "8f8c434b65d2fc4e",
+          "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMV92alhPMzEzbEtUWVpmSWRvN1RWOW0xejcxaHdxZHIwaW4yUHd5QS1haVctV2E1UlNnc1VfLUJ6dTVqb2xjV1d0YkdDSFNKTWhTS1AwZTBadWhhVHB0Q0ZHbF9xUWVwR2pKdmh6aTVYck9pTHcycnpZYm5NQVJ5c2FqOWZDaDBsbnV0RW54bUo?oc=5",
+          "source": "Yahoo Finance",
+          "source_type": "rss",
+          "published_at": "2026-12-10T13:26:14+00:00",
+          "confidence": 0.75
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_90d8a17c1455fc",
+      "topic": "oil",
+      "lead_title": "WTI Crude Oil futures hold support as Saudi Aramco cuts prices.",
+      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXFrU1hfbVV4UkVqci1pNlRKODF3UThUR1VQRWxCNU5ocGlIUGVKX2dzaHk0TGgwdE9oQnRlcTZ1THREWlVmU3RpZEdwd1lZTXQ1dWpkQS1kYmVDazh5bXJSeDlLdGpSWFZuR2VBSFRnWmJEakRPT1FRRE9HQ2lVOExCNUxiSzlLTUJyYnNkSXlQMjdJQVRMN1BaU0ZYcF9VLUlaUmN0bTRQNEhadk1rLQ?oc=5",
+      "lead_source": "CME Group",
+      "canonical_entities": [
+        "WTI",
+        "crude",
+        "oil"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-08T08:00:00+00:00",
+      "latest_seen": "2026-12-08T08:00:00+00:00",
+      "age_hours": 217.56,
+      "score": 49.5,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 22.5,
+        "entity_relevance_points": 12,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "e6913120713e8e8b",
+          "title": "WTI Crude Oil futures hold support as Saudi Aramco cuts prices.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXFrU1hfbVV4UkVqci1pNlRKODF3UThUR1VQRWxCNU5ocGlIUGVKX2dzaHk0TGgwdE9oQnRlcTZ1THREWlVmU3RpZEdwd1lZTXQ1dWpkQS1kYmVDazh5bXJSeDlLdGpSWFZuR2VBSFRnWmJEakRPT1FRRE9HQ2lVOExCNUxiSzlLTUJyYnNkSXlQMjdJQVRMN1BaU0ZYcF9VLUlaUmN0bTRQNEhadk1rLQ?oc=5",
+          "source": "CME Group",
+          "source_type": "rss",
+          "published_at": "2026-12-08T08:00:00+00:00",
+          "confidence": 0.75
         }
       ],
       "top_tier": false,
@@ -510,16 +680,16 @@
       ],
       "earliest_seen": "2026-12-16T17:26:50+00:00",
       "latest_seen": "2026-12-16T17:26:50+00:00",
-      "age_hours": 9.47,
-      "score": 58.32,
+      "age_hours": 16.12,
+      "score": 49.33,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 19.32,
+        "recency_points": 15.33,
         "source_quality_points": 30.0,
         "entity_relevance_points": 4,
-        "materiality_points": 0.0
+        "materiality_points": -5.0
       },
-      "novelty": "ongoing",
+      "novelty": "decaying",
       "first_seen_cluster": false,
       "evidence": [
         {
@@ -529,129 +699,6 @@
           "source": "Bloomberg",
           "source_type": "rss",
           "published_at": "2026-12-16T17:26:50+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_070928abb251d1",
-      "topic": "oil",
-      "lead_title": "Iraq signs agreements with US oil majors to advance projects, boost output",
-      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkVHaVRPYzU1ZW9ncjVrcUVqSDYxRjZBTG1kSW1iM0l6bGtmSF92aGc4R3dOdmlwSmtrY1p1bTlKa2R6bDhSMkRGM2h5NnlveXp5NmhTNl9Qd0ZLcnpLeFlkeDduNUFVbUFtMU4yX1dPbC1hQzd4ZGdqWFYwVHBjNFlXVUZnYnY4VWZDbFlKME1LUVdMcDRDT0xhOFgzREpZZUp3VjQybE53T1Q3SWhoTUpJTWdrSGcyY0E?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [
-        "oil"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-16T16:12:39+00:00",
-      "latest_seen": "2026-12-16T16:12:39+00:00",
-      "age_hours": 10.7,
-      "score": 57.58,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 18.58,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": 0.0
-      },
-      "novelty": "ongoing",
-      "first_seen_cluster": false,
-      "evidence": [
-        {
-          "headline_id": "2fdd8db1a292f735",
-          "title": "Iraq signs agreements with US oil majors to advance projects, boost output",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkVHaVRPYzU1ZW9ncjVrcUVqSDYxRjZBTG1kSW1iM0l6bGtmSF92aGc4R3dOdmlwSmtrY1p1bTlKa2R6bDhSMkRGM2h5NnlveXp5NmhTNl9Qd0ZLcnpLeFlkeDduNUFVbUFtMU4yX1dPbC1hQzd4ZGdqWFYwVHBjNFlXVUZnYnY4VWZDbFlKME1LUVdMcDRDT0xhOFgzREpZZUp3VjQybE53T1Q3SWhoTUpJTWdrSGcyY0E?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-12-16T16:12:39+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_74f15b81a47bd1",
-      "topic": "oil",
-      "lead_title": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
-      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjdlaFpRbDlUUlYyMWpyUl9FVEt4Ukl4SlQ4VFRmQXJXSW9mb0FWblV3QXE0ajBwQnlfZXJJR2hITVMwYkJ1YWRLM1l2X3hJbkp5UXZnY1RETDBET003eHVFLUVwN1JiRUZBZmNXVkFXcXBOWF9iN3E0aXN5T2FxN2h5TW5ja2tidU14bHpobmJyT0VOT21mTDRXQU9idmtpdzVyVG13TUNqY0pWT19yd1pR?oc=5",
-      "lead_source": "Bloomberg",
-      "canonical_entities": [
-        "oil"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-16T15:13:48+00:00",
-      "latest_seen": "2026-12-16T15:13:48+00:00",
-      "age_hours": 11.68,
-      "score": 56.99,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 17.99,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": 0.0
-      },
-      "novelty": "ongoing",
-      "first_seen_cluster": false,
-      "evidence": [
-        {
-          "headline_id": "4372d48b8d0e4576",
-          "title": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjdlaFpRbDlUUlYyMWpyUl9FVEt4Ukl4SlQ4VFRmQXJXSW9mb0FWblV3QXE0ajBwQnlfZXJJR2hITVMwYkJ1YWRLM1l2X3hJbkp5UXZnY1RETDBET003eHVFLUVwN1JiRUZBZmNXVkFXcXBOWF9iN3E0aXN5T2FxN2h5TW5ja2tidU14bHpobmJyT0VOT21mTDRXQU9idmtpdzVyVG13TUNqY0pWT19yd1pR?oc=5",
-          "source": "Bloomberg",
-          "source_type": "rss",
-          "published_at": "2026-12-16T15:13:48+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_c1ddf5b8e23c9c",
-      "topic": "oil",
-      "lead_title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
-      "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUJ2ZmxHcVNuenZsNVpiTVZva2RMQ05ueWdhR3RYSmJGYlhwbmptY29qTS1MOS1sdlhTWHdQejlrNFQ5TXVUTXFCd3JOMFRwRnpCQ0cwaGV1cXF3dk51bXBPeGpZZW9JSE15SEZ1QlE2OXhsYUxvaXNuZk95Qm1QZGsxd203YUZxSGM0LUFTajdQaURkcTVZYkR5T1BFWm40T2ZvVDgxRHBMX1dDTEVrY25qYmo0UQ?oc=5",
-      "lead_source": "Bloomberg",
-      "canonical_entities": [
-        "oil"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-16T09:20:23+00:00",
-      "latest_seen": "2026-12-16T09:20:23+00:00",
-      "age_hours": 17.57,
-      "score": 48.46,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 14.46,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": -5.0
-      },
-      "novelty": "decaying",
-      "first_seen_cluster": false,
-      "evidence": [
-        {
-          "headline_id": "1329680d29b851ad",
-          "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUJ2ZmxHcVNuenZsNVpiTVZva2RMQ05ueWdhR3RYSmJGYlhwbmptY29qTS1MOS1sdlhTWHdQejlrNFQ5TXVUTXFCd3JOMFRwRnpCQ0cwaGV1cXF3dk51bXBPeGpZZW9JSE15SEZ1QlE2OXhsYUxvaXNuZk95Qm1QZGsxd203YUZxSGM0LUFTajdQaURkcTVZYkR5T1BFWm40T2ZvVDgxRHBMX1dDTEVrY25qYmo0UQ?oc=5",
-          "source": "Bloomberg",
-          "source_type": "rss",
-          "published_at": "2026-12-16T09:20:23+00:00",
           "confidence": 1.0
         }
       ],
@@ -674,11 +721,11 @@
       ],
       "earliest_seen": "2026-12-16T04:30:09+00:00",
       "latest_seen": "2026-12-16T04:30:09+00:00",
-      "age_hours": 22.41,
-      "score": 45.55,
+      "age_hours": 29.06,
+      "score": 41.56,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 11.55,
+        "recency_points": 7.56,
         "source_quality_points": 30.0,
         "entity_relevance_points": 4,
         "materiality_points": -5.0
@@ -700,45 +747,6 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_3392c6db0c665d",
-      "topic": "oil",
-      "lead_title": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks",
-      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNW1KT19BV1JTOGE2ZDFwcGNiMGJlRWEzQlhvVExHQWxNYUxnbWVLbE00LVpVUDJKWXhMZ0VWSjFTbm1DcU5oeWJlRXNjS0ZxWmZxdWZNdlpzaENJSUUtaGRFcjdQeFN3dWtVMGxFcXhtN3AtQTgxcTA3ZUprUjNjWlh3MHI4ckY1ZkhTMXZPdTNhckJJVHdBZU5uYThyeUpRT3RmU3Q4MXdmbTFLYkwyWGJ3?oc=5",
-      "lead_source": "Bloomberg.com",
-      "canonical_entities": [],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-15T11:37:38+00:00",
-      "latest_seen": "2026-12-15T11:37:38+00:00",
-      "age_hours": 39.29,
-      "score": 44.93,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 1.43,
-        "source_quality_points": 28.5,
-        "entity_relevance_points": 0,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "f5ef7585ebf54c36",
-          "title": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNW1KT19BV1JTOGE2ZDFwcGNiMGJlRWEzQlhvVExHQWxNYUxnbWVLbE00LVpVUDJKWXhMZ0VWSjFTbm1DcU5oeWJlRXNjS0ZxWmZxdWZNdlpzaENJSUUtaGRFcjdQeFN3dWtVMGxFcXhtN3AtQTgxcTA3ZUprUjNjWlh3MHI4ckY1ZkhTMXZPdTNhckJJVHdBZU5uYThyeUpRT3RmU3Q4MXdmbTFLYkwyWGJ3?oc=5",
-          "source": "Bloomberg.com",
-          "source_type": "rss",
-          "published_at": "2026-12-15T11:37:38+00:00",
-          "confidence": 0.95
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
       "cluster_id": "c_ee8e2c479112e4",
       "topic": "oil",
       "lead_title": "Financials, IT stocks lead Indian shares lower",
@@ -752,11 +760,11 @@
       ],
       "earliest_seen": "2026-12-16T10:38:41+00:00",
       "latest_seen": "2026-12-16T10:38:41+00:00",
-      "age_hours": 16.27,
-      "score": 43.74,
+      "age_hours": 22.92,
+      "score": 39.75,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 15.24,
+        "recency_points": 11.25,
         "source_quality_points": 28.5,
         "entity_relevance_points": 0,
         "materiality_points": -5.0
@@ -794,7 +802,7 @@
       ],
       "earliest_seen": "2026-11-30T08:00:00+00:00",
       "latest_seen": "2026-11-30T08:00:00+00:00",
-      "age_hours": 402.91,
+      "age_hours": 409.56,
       "score": 37.4,
       "score_components": {
         "source_count_points": 5,
@@ -833,11 +841,11 @@
       ],
       "earliest_seen": "2026-12-15T16:35:01+00:00",
       "latest_seen": "2026-12-15T16:35:01+00:00",
-      "age_hours": 34.33,
-      "score": 30.8,
+      "age_hours": 40.98,
+      "score": 26.81,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 4.4,
+        "recency_points": 0.41,
         "source_quality_points": 26.4,
         "entity_relevance_points": 0,
         "materiality_points": -5.0
