@@ -1,27 +1,27 @@
 {
   "version": 2,
-  "generated_at": "2026-12-17T09:33:53.835226+00:00",
-  "previous_generated_at": "2026-12-17T02:54:46.471673+00:00",
-  "resolver_run_count": 228,
+  "generated_at": "2026-12-17T16:08:00.235116+00:00",
+  "previous_generated_at": "2026-12-17T09:33:53.835226+00:00",
+  "resolver_run_count": 229,
   "events": {
     "hormuz_status": {
       "key": "hormuz_status",
       "display_name": "Strait of Hormuz Status",
       "category": "chokepoint",
       "status": "CONTESTED",
-      "status_detail": "Oil Edges Lower as Expanding Supply Vies With Hormuz Attacks",
+      "status_detail": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin",
       "status_tag": "Tankers at risk",
       "risk_level": "ELEVATED",
-      "confidence": 0.956,
-      "last_confirmed": "2026-12-17T09:19:51+00:00",
-      "source_count": 4,
+      "confidence": 0.966,
+      "last_confirmed": "2026-12-17T12:05:49+00:00",
+      "source_count": 5,
       "summary_short": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin",
-      "summary_long": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin. Oil Edges Lower as Expanding Supply Vies With Hormuz Attacks",
+      "summary_long": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin. COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?",
       "evidence_cluster_ids": [
         "c_7d5dbe28207923",
-        "c_e77e1dbb5f8582",
-        "c_1e1c6697a7084d",
-        "c_45be83e1e8be5c"
+        "c_b4eb90a51382e3",
+        "c_917fef6f8c8791",
+        "c_d93a1f44993229"
       ],
       "evidence_count": 4,
       "affected_pages": [
@@ -40,10 +40,9 @@
       "freshness": "fresh",
       "stale_after_hours": 24,
       "rationale": [
-        "cluster c_e77e1dbb5f → CONTESTED (kw='attack', weight=0.10)",
-        "cluster c_1e1c6697a7 → CONTESTED (kw='attack', weight=0.10)",
-        "cluster c_45be83e1e8 → CONTESTED (kw='attack', weight=0.10)",
-        "winning=CONTESTED (0.29/0.29), conf=0.956"
+        "cluster c_7d5dbe2820 → CONTESTED (kw='attack', weight=0.63)",
+        "cluster c_d93a1f4499 → CONTESTED (kw='attack', weight=0.10)",
+        "winning=CONTESTED (0.73/0.73), conf=0.966"
       ]
     },
     "us_iran_ceasefire": {
@@ -55,18 +54,18 @@
       "status_tag": "In effect",
       "risk_level": "ELEVATED",
       "confidence": 0.5,
-      "last_confirmed": "2026-12-17T09:19:51+00:00",
-      "source_count": 5,
+      "last_confirmed": "2026-12-17T15:05:36+00:00",
+      "source_count": 9,
       "summary_short": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin",
-      "summary_long": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin. Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+      "summary_long": "Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin. Iran hits at least eight oil tankers in a day, sources say",
       "evidence_cluster_ids": [
         "c_7d5dbe28207923",
-        "c_072ce2407307f7",
-        "c_a1f089b8faeddf",
-        "c_cadee7f99262be",
-        "c_b8aac185f285b1"
+        "c_d6f66c939aafcb",
+        "c_d43db558a3fccb",
+        "c_cbd00d5bab5e21",
+        "c_072ce2407307f7"
       ],
-      "evidence_count": 5,
+      "evidence_count": 8,
       "affected_pages": [
         "index.html",
         "category/geopolitics.html",
@@ -151,14 +150,14 @@
       "key": "top_story",
       "display_name": "Current Top Story",
       "category": "news_event",
-      "cluster_id": "c_dfa6076fc111d6",
-      "lead_title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
-      "lead_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
-      "lead_source": "Reuters",
+      "cluster_id": "c_7b5e57c633db38",
+      "lead_title": "U.S. crude oil inventories decrease by 2.1 million barrels",
+      "lead_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MRGZrZFJDOGFjTm0yb2NwSjBqallJcTZiR0ZLbjFSM2tnY1ljX2RkeFdFZENvTWxuWkl0U0ktV1kzdnRQWnhMcWpSYURDOFJVRVFGUk5INjFVQURxRUtoWTlKSQ?oc=5",
+      "lead_source": "Oil & Gas 360",
       "topic": "oil",
-      "score": 100.0,
+      "score": 87.9,
       "novelty": "new",
-      "source_count": 5,
+      "source_count": 3,
       "confidence": 0.95,
       "dependent_modules": [
         "homepage.breaking-banner.primary"
@@ -170,7 +169,7 @@
   },
   "changes_since_last_run": [],
   "resolution_log": [
-    "hormuz_status: resolved=CONTESTED, confidence=0.956, fresh=fresh",
+    "hormuz_status: resolved=CONTESTED, confidence=0.966, fresh=fresh",
     "us_iran_ceasefire: resolved=HOLDING, confidence=0.5, fresh=fresh",
     "opec_plus_policy: resolved=HOLDING, confidence=0.5, fresh=fresh"
   ]
