@@ -1,6 +1,6 @@
 {
   "topic": "breaking",
-  "generated_at": "2026-12-16T22:43:18.412937+00:00",
+  "generated_at": "2026-12-17T02:54:46.427398+00:00",
   "sources_scanned": [
     "rss"
   ],
@@ -8,10 +8,10 @@
   "clusters_found": 30,
   "clusters": [
     {
-      "cluster_id": "c_da6048e51813aa",
+      "cluster_id": "c_ac1298ff5eb9da",
       "topic": "breaking",
-      "lead_title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-      "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "lead_title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
       "lead_source": "Reuters",
       "canonical_entities": [
         "attack"
@@ -21,13 +21,13 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-16T20:15:54+00:00",
-      "latest_seen": "2026-12-16T20:15:54+00:00",
-      "age_hours": 2.46,
-      "score": 72.53,
+      "earliest_seen": "2026-12-17T01:28:18+00:00",
+      "latest_seen": "2026-12-17T01:28:18+00:00",
+      "age_hours": 1.44,
+      "score": 73.14,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 23.53,
+        "recency_points": 24.14,
         "source_quality_points": 30.0,
         "entity_relevance_points": 4,
         "materiality_points": 10.0
@@ -36,12 +36,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "575234f984694fc7",
-          "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+          "headline_id": "74b85a254924f3d2",
+          "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
           "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-12-16T20:15:54+00:00",
+          "published_at": "2026-12-17T01:28:18+00:00",
           "confidence": 1.0
         }
       ],
@@ -64,17 +64,17 @@
       ],
       "earliest_seen": "2026-12-16T17:26:50+00:00",
       "latest_seen": "2026-12-16T17:26:50+00:00",
-      "age_hours": 5.27,
-      "score": 70.84,
+      "age_hours": 9.47,
+      "score": 58.32,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 21.84,
+        "recency_points": 19.32,
         "source_quality_points": 30.0,
         "entity_relevance_points": 4,
-        "materiality_points": 10.0
+        "materiality_points": 0.0
       },
-      "novelty": "new",
-      "first_seen_cluster": true,
+      "novelty": "ongoing",
+      "first_seen_cluster": false,
       "evidence": [
         {
           "headline_id": "41db427408d2b155",
@@ -103,17 +103,17 @@
       ],
       "earliest_seen": "2026-12-16T20:06:11+00:00",
       "latest_seen": "2026-12-16T20:06:11+00:00",
-      "age_hours": 2.62,
-      "score": 66.93,
+      "age_hours": 6.81,
+      "score": 54.41,
       "score_components": {
         "source_count_points": 5,
-        "recency_points": 23.43,
+        "recency_points": 20.91,
         "source_quality_points": 28.5,
         "entity_relevance_points": 0,
-        "materiality_points": 10.0
+        "materiality_points": 0.0
       },
-      "novelty": "new",
-      "first_seen_cluster": true,
+      "novelty": "ongoing",
+      "first_seen_cluster": false,
       "evidence": [
         {
           "headline_id": "d169024d60f55495",
@@ -129,11 +129,53 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_b2e131b31c92f9",
+      "cluster_id": "c_4a8d2ffdb279a5",
       "topic": "breaking",
-      "lead_title": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
-      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
-      "lead_source": "Bloomberg.com",
+      "lead_title": "Oil settles $3 higher on attacks on Saudi energy sites, Strait of Hormuz disruptions",
+      "lead_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSVNfOWE4dnhlMzA3cExiOE1nR0FNQXFJejNsQTExRExKTlVKNjNjcFRGMWQxMGNmYnNOWFdLaUp0OUo2SHFlNVoxMUo0Y21WazFhVmhZU1VxYlRuWVRfZEtiQ0NGWENEejFpMFRzaUtNbVV3TEhKUHp2aUc0SHJ2VkNzM1BHNU5VeGNNbnRldWZaZUFkTWdDNm9ibk5kQXlOQlRRWHRhdGk5ZEtPZjVjMjE1Q1BJaTZ1NmplRWJVSDlvRFBUQnc?oc=5",
+      "lead_source": "Reuters",
+      "canonical_entities": [
+        "attack",
+        "disruption"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-11-12T08:00:00+00:00",
+      "latest_seen": "2026-11-12T08:00:00+00:00",
+      "age_hours": 834.91,
+      "score": 53.0,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 8,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "2c75c4ae800cdf46",
+          "title": "Oil settles $3 higher on attacks on Saudi energy sites, Strait of Hormuz disruptions",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSVNfOWE4dnhlMzA3cExiOE1nR0FNQXFJejNsQTExRExKTlVKNjNjcFRGMWQxMGNmYnNOWFdLaUp0OUo2SHFlNVoxMUo0Y21WazFhVmhZU1VxYlRuWVRfZEtiQ0NGWENEejFpMFRzaUtNbVV3TEhKUHp2aUc0SHJ2VkNzM1BHNU5VeGNNbnRldWZaZUFkTWdDNm9ibk5kQXlOQlRRWHRhdGk5ZEtPZjVjMjE1Q1BJaTZ1NmplRWJVSDlvRFBUQnc?oc=5",
+          "source": "Reuters",
+          "source_type": "rss",
+          "published_at": "2026-11-12T08:00:00+00:00",
+          "confidence": 1.0
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_29f2689f880c97",
+      "topic": "breaking",
+      "lead_title": "Oil Steadies With Iranian Attack on Base in Bahrain in Focus",
+      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTlsTGpib2E2Sm9JYXBzRlBxWTZNbGFEWHhjaHk3MG5ab1VybmtNNlAyaWtWYnFranRoZFRWNmY1clprM3lzeXJETGtTRW5oeldDa0NqdFJrWF9SZWkwUUZnSnNoVXJBcTk3ZmVNODB6Z21ZMVJLejZPSjI5S0pybXByY1hJNGEtWm5mNmVqZlJzVGxrblBCdVBiQVFNQQ?oc=5",
+      "lead_source": "Bloomberg",
       "canonical_entities": [
         "attack"
       ],
@@ -142,9 +184,9 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-08T08:00:00+00:00",
-      "latest_seen": "2026-12-08T08:00:00+00:00",
-      "age_hours": 206.72,
+      "earliest_seen": "2026-11-16T08:00:00+00:00",
+      "latest_seen": "2026-11-16T08:00:00+00:00",
+      "age_hours": 738.91,
       "score": 49.0,
       "score_components": {
         "source_count_points": 5,
@@ -157,12 +199,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "3075ad4284fd195d",
-          "title": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
-          "source": "Bloomberg.com",
+          "headline_id": "e3cae746c654e78e",
+          "title": "Oil Steadies With Iranian Attack on Base in Bahrain in Focus",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTlsTGpib2E2Sm9JYXBzRlBxWTZNbGFEWHhjaHk3MG5ab1VybmtNNlAyaWtWYnFranRoZFRWNmY1clprM3lzeXJETGtTRW5oeldDa0NqdFJrWF9SZWkwUUZnSnNoVXJBcTk3ZmVNODB6Z21ZMVJLejZPSjI5S0pybXByY1hJNGEtWm5mNmVqZlJzVGxrblBCdVBiQVFNQQ?oc=5",
+          "source": "Bloomberg",
           "source_type": "rss",
-          "published_at": "2026-12-08T08:00:00+00:00",
+          "published_at": "2026-11-16T08:00:00+00:00",
           "confidence": 1.0
         }
       ],
@@ -170,51 +212,10 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_3303936254b543",
+      "cluster_id": "c_e55695113bcebe",
       "topic": "breaking",
-      "lead_title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
-      "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ?oc=5",
-      "lead_source": "Bloomberg.com",
-      "canonical_entities": [
-        "attack"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-04T08:00:00+00:00",
-      "latest_seen": "2026-12-04T08:00:00+00:00",
-      "age_hours": 302.72,
-      "score": 49.0,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "7dc6a1ba1b45415f",
-          "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ?oc=5",
-          "source": "Bloomberg.com",
-          "source_type": "rss",
-          "published_at": "2026-12-04T08:00:00+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_ab81c7eaf3d951",
-      "topic": "breaking",
-      "lead_title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns",
-      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB?oc=5",
+      "lead_title": "Oil prices jump $3 on Houthi attacks, oil spill, highest settlement since April",
+      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR2dZUC10TmJYRUk2RmM5WWpxaUx2XzBPZ0ZTV3hIR3BkaGFvZ3B2T1hhd0xEcXZOWk5LdXhLLUF5QU9XdTRQdnRyTk9jcmVNMEZvZlZBRW8xcG1TVW1fTkY2UnFrcXlVWlUwbDhRYk9pcW1fdEdzMVNRR2ZhYVl2T0RZa09uZTktZGFWRVRWSEpGeFhYVXVPR09zNDVaTVdiNDdRRHg3VFNyZWNNWVBmdkxGMWFOa05yN2NBRnRVZjF3eF9i?oc=5",
       "lead_source": "Reuters",
       "canonical_entities": [
         "attack"
@@ -224,9 +225,9 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-11-26T08:00:00+00:00",
-      "latest_seen": "2026-11-26T08:00:00+00:00",
-      "age_hours": 494.72,
+      "earliest_seen": "2026-10-23T07:00:00+00:00",
+      "latest_seen": "2026-10-23T07:00:00+00:00",
+      "age_hours": 1315.91,
       "score": 49.0,
       "score_components": {
         "source_count_points": 5,
@@ -239,12 +240,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "bdf65999ab786c3a",
-          "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB?oc=5",
+          "headline_id": "d4a2de1188e537e8",
+          "title": "Oil prices jump $3 on Houthi attacks, oil spill, highest settlement since April",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR2dZUC10TmJYRUk2RmM5WWpxaUx2XzBPZ0ZTV3hIR3BkaGFvZ3B2T1hhd0xEcXZOWk5LdXhLLUF5QU9XdTRQdnRyTk9jcmVNMEZvZlZBRW8xcG1TVW1fTkY2UnFrcXlVWlUwbDhRYk9pcW1fdEdzMVNRR2ZhYVl2T0RZa09uZTktZGFWRVRWSEpGeFhYVXVPR09zNDVaTVdiNDdRRHg3VFNyZWNNWVBmdkxGMWFOa05yN2NBRnRVZjF3eF9i?oc=5",
           "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-11-26T08:00:00+00:00",
+          "published_at": "2026-10-23T07:00:00+00:00",
           "confidence": 1.0
         }
       ],
@@ -252,10 +253,10 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_d81667f4b237c1",
+      "cluster_id": "c_c1c520b382f3e1",
       "topic": "breaking",
-      "lead_title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
-      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2JTdzk0Z1pqaUxESkNKVG90WHd6VW1WdUgwV2pXUGhvSzh6NmRycThVREdhUFlvRjkwWGNnWjE3bEVEM2t5ZmNPTW1jZEVXdGtieThMUVdTcDdRNlhqVmpvY3ktYWVzYUE0dV9IOU9DRDZYLVVIUFh6b2VsZUM1bTdiLVVJM3lDZy1FOEtWNnhqWTVjWTE5STNVRW9LVnB1cTJWc2lPQ3Qxd1Mt?oc=5",
+      "lead_title": "Oil Prices Fall as Traders Weigh U.S.-Iran Diplomacy, Saudi Attacks",
+      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdHd1Q1FTWEFlUlUtZ1FQRWJfYm1QYm5KZW1jTVA2cS01R0cxb0xsNVNrdXJVNm44VTd2ZWN4WnY1R0tla0JuM3NVUmpBVF9GLTl2WEdFRmNUTFpEVUpHVHQzdUREUFBwN2ZEZ2xGcThUa0lKamdzaEY2c19pRy1PcXZCd2hPUmRfTmQ4bUNGWkFPbTM3Z04zLXB2bUdtclBvVmpmQmhqcEloSTJUOHg2ZzRsbEI?oc=5",
       "lead_source": "WSJ",
       "canonical_entities": [
         "attack"
@@ -265,9 +266,9 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-15T02:00:00+00:00",
-      "latest_seen": "2026-12-15T02:00:00+00:00",
-      "age_hours": 44.72,
+      "earliest_seen": "2026-10-26T07:00:00+00:00",
+      "latest_seen": "2026-10-26T07:00:00+00:00",
+      "age_hours": 1243.91,
       "score": 48.1,
       "score_components": {
         "source_count_points": 5,
@@ -280,12 +281,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "0294eed4d383c2cd",
-          "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2JTdzk0Z1pqaUxESkNKVG90WHd6VW1WdUgwV2pXUGhvSzh6NmRycThVREdhUFlvRjkwWGNnWjE3bEVEM2t5ZmNPTW1jZEVXdGtieThMUVdTcDdRNlhqVmpvY3ktYWVzYUE0dV9IOU9DRDZYLVVIUFh6b2VsZUM1bTdiLVVJM3lDZy1FOEtWNnhqWTVjWTE5STNVRW9LVnB1cTJWc2lPQ3Qxd1Mt?oc=5",
+          "headline_id": "b8d2ffe8b52d2f79",
+          "title": "Oil Prices Fall as Traders Weigh U.S.-Iran Diplomacy, Saudi Attacks",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdHd1Q1FTWEFlUlUtZ1FQRWJfYm1QYm5KZW1jTVA2cS01R0cxb0xsNVNrdXJVNm44VTd2ZWN4WnY1R0tla0JuM3NVUmpBVF9GLTl2WEdFRmNUTFpEVUpHVHQzdUREUFBwN2ZEZ2xGcThUa0lKamdzaEY2c19pRy1PcXZCd2hPUmRfTmQ4bUNGWkFPbTM3Z04zLXB2bUdtclBvVmpmQmhqcEloSTJUOHg2ZzRsbEI?oc=5",
           "source": "WSJ",
           "source_type": "rss",
-          "published_at": "2026-12-15T02:00:00+00:00",
+          "published_at": "2026-10-26T07:00:00+00:00",
           "confidence": 0.97
         }
       ],
@@ -293,10 +294,51 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_918fccb187a2f2",
+      "cluster_id": "c_132cf3ba87c940",
       "topic": "breaking",
-      "lead_title": "Oil steady, near 4-month lows on forecasts of oil surplus",
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+      "lead_title": "Oil Futures Rise as Attacks on Saudi Arabia, U.S.-Iran Risks Persist",
+      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYjRlQlhGVEJPT2JaeEpGWkxTZFVEdnpuMUxLRUZhUU1EY09ZcnJMaFlZNmdUbHkwdlBpcURmeHpZXzl1c1Z4WW94YmtMNTJ2N0paSlQtNXJ2eGVfam4tdW5NekpScjdYLU1RSzVGRTJqN3hCT3NOWnNmNGZpYjEwemo3ejBfOTU2ODFoMWtFX1hWS3RHZU9lcm93anl4UUczODQyd1hrUVc4VHQ5ZEpPay1SWGhWbW9YdFFPVmZWd3ZwNmhV?oc=5",
+      "lead_source": "WSJ",
+      "canonical_entities": [
+        "attack"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-10-22T07:00:00+00:00",
+      "latest_seen": "2026-10-22T07:00:00+00:00",
+      "age_hours": 1339.91,
+      "score": 48.1,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 29.1,
+        "entity_relevance_points": 4,
+        "materiality_points": 10.0
+      },
+      "novelty": "new",
+      "first_seen_cluster": true,
+      "evidence": [
+        {
+          "headline_id": "24a6f25315557b0e",
+          "title": "Oil Futures Rise as Attacks on Saudi Arabia, U.S.-Iran Risks Persist",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYjRlQlhGVEJPT2JaeEpGWkxTZFVEdnpuMUxLRUZhUU1EY09ZcnJMaFlZNmdUbHkwdlBpcURmeHpZXzl1c1Z4WW94YmtMNTJ2N0paSlQtNXJ2eGVfam4tdW5NekpScjdYLU1RSzVGRTJqN3hCT3NOWnNmNGZpYjEwemo3ejBfOTU2ODFoMWtFX1hWS3RHZU9lcm93anl4UUczODQyd1hrUVc4VHQ5ZEpPay1SWGhWbW9YdFFPVmZWd3ZwNmhV?oc=5",
+          "source": "WSJ",
+          "source_type": "rss",
+          "published_at": "2026-10-22T07:00:00+00:00",
+          "confidence": 0.97
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_c8c9ae3aeb38a7",
+      "topic": "breaking",
+      "lead_title": "Oil prices ease to settle near 4-week low on hopes peace talks will end wars",
+      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFpzbEJURFlBbkE1RzNfclduVWpDY29HaWY3dnZJNUFuTHFsckZXSU5iTGJHdUFzQkVmeVhvdk9IME9Hdkxwc0NQZzg4dFFzckltYVlzcGdWY2xhYmJWMWlMVmFyNml3YmFoSDBZMGdPZWlpU25IM3UtMW5iR3d1dGZrMGF4SzQ2MklEeG5lWU1iRUZjVDd5Nnhjc0dQamdDdEtUc3NMcFZDMTQ?oc=5",
       "lead_source": "Reuters",
       "canonical_entities": [],
       "source_count": 1,
@@ -304,9 +346,9 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-12-14T22:44:31+00:00",
-      "latest_seen": "2026-12-14T22:44:31+00:00",
-      "age_hours": 47.98,
+      "earliest_seen": "2026-11-03T08:00:00+00:00",
+      "latest_seen": "2026-11-03T08:00:00+00:00",
+      "age_hours": 1050.91,
       "score": 43.5,
       "score_components": {
         "source_count_points": 5,
@@ -319,12 +361,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "1beec13b42fd8319",
-          "title": "Oil steady, near 4-month lows on forecasts of oil surplus",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+          "headline_id": "bea2b6665df2356b",
+          "title": "Oil prices ease to settle near 4-week low on hopes peace talks will end wars",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFpzbEJURFlBbkE1RzNfclduVWpDY29HaWY3dnZJNUFuTHFsckZXSU5iTGJHdUFzQkVmeVhvdk9IME9Hdkxwc0NQZzg4dFFzckltYVlzcGdWY2xhYmJWMWlMVmFyNml3YmFoSDBZMGdPZWlpU25IM3UtMW5iR3d1dGZrMGF4SzQ2MklEeG5lWU1iRUZjVDd5Nnhjc0dQamdDdEtUc3NMcFZDMTQ?oc=5",
           "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-12-14T22:44:31+00:00",
+          "published_at": "2026-11-03T08:00:00+00:00",
           "confidence": 0.95
         }
       ],
@@ -332,10 +374,10 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_8230065f4d88a3",
+      "cluster_id": "c_090fb895d62ebc",
       "topic": "breaking",
-      "lead_title": "Oil falls and marks first monthly loss since June on Middle East exports",
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
+      "lead_title": "Gulf oil flows dip in October from post-Iran war high, data shows",
+      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHNPY2VaUDh6Wm5mQi1obXBHZkJBVUVTODF0d1drdkY2XzBlMDZMQ3gxdFQyUnpxR1B0Y2I0QXdiSndDelZ4UUJEY1p6a1hSX0hYWnZQb0Q1aWJvdkFjek44dEliMVlwZHlrc29FYVNmOTlvSjlwS3NSc2FKaWtRQnNjOEtXeUo2RVAxOG1LUWF4UjVIakptR3g5RHhTX3llXzBxaVZMY0JfN1d1?oc=5",
       "lead_source": "Reuters",
       "canonical_entities": [],
       "source_count": 1,
@@ -343,9 +385,9 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-11-30T08:00:00+00:00",
-      "latest_seen": "2026-11-30T08:00:00+00:00",
-      "age_hours": 398.72,
+      "earliest_seen": "2026-11-03T08:00:00+00:00",
+      "latest_seen": "2026-11-03T08:00:00+00:00",
+      "age_hours": 1050.91,
       "score": 43.5,
       "score_components": {
         "source_count_points": 5,
@@ -358,168 +400,12 @@
       "first_seen_cluster": true,
       "evidence": [
         {
-          "headline_id": "f0417e1513d0fbc7",
-          "title": "Oil falls and marks first monthly loss since June on Middle East exports",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
+          "headline_id": "15bf2cba7facdf9c",
+          "title": "Gulf oil flows dip in October from post-Iran war high, data shows",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHNPY2VaUDh6Wm5mQi1obXBHZkJBVUVTODF0d1drdkY2XzBlMDZMQ3gxdFQyUnpxR1B0Y2I0QXdiSndDelZ4UUJEY1p6a1hSX0hYWnZQb0Q1aWJvdkFjek44dEliMVlwZHlrc29FYVNmOTlvSjlwS3NSc2FKaWtRQnNjOEtXeUo2RVAxOG1LUWF4UjVIakptR3g5RHhTX3llXzBxaVZMY0JfN1d1?oc=5",
           "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-11-30T08:00:00+00:00",
-          "confidence": 0.95
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_95d80f91253505",
-      "topic": "breaking",
-      "lead_title": "Oil falls almost $2 as Middle East talks help ease supply worries",
-      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamRMeXF1dF9xaFlNcFlIalRnaGZBQUs2SUwtNThkNExtMzBQa2dYdExLbnJVckRGM3BpMWpjWkhGbEdQUGFHQ1FOWER6SUhadU04ams5RkNXR0tOVDdRTkExX2xnRWhCd3gxUl9icTE4Sk5nSHZFVU1vXzVidVRhOEdESWJCRGR2M3Z3NDVVY2JjZ1dQdjRGelQwTTVnakd6ckIzd2x4bEo5VnFnTjNRaHdNajdIZElQb2pnampYMDZnZW81OTR0NQ?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-10-27T07:00:00+00:00",
-      "latest_seen": "2026-10-27T07:00:00+00:00",
-      "age_hours": 1215.72,
-      "score": 43.5,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 28.5,
-        "entity_relevance_points": 0,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "5f3dc7ed74c03622",
-          "title": "Oil falls almost $2 as Middle East talks help ease supply worries",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamRMeXF1dF9xaFlNcFlIalRnaGZBQUs2SUwtNThkNExtMzBQa2dYdExLbnJVckRGM3BpMWpjWkhGbEdQUGFHQ1FOWER6SUhadU04ams5RkNXR0tOVDdRTkExX2xnRWhCd3gxUl9icTE4Sk5nSHZFVU1vXzVidVRhOEdESWJCRGR2M3Z3NDVVY2JjZ1dQdjRGelQwTTVnakd6ckIzd2x4bEo5VnFnTjNRaHdNajdIZElQb2pnampYMDZnZW81OTR0NQ?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-10-27T07:00:00+00:00",
-          "confidence": 0.95
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_1644f7c11d037d",
-      "topic": "breaking",
-      "lead_title": "Oil Steadies as Traders Weigh Conflicting Signals on Iran Talks",
-      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNblJWeWlxaDBENVkyZVNvTWhzNVFvNldZd01GVE9venlBdk5IRkw1RHpJQ2UtaWFrQmtnR1NNbVpsb0hzcTR2X0VBaWdhckRVd3BwYkphakFYcWJtZk1IZWZlcDAwMmxGbkpOaTk0M1hiaTFpMmZPVFRMUXhEZFpoazZtSnoyczE5akRHNVpBYnBPcHl6dDFoSHV6MjJ4UQ?oc=5",
-      "lead_source": "Bloomberg.com",
-      "canonical_entities": [],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-10-21T07:00:00+00:00",
-      "latest_seen": "2026-10-21T07:00:00+00:00",
-      "age_hours": 1359.72,
-      "score": 43.5,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 28.5,
-        "entity_relevance_points": 0,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "9b21a9fb2f66a219",
-          "title": "Oil Steadies as Traders Weigh Conflicting Signals on Iran Talks",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNblJWeWlxaDBENVkyZVNvTWhzNVFvNldZd01GVE9venlBdk5IRkw1RHpJQ2UtaWFrQmtnR1NNbVpsb0hzcTR2X0VBaWdhckRVd3BwYkphakFYcWJtZk1IZWZlcDAwMmxGbkpOaTk0M1hiaTFpMmZPVFRMUXhEZFpoazZtSnoyczE5akRHNVpBYnBPcHl6dDFoSHV6MjJ4UQ?oc=5",
-          "source": "Bloomberg.com",
-          "source_type": "rss",
-          "published_at": "2026-10-21T07:00:00+00:00",
-          "confidence": 0.95
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_4ac6be36954b48",
-      "topic": "breaking",
-      "lead_title": "Brent falls as Iran's president discusses mediation with Pakistani army chief",
-      "lead_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZlA3RXBMd0lXRU1feWpodXpZQ2tnUERkUHFQSlFGX2hCMjdrOVdhRVd2eVk3dmhLYklUdVM1WGtoXzc0cUt2OG44WjBYVFVZazFvQWo1UmJWRlliNzJHWlZBU1hScTU1RU9sVEdDVllsSWE4UXh5b0ZHX0VlU01fNDc3ckpxRkw3ZGdaM0xxMW1qOEhWck1XYUlSVkJWeVZyZWRRSkpqdTFQSmZhejlBRmkxZUJmMGtPVWx6Ym82SnNTcElaWGc?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-10-20T07:00:00+00:00",
-      "latest_seen": "2026-10-20T07:00:00+00:00",
-      "age_hours": 1383.72,
-      "score": 43.5,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 28.5,
-        "entity_relevance_points": 0,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "cbd72c199a113882",
-          "title": "Brent falls as Iran's president discusses mediation with Pakistani army chief",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZlA3RXBMd0lXRU1feWpodXpZQ2tnUERkUHFQSlFGX2hCMjdrOVdhRVd2eVk3dmhLYklUdVM1WGtoXzc0cUt2OG44WjBYVFVZazFvQWo1UmJWRlliNzJHWlZBU1hScTU1RU9sVEdDVllsSWE4UXh5b0ZHX0VlU01fNDc3ckpxRkw3ZGdaM0xxMW1qOEhWck1XYUlSVkJWeVZyZWRRSkpqdTFQSmZhejlBRmkxZUJmMGtPVWx6Ym82SnNTcElaWGc?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-10-20T07:00:00+00:00",
-          "confidence": 0.95
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_eb3bd1e8d7dd89",
-      "topic": "breaking",
-      "lead_title": "Oil slips on rising Mideast crude exports, G7 stocks release",
-      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZm4yN3lGTlZFWFRCMmNTSFJSUWE4MnJqSGc5aGVKMXBWR3lrcXYtSEpTRWpncXNuUHc5QVVKeDVRa0NuTWpuXzBSRUxqXzcyUklYUlU2NUdLNTkwS2FndzlLdXBaQThKZThGT2d3cjRkN0FBVjFQcEJzR2NrbEpDa1RvSlJ3a3d2bUoxcnAwSF9jVnZXY0J4V0s4WjM5Y3hRVWlhY3dSQ0J0WkMxZ3c?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-10-05T07:00:00+00:00",
-      "latest_seen": "2026-10-05T07:00:00+00:00",
-      "age_hours": 1743.72,
-      "score": 43.5,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 28.5,
-        "entity_relevance_points": 0,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "516c3df35c068523",
-          "title": "Oil slips on rising Mideast crude exports, G7 stocks release",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZm4yN3lGTlZFWFRCMmNTSFJSUWE4MnJqSGc5aGVKMXBWR3lrcXYtSEpTRWpncXNuUHc5QVVKeDVRa0NuTWpuXzBSRUxqXzcyUklYUlU2NUdLNTkwS2FndzlLdXBaQThKZThGT2d3cjRkN0FBVjFQcEJzR2NrbEpDa1RvSlJ3a3d2bUoxcnAwSF9jVnZXY0J4V0s4WjM5Y3hRVWlhY3dSQ0J0WkMxZ3c?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-10-05T07:00:00+00:00",
+          "published_at": "2026-11-03T08:00:00+00:00",
           "confidence": 0.95
         }
       ],
@@ -543,7 +429,7 @@
       ],
       "earliest_seen": "2026-09-13T07:00:00+00:00",
       "latest_seen": "2026-09-13T07:00:00+00:00",
-      "age_hours": 2271.72,
+      "age_hours": 2275.91,
       "score": 38.0,
       "score_components": {
         "source_count_points": 5,
@@ -569,6 +455,88 @@
       "low_priority": false
     },
     {
+      "cluster_id": "c_b2e131b31c92f9",
+      "topic": "breaking",
+      "lead_title": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
+      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
+      "lead_source": "Bloomberg.com",
+      "canonical_entities": [
+        "attack"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-08T08:00:00+00:00",
+      "latest_seen": "2026-12-08T08:00:00+00:00",
+      "age_hours": 210.91,
+      "score": 34.0,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 4,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "3075ad4284fd195d",
+          "title": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
+          "source": "Bloomberg.com",
+          "source_type": "rss",
+          "published_at": "2026-12-08T08:00:00+00:00",
+          "confidence": 1.0
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_3303936254b543",
+      "topic": "breaking",
+      "lead_title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
+      "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ?oc=5",
+      "lead_source": "Bloomberg",
+      "canonical_entities": [
+        "attack"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-04T08:00:00+00:00",
+      "latest_seen": "2026-12-04T08:00:00+00:00",
+      "age_hours": 306.91,
+      "score": 34.0,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 4,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "7dc6a1ba1b45415f",
+          "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ?oc=5",
+          "source": "Bloomberg",
+          "source_type": "rss",
+          "published_at": "2026-12-04T08:00:00+00:00",
+          "confidence": 1.0
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
       "cluster_id": "c_8e1d37230f148a",
       "topic": "breaking",
       "lead_title": "Oil Swings With Rising Middle East Attacks in Focus",
@@ -584,7 +552,7 @@
       ],
       "earliest_seen": "2026-11-27T08:00:00+00:00",
       "latest_seen": "2026-11-27T08:00:00+00:00",
-      "age_hours": 470.72,
+      "age_hours": 474.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -610,6 +578,47 @@
       "low_priority": false
     },
     {
+      "cluster_id": "c_ab81c7eaf3d951",
+      "topic": "breaking",
+      "lead_title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns",
+      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB?oc=5",
+      "lead_source": "Reuters",
+      "canonical_entities": [
+        "attack"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-11-26T08:00:00+00:00",
+      "latest_seen": "2026-11-26T08:00:00+00:00",
+      "age_hours": 498.91,
+      "score": 34.0,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 4,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "bdf65999ab786c3a",
+          "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB?oc=5",
+          "source": "Reuters",
+          "source_type": "rss",
+          "published_at": "2026-11-26T08:00:00+00:00",
+          "confidence": 1.0
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
       "cluster_id": "c_6429decd398a57",
       "topic": "breaking",
       "lead_title": "Oil edges up on tanker attacks, expected US crude drop",
@@ -625,7 +634,7 @@
       ],
       "earliest_seen": "2026-11-17T08:00:00+00:00",
       "latest_seen": "2026-11-17T08:00:00+00:00",
-      "age_hours": 710.72,
+      "age_hours": 714.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -666,7 +675,7 @@
       ],
       "earliest_seen": "2026-10-22T07:00:00+00:00",
       "latest_seen": "2026-10-22T07:00:00+00:00",
-      "age_hours": 1335.72,
+      "age_hours": 1339.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -707,7 +716,7 @@
       ],
       "earliest_seen": "2026-10-12T07:00:00+00:00",
       "latest_seen": "2026-10-12T07:00:00+00:00",
-      "age_hours": 1575.72,
+      "age_hours": 1579.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -748,7 +757,7 @@
       ],
       "earliest_seen": "2026-10-08T07:00:00+00:00",
       "latest_seen": "2026-10-08T07:00:00+00:00",
-      "age_hours": 1671.72,
+      "age_hours": 1675.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -789,7 +798,7 @@
       ],
       "earliest_seen": "2026-10-07T07:00:00+00:00",
       "latest_seen": "2026-10-07T07:00:00+00:00",
-      "age_hours": 1695.72,
+      "age_hours": 1699.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -830,7 +839,7 @@
       ],
       "earliest_seen": "2026-10-05T07:00:00+00:00",
       "latest_seen": "2026-10-05T07:00:00+00:00",
-      "age_hours": 1743.72,
+      "age_hours": 1747.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -871,7 +880,7 @@
       ],
       "earliest_seen": "2026-09-24T07:00:00+00:00",
       "latest_seen": "2026-09-24T07:00:00+00:00",
-      "age_hours": 2007.72,
+      "age_hours": 2011.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -912,7 +921,7 @@
       ],
       "earliest_seen": "2026-09-09T07:00:00+00:00",
       "latest_seen": "2026-09-09T07:00:00+00:00",
-      "age_hours": 2367.72,
+      "age_hours": 2371.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -953,7 +962,7 @@
       ],
       "earliest_seen": "2026-09-08T07:00:00+00:00",
       "latest_seen": "2026-09-08T07:00:00+00:00",
-      "age_hours": 2391.72,
+      "age_hours": 2395.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -979,47 +988,6 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_e0c622ffc210a0",
-      "topic": "breaking",
-      "lead_title": "Oil Jumps on New Houthi Attacks, Reported Kharg Island Blasts",
-      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRTZTRQX252SUNEZkhjZEEtQWdZVFlYWDdmR3haZHNrd0lybzlKNW1JNnZJc1daY19wUHozWm83R2hkTFg2eWcxbzNLSmJXeHZhODNFMTBjQlQzWDZuOXkwWmkyMkdqV3c3V3F4NHAwUXd3TTFJaVVJazZHcGVZWmVtSjQ2NVd5czhZYmdVOENsaE50ektTUDlILUctQQ?oc=5",
-      "lead_source": "Bloomberg.com",
-      "canonical_entities": [
-        "attack"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-09-08T07:00:00+00:00",
-      "latest_seen": "2026-09-08T07:00:00+00:00",
-      "age_hours": 2391.72,
-      "score": 34.0,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": -5.0
-      },
-      "novelty": "decaying",
-      "first_seen_cluster": false,
-      "evidence": [
-        {
-          "headline_id": "fa7a54b51b05e342",
-          "title": "Oil Jumps on New Houthi Attacks, Reported Kharg Island Blasts",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRTZTRQX252SUNEZkhjZEEtQWdZVFlYWDdmR3haZHNrd0lybzlKNW1JNnZJc1daY19wUHozWm83R2hkTFg2eWcxbzNLSmJXeHZhODNFMTBjQlQzWDZuOXkwWmkyMkdqV3c3V3F4NHAwUXd3TTFJaVVJazZHcGVZWmVtSjQ2NVd5czhZYmdVOENsaE50ektTUDlILUctQQ?oc=5",
-          "source": "Bloomberg.com",
-          "source_type": "rss",
-          "published_at": "2026-09-08T07:00:00+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
       "cluster_id": "c_1053e4f1fc58eb",
       "topic": "breaking",
       "lead_title": "Oil Was Pouring Out of Hormuz Again. Then Attacks on Ships Resurged.",
@@ -1035,7 +1003,7 @@
       ],
       "earliest_seen": "2026-10-04T07:00:00+00:00",
       "latest_seen": "2026-10-04T07:00:00+00:00",
-      "age_hours": 1767.72,
+      "age_hours": 1771.91,
       "score": 33.1,
       "score_components": {
         "source_count_points": 5,
@@ -1076,7 +1044,7 @@
       ],
       "earliest_seen": "2026-09-08T07:00:00+00:00",
       "latest_seen": "2026-09-08T07:00:00+00:00",
-      "age_hours": 2391.72,
+      "age_hours": 2395.91,
       "score": 33.1,
       "score_components": {
         "source_count_points": 5,
@@ -1102,6 +1070,45 @@
       "low_priority": false
     },
     {
+      "cluster_id": "c_918fccb187a2f2",
+      "topic": "breaking",
+      "lead_title": "Oil steady, near 4-month lows on forecasts of oil surplus",
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+      "lead_source": "Reuters",
+      "canonical_entities": [],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-14T22:44:31+00:00",
+      "latest_seen": "2026-12-14T22:44:31+00:00",
+      "age_hours": 52.17,
+      "score": 28.5,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 28.5,
+        "entity_relevance_points": 0,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "1beec13b42fd8319",
+          "title": "Oil steady, near 4-month lows on forecasts of oil surplus",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+          "source": "Reuters",
+          "source_type": "rss",
+          "published_at": "2026-12-14T22:44:31+00:00",
+          "confidence": 0.95
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
       "cluster_id": "c_d8e56e2eb26b41",
       "topic": "breaking",
       "lead_title": "Oil Steadies After First Monthly Drop Since June as Supply Rises",
@@ -1115,7 +1122,7 @@
       ],
       "earliest_seen": "2026-12-01T08:00:00+00:00",
       "latest_seen": "2026-12-01T08:00:00+00:00",
-      "age_hours": 374.72,
+      "age_hours": 378.91,
       "score": 28.5,
       "score_components": {
         "source_count_points": 5,
@@ -1141,10 +1148,10 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_dd461811d3540f",
+      "cluster_id": "c_8230065f4d88a3",
       "topic": "breaking",
-      "lead_title": "Oil prices stable as market weighs supply risks, rising Middle East exports",
-      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR2pUdllqZ01ILVZhYUF3SUxMbElJVnBReFhYeE8tUXVUYlVmMVE3WkVTWjJnVTBVMEg5M2Npd0lOM1BHTGVmaVFEbEtGZ2JmVUd4WWhFUzAwdU1zOTNGVFZNaWhORU1KTlN1M0llbXlTemtiVDd2a1pEeVQ0aDRYSW5rX0xYam10ek5xVTctY1dwZW1qUlRNOHZDeUFjWl91cXR5NVRQQ0ZXT1BBcnNjV0pXYWtIbVlHbmRTanpNaUszT1Rx?oc=5",
+      "lead_title": "Oil falls and marks first monthly loss since June on Middle East exports",
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
       "lead_source": "Reuters",
       "canonical_entities": [],
       "source_count": 1,
@@ -1152,9 +1159,9 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-10-06T07:00:00+00:00",
-      "latest_seen": "2026-10-06T07:00:00+00:00",
-      "age_hours": 1719.72,
+      "earliest_seen": "2026-11-30T08:00:00+00:00",
+      "latest_seen": "2026-11-30T08:00:00+00:00",
+      "age_hours": 402.91,
       "score": 28.5,
       "score_components": {
         "source_count_points": 5,
@@ -1167,12 +1174,12 @@
       "first_seen_cluster": false,
       "evidence": [
         {
-          "headline_id": "5a053698cd0dbe90",
-          "title": "Oil prices stable as market weighs supply risks, rising Middle East exports",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR2pUdllqZ01ILVZhYUF3SUxMbElJVnBReFhYeE8tUXVUYlVmMVE3WkVTWjJnVTBVMEg5M2Npd0lOM1BHTGVmaVFEbEtGZ2JmVUd4WWhFUzAwdU1zOTNGVFZNaWhORU1KTlN1M0llbXlTemtiVDd2a1pEeVQ0aDRYSW5rX0xYam10ek5xVTctY1dwZW1qUlRNOHZDeUFjWl91cXR5NVRQQ0ZXT1BBcnNjV0pXYWtIbVlHbmRTanpNaUszT1Rx?oc=5",
+          "headline_id": "f0417e1513d0fbc7",
+          "title": "Oil falls and marks first monthly loss since June on Middle East exports",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
           "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-10-06T07:00:00+00:00",
+          "published_at": "2026-11-30T08:00:00+00:00",
           "confidence": 0.95
         }
       ],
@@ -1180,10 +1187,10 @@
       "low_priority": false
     },
     {
-      "cluster_id": "c_93f5d129b31446",
+      "cluster_id": "c_95d80f91253505",
       "topic": "breaking",
-      "lead_title": "Oil settles higher after Saudi strikes stoke supply worries",
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXNvWlpHUEh2bzNITUYtX04zUG1vclFCeDZ1NVdQTkNXUk5OTmRESElsUXUyQjNsYVU1d2tEMFlNRjB1VXVnenR4UHZzd3F3dEZWR2tWSVZMREFiZXF6NjR5SlB5VmdaNXpTWHQ3UF9POFRGanpoR0NxZUV3ZUU4alAycW9mcGdLak5lQ2NXdlpHQ3I3eDVRM3JDWmI3SGdYUjZsbnJSaUVySHk3UFl4Y3AxVGFZbmg5?oc=5",
+      "lead_title": "Oil falls almost $2 as Middle East talks help ease supply worries",
+      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamRMeXF1dF9xaFlNcFlIalRnaGZBQUs2SUwtNThkNExtMzBQa2dYdExLbnJVckRGM3BpMWpjWkhGbEdQUGFHQ1FOWER6SUhadU04ams5RkNXR0tOVDdRTkExX2xnRWhCd3gxUl9icTE4Sk5nSHZFVU1vXzVidVRhOEdESWJCRGR2M3Z3NDVVY2JjZ1dQdjRGelQwTTVnakd6ckIzd2x4bEo5VnFnTjNRaHdNajdIZElQb2pnampYMDZnZW81OTR0NQ?oc=5",
       "lead_source": "Reuters",
       "canonical_entities": [],
       "source_count": 1,
@@ -1191,9 +1198,9 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-09-14T07:00:00+00:00",
-      "latest_seen": "2026-09-14T07:00:00+00:00",
-      "age_hours": 2247.72,
+      "earliest_seen": "2026-10-27T07:00:00+00:00",
+      "latest_seen": "2026-10-27T07:00:00+00:00",
+      "age_hours": 1219.91,
       "score": 28.5,
       "score_components": {
         "source_count_points": 5,
@@ -1206,12 +1213,12 @@
       "first_seen_cluster": false,
       "evidence": [
         {
-          "headline_id": "0fe5c551cd4e74b7",
-          "title": "Oil settles higher after Saudi strikes stoke supply worries",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXNvWlpHUEh2bzNITUYtX04zUG1vclFCeDZ1NVdQTkNXUk5OTmRESElsUXUyQjNsYVU1d2tEMFlNRjB1VXVnenR4UHZzd3F3dEZWR2tWSVZMREFiZXF6NjR5SlB5VmdaNXpTWHQ3UF9POFRGanpoR0NxZUV3ZUU4alAycW9mcGdLak5lQ2NXdlpHQ3I3eDVRM3JDWmI3SGdYUjZsbnJSaUVySHk3UFl4Y3AxVGFZbmg5?oc=5",
+          "headline_id": "5f3dc7ed74c03622",
+          "title": "Oil falls almost $2 as Middle East talks help ease supply worries",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamRMeXF1dF9xaFlNcFlIalRnaGZBQUs2SUwtNThkNExtMzBQa2dYdExLbnJVckRGM3BpMWpjWkhGbEdQUGFHQ1FOWER6SUhadU04ams5RkNXR0tOVDdRTkExX2xnRWhCd3gxUl9icTE4Sk5nSHZFVU1vXzVidVRhOEdESWJCRGR2M3Z3NDVVY2JjZ1dQdjRGelQwTTVnakd6ckIzd2x4bEo5VnFnTjNRaHdNajdIZElQb2pnampYMDZnZW81OTR0NQ?oc=5",
           "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-09-14T07:00:00+00:00",
+          "published_at": "2026-10-27T07:00:00+00:00",
           "confidence": 0.95
         }
       ],

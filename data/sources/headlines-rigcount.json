@@ -1,6 +1,6 @@
 {
   "topic": "rigcount",
-  "generated_at": "2026-12-16T22:42:42.180115+00:00",
+  "generated_at": "2026-12-17T02:54:11.712332+00:00",
   "count": 30,
   "sources_used": [
     "rss"
@@ -13,22 +13,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-08-28T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.178945+00:00",
-      "topic": "rigcount",
-      "entities": [
-        "Baker Hughes",
-        "rig count"
-      ],
-      "confidence": 1.0
-    },
-    {
-      "id": "f08e056bcdb2cb0e",
-      "title": "US energy firms boost rig count to highest since April 2025, Baker Hughes says",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjBzemhqYU1jbWo4RzNuRTJlZmthYlU3RGpIZE42SjNRRHE4aUlIWG9jSERkOFRxdDNVbjFUdk5JY0hVcjdiYXA3TzlDdE52TFVOR2NUVWI2YzZEc25QcTNIeUQtOE00OTNoYUtFWjZJQTRIUTdvLW9fd3JpekdpclZvaWltVElWV051NEZCRUpRb3MzTGFDRFd4TGFxdk91MV9XX3hXMkp5WVkzdWc?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-07-17T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179260+00:00",
+      "fetched_at": "2026-12-17T02:54:11.710907+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes",
@@ -40,10 +25,10 @@
       "id": "ddb23c22ff95fe19",
       "title": "US Oil Rig Count Notches Longest Streak Without Drop Since 2022",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEd5ZXFtVUJFNmxJakpLSldZQVZTQUFHX2RpbFdKazd4amJ5VEcyVTlMVHkwZWRlXzNJeTB0VGZYdHU0UkpGWWN2Q1ZXaE5zVkw5S09JaHdYOW13MDdWWTZON185Y2FYa2w5bU1WS0dwbVlJYWVNU1RGVzNEaUdrQi02YVJEd0YwYUJvS2k5MHVRMEpxSHJ2UUJyYk1JMjQ0VTFFZzgzdFE2ZzZ6R3dtSHNOVXo?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "source_type": "rss",
       "published_at": "2026-07-17T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179369+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711361+00:00",
       "topic": "rigcount",
       "entities": [
         "rig count"
@@ -57,7 +42,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-07-10T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179352+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711326+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -71,7 +56,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-06-18T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179636+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711599+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -85,7 +70,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-06-12T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179910+00:00",
+      "fetched_at": "2026-12-17T02:54:11.712139+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -99,7 +84,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-05-15T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179581+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711525+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -113,7 +98,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-05-08T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.180031+00:00",
+      "fetched_at": "2026-12-17T02:54:11.712052+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -127,7 +112,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-04-02T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179892+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711980+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -141,7 +126,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-03-27T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179601+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711580+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -155,7 +140,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-03-20T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.180049+00:00",
+      "fetched_at": "2026-12-17T02:54:11.712121+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes"
@@ -169,7 +154,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-10-19T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179653+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711883+00:00",
       "topic": "rigcount",
       "entities": [
         "rig count"
@@ -183,7 +168,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-12-14T15:23:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.178138+00:00",
+      "fetched_at": "2026-12-17T02:54:11.709960+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -195,7 +180,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-11-23T08:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.178772+00:00",
+      "fetched_at": "2026-12-17T02:54:11.710828+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -207,7 +192,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-11-16T08:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179850+00:00",
+      "fetched_at": "2026-12-17T02:54:11.712101+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -219,7 +204,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-10-26T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179297+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711343+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -231,7 +216,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-10-12T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.180066+00:00",
+      "fetched_at": "2026-12-17T02:54:11.712288+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -243,7 +228,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-10-05T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179711+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711902+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -255,7 +240,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-09-28T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.178963+00:00",
+      "fetched_at": "2026-12-17T02:54:11.710988+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -267,7 +252,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-09-08T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179040+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711041+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -279,7 +264,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-08-25T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179962+00:00",
+      "fetched_at": "2026-12-17T02:54:11.712232+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -291,7 +276,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-08-18T07:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179816+00:00",
+      "fetched_at": "2026-12-17T02:54:11.712068+00:00",
       "topic": "rigcount",
       "entities": [],
       "confidence": 0.82
@@ -303,7 +288,7 @@
       "source": "TradingView",
       "source_type": "rss",
       "published_at": "2026-12-04T21:10:47+00:00",
-      "fetched_at": "2026-12-16T22:42:42.178827+00:00",
+      "fetched_at": "2026-12-17T02:54:11.710848+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes",
@@ -319,7 +304,7 @@
       "source": "TradingView",
       "source_type": "rss",
       "published_at": "2026-11-20T08:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179240+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711268+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes",
@@ -335,7 +320,7 @@
       "source": "EnergyNow.com",
       "source_type": "rss",
       "published_at": "2026-11-13T08:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.178925+00:00",
+      "fetched_at": "2026-12-17T02:54:11.710947+00:00",
       "topic": "rigcount",
       "entities": [
         "rig count",
@@ -351,7 +336,7 @@
       "source": "TradingView",
       "source_type": "rss",
       "published_at": "2026-11-06T08:00:00+00:00",
-      "fetched_at": "2026-12-16T22:42:42.179763+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711959+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes",
@@ -367,7 +352,7 @@
       "source": "EnergyNow.com",
       "source_type": "rss",
       "published_at": "2026-12-15T16:09:25+00:00",
-      "fetched_at": "2026-12-16T22:42:42.178366+00:00",
+      "fetched_at": "2026-12-17T02:54:11.710249+00:00",
       "topic": "rigcount",
       "entities": [
         "rig count",
@@ -382,7 +367,7 @@
       "source": "EnergyNow.com",
       "source_type": "rss",
       "published_at": "2026-12-11T23:03:25+00:00",
-      "fetched_at": "2026-12-16T22:42:42.178443+00:00",
+      "fetched_at": "2026-12-17T02:54:11.710326+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes",
@@ -397,7 +382,7 @@
       "source": "EnergyNow.com",
       "source_type": "rss",
       "published_at": "2026-12-11T22:26:16+00:00",
-      "fetched_at": "2026-12-16T22:42:42.178501+00:00",
+      "fetched_at": "2026-12-17T02:54:11.710383+00:00",
       "topic": "rigcount",
       "entities": [
         "Baker Hughes",
@@ -412,11 +397,26 @@
       "source": "EnergyNow.com",
       "source_type": "rss",
       "published_at": "2026-12-11T21:14:40+00:00",
-      "fetched_at": "2026-12-16T22:42:42.178464+00:00",
+      "fetched_at": "2026-12-17T02:54:11.710346+00:00",
       "topic": "rigcount",
       "entities": [
         "rig count",
         "drilling"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "40e121721a92bf7e",
+      "title": "Baker Hughes reports U.S. rig count up 1 to 608 rigs",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY21CRnBfZnp1d1FWV1RGNU9OcnczdXF6UzNQNHZaV1kwWm9CXzF0X21tc3EtQUxCYjZiQjVBdU00Mk94ZElYNHZOZExnRUhPbUplVERQYVpHWUVpbGMtSWFYWkMzSHhnZnhhWjk1NEhxeHZHS29oYTdWSHJWNkRKaWxJaGU4dlVENVNmNDhSOUF0Zm5sWmx3NE5yOWJ0Vldwb0Zz?oc=5",
+      "source": "TipRanks",
+      "source_type": "rss",
+      "published_at": "2026-12-11T18:05:21+00:00",
+      "fetched_at": "2026-12-17T02:54:11.711288+00:00",
+      "topic": "rigcount",
+      "entities": [
+        "Baker Hughes",
+        "rig count"
       ],
       "confidence": 0.7
     }

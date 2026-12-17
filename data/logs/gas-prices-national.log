@@ -1201,3 +1201,10 @@
 [2026-12-16T22:41:15.152117+00:00] EIA premium fetch failed: The read operation timed out
 [2026-12-16T22:41:15.342737+00:00] EIA returned 1/4 grades
 [2026-12-16T22:41:15.342801+00:00] ERROR: no data available and no previous snapshot to preserve
+[2026-12-17T02:51:46.367343+00:00] AAA page returned but parsed 0/4 grades
+[2026-12-17T02:52:01.546399+00:00] EIA regular fetch failed: The read operation timed out
+[2026-12-17T02:52:16.673889+00:00] EIA mid fetch failed: The read operation timed out
+[2026-12-17T02:52:31.799678+00:00] EIA premium fetch failed: The read operation timed out
+[2026-12-17T02:52:46.925073+00:00] EIA diesel fetch failed: The read operation timed out
+[2026-12-17T02:52:46.925189+00:00] EIA returned 0/4 grades
+[2026-12-17T02:52:46.925226+00:00] ERROR: no data available and no previous snapshot to preserve

@@ -1,6 +1,6 @@
 {
   "topic": "companies",
-  "generated_at": "2026-12-16T22:43:06.412713+00:00",
+  "generated_at": "2026-12-17T02:54:34.755512+00:00",
   "count": 30,
   "sources_used": [
     "rss"
@@ -13,7 +13,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-12-16T20:57:46+00:00",
-      "fetched_at": "2026-12-16T22:43:06.410492+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753399+00:00",
       "topic": "companies",
       "entities": [
         "Chevron"
@@ -27,7 +27,7 @@
       "source": "Bloomberg",
       "source_type": "rss",
       "published_at": "2026-12-16T19:33:49+00:00",
-      "fetched_at": "2026-12-16T22:43:06.410565+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753569+00:00",
       "topic": "companies",
       "entities": [
         "Chevron"
@@ -41,7 +41,7 @@
       "source": "Bloomberg",
       "source_type": "rss",
       "published_at": "2026-12-16T14:34:59+00:00",
-      "fetched_at": "2026-12-16T22:43:06.410970+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753758+00:00",
       "topic": "companies",
       "entities": [
         "Chevron"
@@ -55,21 +55,7 @@
       "source": "Bloomberg",
       "source_type": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411032+00:00",
-      "topic": "companies",
-      "entities": [
-        "BP"
-      ],
-      "confidence": 1.0
-    },
-    {
-      "id": "421c73a5ad928db3",
-      "title": "COMMENTARY: BP's modest ambitions still hinge on high oil prices",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYW9tRWRFNFF4TGtrTjRCRTRFOU5DNU1fVmFkM1pXelVwRE9STDczSnJVb0c0eHg1MXMzamV1QWhqY3ByMldoR3hubnRDaVRNWERhRVc3RURMRmlLS0NkNmFiLWxMREtMSkdJSlFRRXhWVWlfSU5GZXJFeEppRllGVGUwY0FlQmdOdngwYmlTQi1mMl95aElnd2JPMEtWc2VyYm5ERmxIMlNDbWFnWEppaEFzaWdLWUFl?oc=5",
-      "source": "Reuters",
-      "source_type": "rss",
-      "published_at": "2026-12-16T00:14:01+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411010+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753949+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -83,10 +69,38 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-12-15T18:49:53+00:00",
-      "fetched_at": "2026-12-16T22:43:06.410990+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753798+00:00",
       "topic": "companies",
       "entities": [
         "BP"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "id": "b4788c8116535699",
+      "title": "Chevron says talks with Iraq over West Qurna 2 stake are ongoing after Lukoil comment",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQazVDdUpWUjBSMFpmZkFYZU1WQmNNYmFzVzlMZlhPalVUVUt1bkFHSkduNlZHc3h6UEtvOERUZk9OS0dxWFBFNW00UVE2dC1HR0thVWdjNmZQWU9CTW5CdEFfRno1ak9oVVpubE1SRUV2WW5BamNUVFZkMTRRRU5pOF9iQ1I2dVA0U2FlbUQzSlJVRkk1My02WXNTYTEwdV9hcHFJb3BWTFZJaUpVRHAzQ2t3?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-12-11T17:54:22+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754635+00:00",
+      "topic": "companies",
+      "entities": [
+        "Chevron"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "id": "f15c3007bb2a061e",
+      "title": "ExxonMobil to divest from Indonesia's Cepu oil and gas block, upstream regulator says",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTENZdEhhOUJ3WkFnNV9lVWhTSU9DeFhrU0tyVFBHWWdqVnNLdlB3a1ZENmsyMnF6ajJfcHRoNmNGaHpxNTJ1eVF1VWplMjhrb2dhU2lyZEYteDhvd0tXZk1PMUtJbVhOcEhSak5WaXpUZW53Z2VHb1BiTkItSzlmVWRtZmljSVo2SnlrZjRZNGc3NmwtakVfbnI5NmhkSHl2Tkp3RlVOUnYyZll6VzczRk9lSDJvckN0REZiQWxfNnM?oc=5",
+      "source": "Reuters",
+      "source_type": "rss",
+      "published_at": "2026-12-09T03:57:49+00:00",
+      "fetched_at": "2026-12-17T02:54:34.755024+00:00",
+      "topic": "companies",
+      "entities": [
+        "Exxon"
       ],
       "confidence": 1.0
     },
@@ -96,8 +110,8 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGl4NkZRNjk5QnRGMGFySjdqYkp6RXBmTlhoZGQ3SjVqWEVRY1RQTEtwbFpVM3psYkdGNHd1M2w4WUJPclZYNGU0UW9MckFRSHhsV3JqVkhSZUoyS2d1Z1pxOVo5REVhX1VsaWozR2RzeTVFRUJYZVBxTHBpZ2MyNVdORmExRHJsVXR1OEI3cWdUNFVmREVlT2tOY29pODVETndWWXYwOEZ0QTViUzZuTzdWSQ?oc=5",
       "source": "WSJ",
       "source_type": "rss",
-      "published_at": "2026-12-15T17:43:00+00:00",
-      "fetched_at": "2026-12-16T22:43:06.410734+00:00",
+      "published_at": "2026-12-15T17:46:55+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753473+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -111,7 +125,7 @@
       "source": "Financial Times",
       "source_type": "rss",
       "published_at": "2026-12-15T13:07:39+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411501+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754265+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -125,7 +139,7 @@
       "source": "Reuters",
       "source_type": "rss",
       "published_at": "2026-12-16T16:12:39+00:00",
-      "fetched_at": "2026-12-16T22:43:06.410921+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753739+00:00",
       "topic": "companies",
       "entities": [],
       "confidence": 0.95
@@ -137,7 +151,7 @@
       "source": "CNBC",
       "source_type": "rss",
       "published_at": "2026-12-14T08:51:26+00:00",
-      "fetched_at": "2026-12-16T22:43:06.410713+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753499+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -151,7 +165,7 @@
       "source": "CNBC",
       "source_type": "rss",
       "published_at": "2026-12-13T06:00:01+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411057+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753824+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -165,7 +179,7 @@
       "source": "BBC",
       "source_type": "rss",
       "published_at": "2026-12-14T14:42:15+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411601+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754304+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -179,7 +193,7 @@
       "source": "BBC",
       "source_type": "rss",
       "published_at": "2026-12-14T12:31:22+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411281+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753844+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -193,7 +207,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-12-16T11:17:00+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411861+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754770+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -207,7 +221,7 @@
       "source": "Rigzone",
       "source_type": "rss",
       "published_at": "2026-12-16T09:15:00+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411316+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754139+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -221,7 +235,7 @@
       "source": "The Guardian",
       "source_type": "rss",
       "published_at": "2026-12-15T16:45:00+00:00",
-      "fetched_at": "2026-12-16T22:43:06.410855+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753654+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -235,7 +249,7 @@
       "source": "The Guardian",
       "source_type": "rss",
       "published_at": "2026-12-14T07:31:00+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411564+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754286+00:00",
       "topic": "companies",
       "entities": [
         "BP"
@@ -249,28 +263,12 @@
       "source": "Benzinga",
       "source_type": "rss",
       "published_at": "2026-12-16T14:30:25+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411121+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753993+00:00",
       "topic": "companies",
       "entities": [
         "Exxon",
         "Chevron",
         "TotalEnergies"
-      ],
-      "confidence": 0.75
-    },
-    {
-      "id": "1006f66685dc5d5d",
-      "title": "Iraq signs nearly 2M bpd oil development deals with ExxonMobil, Chevron",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnZtU3NEM3RqMVhiQ3VCYW5vbTJucExSSHpEdjNiXzVkZktUWThLaXJ4RFVVUXhpdW9EZ2F4bVEyYzFKSFNqS0FkWWQ2WVIycGtZMHAzVWI3UEFaMmVFYWNsRlE3R1JNQ011aDhrZjJrVkREaXZSanZacC1Kd05wc2VZUE1iclpzM3VKSUdCek5qMTdNS0dJbzRpWjV4a3BSeWprTzYtZlhhQmtuYXp4cWNaTTd5QmM?oc=5",
-      "source": "Türkiye Today",
-      "source_type": "rss",
-      "published_at": "2026-12-16T13:54:07+00:00",
-      "fetched_at": "2026-12-16T22:43:06.412270+00:00",
-      "topic": "companies",
-      "entities": [
-        "Exxon",
-        "Chevron",
-        "BP"
       ],
       "confidence": 0.75
     },
@@ -281,7 +279,7 @@
       "source": "Arab News",
       "source_type": "rss",
       "published_at": "2026-12-16T16:27:05+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411379+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754053+00:00",
       "topic": "companies",
       "entities": [
         "Exxon",
@@ -296,7 +294,7 @@
       "source": "IraqiNews",
       "source_type": "rss",
       "published_at": "2026-12-16T16:08:53+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411583+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754714+00:00",
       "topic": "companies",
       "entities": [
         "Exxon",
@@ -311,7 +309,7 @@
       "source": "Egypt Oil & Gas",
       "source_type": "rss",
       "published_at": "2026-12-16T15:53:37+00:00",
-      "fetched_at": "2026-12-16T22:43:06.412083+00:00",
+      "fetched_at": "2026-12-17T02:54:34.755145+00:00",
       "topic": "companies",
       "entities": [
         "Exxon",
@@ -326,7 +324,7 @@
       "source": "The National",
       "source_type": "rss",
       "published_at": "2026-12-16T15:29:41+00:00",
-      "fetched_at": "2026-12-16T22:43:06.412023+00:00",
+      "fetched_at": "2026-12-17T02:54:34.755295+00:00",
       "topic": "companies",
       "entities": [
         "Exxon",
@@ -341,7 +339,7 @@
       "source": "The New Region",
       "source_type": "rss",
       "published_at": "2026-12-16T12:37:52+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411544+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754464+00:00",
       "topic": "companies",
       "entities": [
         "Exxon",
@@ -356,7 +354,7 @@
       "source": "The Motley Fool",
       "source_type": "rss",
       "published_at": "2026-12-16T12:07:02+00:00",
-      "fetched_at": "2026-12-16T22:43:06.410599+00:00",
+      "fetched_at": "2026-12-17T02:54:34.753523+00:00",
       "topic": "companies",
       "entities": [
         "Exxon",
@@ -365,13 +363,55 @@
       "confidence": 0.7
     },
     {
-      "id": "5a06a573658eae82",
-      "title": "Chevron’s massive Microsoft data center power plant clears environmental hurdle",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONDY1aks5cm9YTDFCZDJNV2g5MUpTSkEwMFNxanFkMUg5eWd6ZEE5MUhOWEtMNTRvcTFEWHEwQUlXVGd3enRkZm5DMUlSelAycDk3SWZHam0wNE9TRHJGcTZnSnZySDFWN29DaHNPSGFPMWNYRVpUZHVSLUpHMURzejJSOFNuVjNRaGdrOTRxM240Q0JJUUpKc2NNalh0WmZGbDJyeG9xQzhYSWdmQ0ZiMFZGMFplWFk?oc=5",
-      "source": "Houston Chronicle",
+      "id": "3f1a2277f18408d7",
+      "title": "Pan-Frying and Steaming Give Pen Shell Distinct Aroma Profiles",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUURpZF84cF96OVpzYXkzNFhGVVU4QXZTdE5mZWFxY1VCMURfRTRpaFBKLWpXRkRCMHZKVDFXMkktVlMxRldhalRSNTA5dW5UTXYtUzh4UkNUTkpJY05PMEJWQ0JhOTIyYnBha2gtbVc2dzhnSEU0ZFhkX0hpT2EyRGRFS3lkeUVnNUhYTTI2Nlg?oc=5",
+      "source": "Bioengineer.org",
       "source_type": "rss",
-      "published_at": "2026-12-16T22:18:19+00:00",
-      "fetched_at": "2026-12-16T22:43:06.410776+00:00",
+      "published_at": "2026-12-17T02:01:39+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754179+00:00",
+      "topic": "companies",
+      "entities": [
+        "Shell"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "id": "c10a9e64b35c944d",
+      "title": "Polly Pocket Cyberdeck Hides Raspberry Pi and Custom Keyboard in Toy Shell",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3S2tQMkcydEdCVFVYNGVmVlhEbVp0R0hRdkZSNTRSUzF4LVhTdmtMak9WZFJ0dWVubmZhR2szMUxnY1E5WVRGOTJVY0NNaVIteVBQZ24wOTZDN2ZRb1VqY0JEeUIwZHN2N3Q0WEZCNl81RjdJdjhN?oc=5",
+      "source": "TechEBlog -",
+      "source_type": "rss",
+      "published_at": "2026-12-17T01:55:11+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754324+00:00",
+      "topic": "companies",
+      "entities": [
+        "Shell"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "id": "0e425aad76c84233",
+      "title": "DW News. . The Israeli military has struck a UN facility with a shell, killing at least four peacekeepers and injuring several others. Israel expressed regret, saying the strike was unintentional. Syria condemned the incident, saying it \"comes in the context of a continuous Israeli escalation against Syrian territory,\" referring to ongoing Israeli military operations in the country. #dwnews",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObVRvSjRSbWE1YjkyazR6Q2NVQ2djbWhSZ3RQeDc3THZPbF90MjRJNTYwNGVYTkRVWGF6dFVQN2NHS0FaTmxyQlNRbC1RM0oyZ2ZSNHZIM0lodmNiUzJ3S2hLdXlOR3BHdmhUT1BHbUhlTXRRV3BveXRsYzZwczZYOWVNNTU2U2YzRWV5a0o2ZDNYSDR5T0xqSGVBVUpOdHo2bndDVk1SbU5VY2dqVUoyRW8zcUNNeV83NW43T080YjFYTUFXNVZKdG1Fcy1zNVk5aUE?oc=5",
+      "source": "Facebook",
+      "source_type": "rss",
+      "published_at": "2026-12-17T01:33:04+00:00",
+      "fetched_at": "2026-12-17T02:54:34.755125+00:00",
+      "topic": "companies",
+      "entities": [
+        "Shell"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "id": "1e835ee6b8b6c7f7",
+      "title": "Texas Approves Chevron's 2.7GW Project Kilby Plant for Microsoft Data Center",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNktydjBUV3FyeHNuLXREamxEV1pYc3MyZG5Bb0ZDNlpXNXdkSnN2VnpBSEZ3ME9CUGNxUFNkdFUtNWRNc3VETFJYMURCekRVbVZ6b2xSRWJVa2JMRndrUjNqbTFMYjlyM0poSTAxT1RMMm0xclVZdmczRkJaUUtKTUx2WWpVcHRjbHZqbVpuRTJWdw?oc=5",
+      "source": "Briefs Finance",
+      "source_type": "rss",
+      "published_at": "2026-12-17T01:20:00+00:00",
+      "fetched_at": "2026-12-17T02:54:34.754405+00:00",
       "topic": "companies",
       "entities": [
         "Chevron"
@@ -379,58 +419,16 @@
       "confidence": 0.65
     },
     {
-      "id": "f411762dc923bbb2",
-      "title": "Bumerangue Anchors BP Post-2030 Growth Options",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Gd0x2b0hFTm5jb2RhcjR0bUxYMVluZ3l0TEh4emFTRzNOTzdzdVNnWFRGcHcxRGZ4VUtKWEtzS05tczd3Tkp2R3B4Q0d3VEZIa0lrdHVodWhieDdHLTNGSER6THFjaGNka2Vma1BTa2wtUQ?oc=5",
-      "source": "Energy Intelligence",
+      "id": "c8de77e85a6afba6",
+      "title": "BP Reveals Trading Arm Earns $5 Billion a Year, Lays Out $4 Billion Buyback Path",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpRE8zUHhqNjNYa0gzUmJzRTNWWkhyUkNSVEhZSnZ0X0VWYVZEUjYwOGVEQjRzMzRlSFg0ZkprRU95blA3Ti10MjY5TkZHRUhmZ1A2ZXdJSzBEc1VwTVByYXpHVkJpTG5udXV0eE5fX1JaWWhTUnc?oc=5",
+      "source": "BigGo Finance",
       "source_type": "rss",
-      "published_at": "2026-12-16T21:51:38+00:00",
-      "fetched_at": "2026-12-16T22:43:06.412365+00:00",
+      "published_at": "2026-12-16T23:25:00+00:00",
+      "fetched_at": "2026-12-17T02:54:34.755315+00:00",
       "topic": "companies",
       "entities": [
         "BP"
-      ],
-      "confidence": 0.65
-    },
-    {
-      "id": "2c86aae597f9daf1",
-      "title": "How an Israeli artillery shell went off target, killing four UN peacekeepers in Syria",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BTnhsQzJVckNKTWlBcWNZdlFhclRCYTJSTG4tZ3Q0N25MclhTb1ZxV1RmbTJSbFhfTzVWeUxCZnpPUk9yTmU5M0RhUUJSZEZJczVjN3ZR?oc=5",
-      "source": "Ynetnews",
-      "source_type": "rss",
-      "published_at": "2026-12-16T21:19:58+00:00",
-      "fetched_at": "2026-12-16T22:43:06.412043+00:00",
-      "topic": "companies",
-      "entities": [
-        "Shell"
-      ],
-      "confidence": 0.65
-    },
-    {
-      "id": "7a00306599d8b133",
-      "title": "Lapid offers condolences to Nepal after errant IDF shell kills peacekeepers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQejlkREpNMG9rUUJyUE80TDRkX1RxcWczVVU4Z1V3eG1JV3lITi16ekYwMGIxd25sZG1qbGdVMFc2YW9MbDFweU1pcmhjWDJSbFQxVFRtTVVuQmdtRlQwenF6aXNUUGNKWWlocEx0b25UQlNHZnB5d0wzbkpRSDFqM3R5OWMyd0VtVnVEV1BMQlAwUkpyZUVGM2VlZmdOanlmTGc?oc=5",
-      "source": "JNS",
-      "source_type": "rss",
-      "published_at": "2026-12-16T20:59:32+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411657+00:00",
-      "topic": "companies",
-      "entities": [
-        "Shell"
-      ],
-      "confidence": 0.65
-    },
-    {
-      "id": "db674706598676ee",
-      "title": "Chevron secures Texas regulatory approval for data center power plant",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWZuM2hiUm1hTmxaRjZIWWcyUm1wMThxNGE1MjVrRVVtME1EUUtRNTd6T2lUbXdkWVNMTk5RdVBSbFpub1NPUkFlX0lxeS1TbDRuajgtcjdJWkRZU2M5b2hiYVpfVU4zSTBCX1RuNE9DZ1ByYWlMX3dkd0JmUmFNckpndVJPbG1GeWFTMXhkV3ozcTZMbXJqckExdkJCVDdM?oc=5",
-      "source": "Oil & Gas 360",
-      "source_type": "rss",
-      "published_at": "2026-12-16T20:56:13+00:00",
-      "fetched_at": "2026-12-16T22:43:06.411620+00:00",
-      "topic": "companies",
-      "entities": [
-        "Chevron"
       ],
       "confidence": 0.65
     }

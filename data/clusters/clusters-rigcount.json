@@ -1,17 +1,77 @@
 {
   "topic": "rigcount",
-  "generated_at": "2026-12-16T22:43:18.393257+00:00",
+  "generated_at": "2026-12-17T02:54:46.407375+00:00",
   "sources_scanned": [
     "rss"
   ],
   "total_headlines": 30,
-  "clusters_found": 29,
+  "clusters_found": 28,
   "clusters": [
     {
-      "cluster_id": "c_a4be0b21dd02a8",
+      "cluster_id": "c_19efb8b58246a4",
       "topic": "rigcount",
-      "lead_title": "US energy firms boost rig count to highest since April 2025, Baker Hughes says",
-      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjBzemhqYU1jbWo4RzNuRTJlZmthYlU3RGpIZE42SjNRRHE4aUlIWG9jSERkOFRxdDNVbjFUdk5JY0hVcjdiYXA3TzlDdE52TFVOR2NUVWI2YzZEc25QcTNIeUQtOE00OTNoYUtFWjZJQTRIUTdvLW9fd3JpekdpclZvaWltVElWV051NEZCRUpRb3MzTGFDRFd4TGFxdk91MV9XX3hXMkp5WVkzdWc?oc=5",
+      "lead_title": "US Energy Firms Leave Rig Count Unchanged in Latest Week, Baker Hughes Says",
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObU1rQzdSWEZCMmpOQ0gtejVyemw5XzVhalV4czJfbkZyWVhPWTM0ZXdFZXY4Nkl5VHpjSmExWTlNbVF5T3hBak1WNGVIaEpKU2dFQngzdnNaQzNnalE5UHF3am9oQ0R2TWx6azhrbHRfbVNNQzVJSkJaWEhrZl96WkZ6N2VXTEtETGo5QWd6YUNpY3BOdU43cS1ySWtqRlhidEc5Q043RlU?oc=5",
+      "lead_source": "EnergyNow.com",
+      "canonical_entities": [
+        "Baker Hughes",
+        "rig count"
+      ],
+      "source_count": 3,
+      "distinct_publishers": 2,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-11T18:05:21+00:00",
+      "latest_seen": "2026-12-11T23:03:25+00:00",
+      "age_hours": 123.86,
+      "score": 44.0,
+      "score_components": {
+        "source_count_points": 10,
+        "recency_points": 0.0,
+        "source_quality_points": 21.0,
+        "entity_relevance_points": 8,
+        "materiality_points": 5.0
+      },
+      "novelty": "growing",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "be53846d97346bba",
+          "title": "US Energy Firms Leave Rig Count Unchanged in Latest Week, Baker Hughes Says",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObU1rQzdSWEZCMmpOQ0gtejVyemw5XzVhalV4czJfbkZyWVhPWTM0ZXdFZXY4Nkl5VHpjSmExWTlNbVF5T3hBak1WNGVIaEpKU2dFQngzdnNaQzNnalE5UHF3am9oQ0R2TWx6azhrbHRfbVNNQzVJSkJaWEhrZl96WkZ6N2VXTEtETGo5QWd6YUNpY3BOdU43cS1ySWtqRlhidEc5Q043RlU?oc=5",
+          "source": "EnergyNow.com",
+          "source_type": "rss",
+          "published_at": "2026-12-11T23:03:25+00:00",
+          "confidence": 0.7
+        },
+        {
+          "headline_id": "3d1732236c30c31a",
+          "title": "US Energy Firms Boost Rig Count to Highest Since April 2025, Baker Hughes Says",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdXdTRjBCV01GT1BvS0U3UWZ0U3hPbzVhREQtUnpkT1pXcTV0bmZPbV9UbndsMEpEc2hBS2dxb0Z1dVczUDZUWE95ZlZxSk1sblA0TllCR09Hblk4RUt3QTB4YnpPSkl3LWt1Nm9JR1czWUg5NVpGaFE1ek1UZG9sc0hwc0VlanBLREplakNmYVM2UXRkOHJKd2Y0ZUhfRmJudzhzamlQcmtUa3RQ?oc=5",
+          "source": "EnergyNow.com",
+          "source_type": "rss",
+          "published_at": "2026-12-11T22:26:16+00:00",
+          "confidence": 0.7
+        },
+        {
+          "headline_id": "40e121721a92bf7e",
+          "title": "Baker Hughes reports U.S. rig count up 1 to 608 rigs",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY21CRnBfZnp1d1FWV1RGNU9OcnczdXF6UzNQNHZaV1kwWm9CXzF0X21tc3EtQUxCYjZiQjVBdU00Mk94ZElYNHZOZExnRUhPbUplVERQYVpHWUVpbGMtSWFYWkMzSHhnZnhhWjk1NEhxeHZHS29oYTdWSHJWNkRKaWxJaGU4dlVENVNmNDhSOUF0Zm5sWmx3NE5yOWJ0Vldwb0Zz?oc=5",
+          "source": "TipRanks",
+          "source_type": "rss",
+          "published_at": "2026-12-11T18:05:21+00:00",
+          "confidence": 0.7
+        }
+      ],
+      "top_tier": true,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_614cef20ed7856",
+      "topic": "rigcount",
+      "lead_title": "US energy firms leave rig count unchanged in latest week, Baker Hughes says",
+      "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjFFN21ZdDVTUW1yMFVBeHBub3Y3aDEwdllyVndnaU01cWZtMFRORU5IenFJTEFqRnFzaTdnbUVmWktPZ2dTcDlLQXpwMUU5VS1OUjItcWNVM2c2YWk3dW1DczNQTmdTNUx2VFBpWlNfbl9kREpaeHAtOTFPWDFabFJKeUNKT2dXamVsRlBwQVA5R0pmaVNaOTN0d1EzdE83bEJOdG5Kc3BWWHExXzR5NXlsZkZYb0UzZ3NVR1h6NVI?oc=5",
       "lead_source": "Reuters",
       "canonical_entities": [
         "Baker Hughes",
@@ -22,70 +82,28 @@
       "source_types": [
         "rss"
       ],
-      "earliest_seen": "2026-07-17T07:00:00+00:00",
-      "latest_seen": "2026-07-17T07:00:00+00:00",
-      "age_hours": 3663.72,
-      "score": 53.0,
+      "earliest_seen": "2026-08-28T07:00:00+00:00",
+      "latest_seen": "2026-08-28T07:00:00+00:00",
+      "age_hours": 2659.91,
+      "score": 38.0,
       "score_components": {
         "source_count_points": 5,
         "recency_points": 0.0,
         "source_quality_points": 30.0,
         "entity_relevance_points": 8,
-        "materiality_points": 10.0
+        "materiality_points": -5.0
       },
-      "novelty": "new",
-      "first_seen_cluster": true,
+      "novelty": "decaying",
+      "first_seen_cluster": false,
       "evidence": [
         {
-          "headline_id": "f08e056bcdb2cb0e",
-          "title": "US energy firms boost rig count to highest since April 2025, Baker Hughes says",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjBzemhqYU1jbWo4RzNuRTJlZmthYlU3RGpIZE42SjNRRHE4aUlIWG9jSERkOFRxdDNVbjFUdk5JY0hVcjdiYXA3TzlDdE52TFVOR2NUVWI2YzZEc25QcTNIeUQtOE00OTNoYUtFWjZJQTRIUTdvLW9fd3JpekdpclZvaWltVElWV051NEZCRUpRb3MzTGFDRFd4TGFxdk91MV9XX3hXMkp5WVkzdWc?oc=5",
+          "headline_id": "df86dcaf2404e4da",
+          "title": "US energy firms leave rig count unchanged in latest week, Baker Hughes says",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjFFN21ZdDVTUW1yMFVBeHBub3Y3aDEwdllyVndnaU01cWZtMFRORU5IenFJTEFqRnFzaTdnbUVmWktPZ2dTcDlLQXpwMUU5VS1OUjItcWNVM2c2YWk3dW1DczNQTmdTNUx2VFBpWlNfbl9kREpaeHAtOTFPWDFabFJKeUNKT2dXamVsRlBwQVA5R0pmaVNaOTN0d1EzdE83bEJOdG5Kc3BWWHExXzR5NXlsZkZYb0UzZ3NVR1h6NVI?oc=5",
           "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-07-17T07:00:00+00:00",
+          "published_at": "2026-08-28T07:00:00+00:00",
           "confidence": 1.0
-        }
-      ],
-      "top_tier": true,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_5f34d4a36d8784",
-      "topic": "rigcount",
-      "lead_title": "U.S. Rig Count Rises to 591 as Oil and Gas Drilling Both Increase",
-      "lead_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX095UlNkNWJqUEZRMjRKV3pMajFxanZzNWZBekhpaDRvODFvc1M2UnB5bV9GNE5TT0hCYl93N0tTNV9MSVRmTFJiamxNUTBINjZHLU5IRUd5d3pqQXJwUkJabGgzdmgtaXhvdEMzNld0ZVFVZndxV1lJTVhkb3NERnFFM1JHZ2VEeVZZRHRfc2lXak1ULThjQmtLTQ?oc=5",
-      "lead_source": "EnergyNow.com",
-      "canonical_entities": [
-        "drilling",
-        "rig count"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-15T16:09:25+00:00",
-      "latest_seen": "2026-12-15T16:09:25+00:00",
-      "age_hours": 30.56,
-      "score": 50.66,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 6.66,
-        "source_quality_points": 21.0,
-        "entity_relevance_points": 8,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "52b6f0031daf9970",
-          "title": "U.S. Rig Count Rises to 591 as Oil and Gas Drilling Both Increase",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX095UlNkNWJqUEZRMjRKV3pMajFxanZzNWZBekhpaDRvODFvc1M2UnB5bV9GNE5TT0hCYl93N0tTNV9MSVRmTFJiamxNUTBINjZHLU5IRUd5d3pqQXJwUkJabGgzdmgtaXhvdEMzNld0ZVFVZndxV1lJTVhkb3NERnFFM1JHZ2VEeVZZRHRfc2lXak1ULThjQmtLTQ?oc=5",
-          "source": "EnergyNow.com",
-          "source_type": "rss",
-          "published_at": "2026-12-15T16:09:25+00:00",
-          "confidence": 0.7
         }
       ],
       "top_tier": true,
@@ -109,17 +127,17 @@
       ],
       "earliest_seen": "2026-12-04T21:10:47+00:00",
       "latest_seen": "2026-12-04T21:10:47+00:00",
-      "age_hours": 289.54,
-      "score": 49.5,
+      "age_hours": 293.73,
+      "score": 34.5,
       "score_components": {
         "source_count_points": 5,
         "recency_points": 0.0,
         "source_quality_points": 22.5,
         "entity_relevance_points": 12,
-        "materiality_points": 10.0
+        "materiality_points": -5.0
       },
-      "novelty": "new",
-      "first_seen_cluster": true,
+      "novelty": "decaying",
+      "first_seen_cluster": false,
       "evidence": [
         {
           "headline_id": "bb1c1ed6d5040785",
@@ -132,6 +150,49 @@
         }
       ],
       "top_tier": true,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_5297d6c1ff8ed8",
+      "topic": "rigcount",
+      "lead_title": "U.S. drilling rig count jumps in latest Baker Hughes survey",
+      "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjBiWlplUVN0NGtpa3RMVG9wQjJENXlJeXVNbGFIYWp6ellBWnB5RzIzMWFoTnZ5eWdFalBsQ2o3VklrTDFOSnE4aUVDZkZ1R3l2UV9jQ2ZpOS1IeUE0aVdrSlpIMWJGbFZXQnprZUJ1UmVicEdmM1JfakkwV1Z1bTBaRGJNN1dva3NPRXhNVU4xWloxblVxazVwUGZfdV9SNGp3eTNnNkhvVDBCR3dhd0VfOHF0TkdfdWZIcUd3?oc=5",
+      "lead_source": "TradingView",
+      "canonical_entities": [
+        "Baker Hughes",
+        "drilling",
+        "rig count"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-11-20T08:00:00+00:00",
+      "latest_seen": "2026-11-20T08:00:00+00:00",
+      "age_hours": 642.91,
+      "score": 34.5,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 22.5,
+        "entity_relevance_points": 12,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "78c32fe333e539bf",
+          "title": "U.S. drilling rig count jumps in latest Baker Hughes survey",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjBiWlplUVN0NGtpa3RMVG9wQjJENXlJeXVNbGFIYWp6ellBWnB5RzIzMWFoTnZ5eWdFalBsQ2o3VklrTDFOSnE4aUVDZkZ1R3l2UV9jQ2ZpOS1IeUE0aVdrSlpIMWJGbFZXQnprZUJ1UmVicEdmM1JfakkwV1Z1bTBaRGJNN1dva3NPRXhNVU4xWloxblVxazVwUGZfdV9SNGp3eTNnNkhvVDBCR3dhd0VfOHF0TkdfdWZIcUd3?oc=5",
+          "source": "TradingView",
+          "source_type": "rss",
+          "published_at": "2026-11-20T08:00:00+00:00",
+          "confidence": 0.75
+        }
+      ],
+      "top_tier": false,
       "low_priority": false
     },
     {
@@ -152,17 +213,17 @@
       ],
       "earliest_seen": "2026-11-13T08:00:00+00:00",
       "latest_seen": "2026-11-13T08:00:00+00:00",
-      "age_hours": 806.72,
-      "score": 49.5,
+      "age_hours": 810.91,
+      "score": 34.5,
       "score_components": {
         "source_count_points": 5,
         "recency_points": 0.0,
         "source_quality_points": 22.5,
         "entity_relevance_points": 12,
-        "materiality_points": 10.0
+        "materiality_points": -5.0
       },
-      "novelty": "new",
-      "first_seen_cluster": true,
+      "novelty": "decaying",
+      "first_seen_cluster": false,
       "evidence": [
         {
           "headline_id": "7ad9847068549455",
@@ -195,17 +256,17 @@
       ],
       "earliest_seen": "2026-11-06T08:00:00+00:00",
       "latest_seen": "2026-11-06T08:00:00+00:00",
-      "age_hours": 974.72,
-      "score": 49.5,
+      "age_hours": 978.91,
+      "score": 34.5,
       "score_components": {
         "source_count_points": 5,
         "recency_points": 0.0,
         "source_quality_points": 22.5,
         "entity_relevance_points": 12,
-        "materiality_points": 10.0
+        "materiality_points": -5.0
       },
-      "novelty": "new",
-      "first_seen_cluster": true,
+      "novelty": "decaying",
+      "first_seen_cluster": false,
       "evidence": [
         {
           "headline_id": "0e52671d4b0a0ca7",
@@ -215,6 +276,47 @@
           "source_type": "rss",
           "published_at": "2026-11-06T08:00:00+00:00",
           "confidence": 0.75
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_f035c18da809f0",
+      "topic": "rigcount",
+      "lead_title": "US Oil Rig Count Notches Longest Streak Without Drop Since 2022",
+      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEd5ZXFtVUJFNmxJakpLSldZQVZTQUFHX2RpbFdKazd4amJ5VEcyVTlMVHkwZWRlXzNJeTB0VGZYdHU0UkpGWWN2Q1ZXaE5zVkw5S09JaHdYOW13MDdWWTZON185Y2FYa2w5bU1WS0dwbVlJYWVNU1RGVzNEaUdrQi02YVJEd0YwYUJvS2k5MHVRMEpxSHJ2UUJyYk1JMjQ0VTFFZzgzdFE2ZzZ6R3dtSHNOVXo?oc=5",
+      "lead_source": "Bloomberg",
+      "canonical_entities": [
+        "rig count"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-07-17T07:00:00+00:00",
+      "latest_seen": "2026-07-17T07:00:00+00:00",
+      "age_hours": 3667.91,
+      "score": 34.0,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 4,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "ddb23c22ff95fe19",
+          "title": "US Oil Rig Count Notches Longest Streak Without Drop Since 2022",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEd5ZXFtVUJFNmxJakpLSldZQVZTQUFHX2RpbFdKazd4amJ5VEcyVTlMVHkwZWRlXzNJeTB0VGZYdHU0UkpGWWN2Q1ZXaE5zVkw5S09JaHdYOW13MDdWWTZON185Y2FYa2w5bU1WS0dwbVlJYWVNU1RGVzNEaUdrQi02YVJEd0YwYUJvS2k5MHVRMEpxSHJ2UUJyYk1JMjQ0VTFFZzgzdFE2ZzZ6R3dtSHNOVXo?oc=5",
+          "source": "Bloomberg",
+          "source_type": "rss",
+          "published_at": "2026-07-17T07:00:00+00:00",
+          "confidence": 1.0
         }
       ],
       "top_tier": false,
@@ -236,384 +338,7 @@
       ],
       "earliest_seen": "2026-07-10T07:00:00+00:00",
       "latest_seen": "2026-07-10T07:00:00+00:00",
-      "age_hours": 3831.72,
-      "score": 49.0,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "dc1fb4def9efa817",
-          "title": "US energy firms add rigs for fourth week in a row, says Baker Hughes",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaF81a3htTnFvS2FncE95TEpVRGdSeDhwNXpiNm1RaWNKaUxoT080dml1X3dMc2tuZjRTMTNUZW9hOG5tVzU0UUFSWG9MWDlZWmp5NkFncHpNQzRPOUJ6Mkotc1JnZVk5VkFSMDB1OTdRem11c1lFeDl5NjViOWNlRFFrQTJoQkNjU1VIMGNSZVJEc3RfMm5YY2RHN2x0eWdVZVk5emFqUUU0SVFxZG5V?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-07-10T07:00:00+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_ea74a07da86961",
-      "topic": "rigcount",
-      "lead_title": "US drillers cut oil and gas rigs for first time in three weeks, says Baker Hughes",
-      "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0ZYYXpDVEdNNFplNmZxYTlEUmctT2EtZ250T1lsVWg0V0xGb096SENVTzNfSWFZVWlPbk42WjRvNDZBcUx4OHgxVFNCTlR4NXZwWWlBQXI3LVNHZjc2cGtiSGxfSjM3Y0dOM3dKZE9VaVEwbV9Nb1ltQkZweUhDd1JHbDZiM01JdVRRWkszNElleVRHUzcwakNnYXlDRXZBOVNsdVBEUFF6QnhsS1RpUjRyVWN0WlVCTU9tVTNn?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [
-        "Baker Hughes"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-03-20T07:00:00+00:00",
-      "latest_seen": "2026-03-20T07:00:00+00:00",
-      "age_hours": 6519.72,
-      "score": 49.0,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 4,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "f4d169800ba738a9",
-          "title": "US drillers cut oil and gas rigs for first time in three weeks, says Baker Hughes",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0ZYYXpDVEdNNFplNmZxYTlEUmctT2EtZ250T1lsVWg0V0xGb096SENVTzNfSWFZVWlPbk42WjRvNDZBcUx4OHgxVFNCTlR4NXZwWWlBQXI3LVNHZjc2cGtiSGxfSjM3Y0dOM3dKZE9VaVEwbV9Nb1ltQkZweUhDd1JHbDZiM01JdVRRWkszNElleVRHUzcwakNnYXlDRXZBOVNsdVBEUFF6QnhsS1RpUjRyVWN0WlVCTU9tVTNn?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-03-20T07:00:00+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_19efb8b58246a4",
-      "topic": "rigcount",
-      "lead_title": "US Energy Firms Leave Rig Count Unchanged in Latest Week, Baker Hughes Says",
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObU1rQzdSWEZCMmpOQ0gtejVyemw5XzVhalV4czJfbkZyWVhPWTM0ZXdFZXY4Nkl5VHpjSmExWTlNbVF5T3hBak1WNGVIaEpKU2dFQngzdnNaQzNnalE5UHF3am9oQ0R2TWx6azhrbHRfbVNNQzVJSkJaWEhrZl96WkZ6N2VXTEtETGo5QWd6YUNpY3BOdU43cS1ySWtqRlhidEc5Q043RlU?oc=5",
-      "lead_source": "EnergyNow.com",
-      "canonical_entities": [
-        "Baker Hughes",
-        "rig count"
-      ],
-      "source_count": 2,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-11T22:26:16+00:00",
-      "latest_seen": "2026-12-11T23:03:25+00:00",
-      "age_hours": 119.66,
-      "score": 44.0,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 21.0,
-        "entity_relevance_points": 8,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "be53846d97346bba",
-          "title": "US Energy Firms Leave Rig Count Unchanged in Latest Week, Baker Hughes Says",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObU1rQzdSWEZCMmpOQ0gtejVyemw5XzVhalV4czJfbkZyWVhPWTM0ZXdFZXY4Nkl5VHpjSmExWTlNbVF5T3hBak1WNGVIaEpKU2dFQngzdnNaQzNnalE5UHF3am9oQ0R2TWx6azhrbHRfbVNNQzVJSkJaWEhrZl96WkZ6N2VXTEtETGo5QWd6YUNpY3BOdU43cS1ySWtqRlhidEc5Q043RlU?oc=5",
-          "source": "EnergyNow.com",
-          "source_type": "rss",
-          "published_at": "2026-12-11T23:03:25+00:00",
-          "confidence": 0.7
-        },
-        {
-          "headline_id": "3d1732236c30c31a",
-          "title": "US Energy Firms Boost Rig Count to Highest Since April 2025, Baker Hughes Says",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdXdTRjBCV01GT1BvS0U3UWZ0U3hPbzVhREQtUnpkT1pXcTV0bmZPbV9UbndsMEpEc2hBS2dxb0Z1dVczUDZUWE95ZlZxSk1sblA0TllCR09Hblk4RUt3QTB4YnpPSkl3LWt1Nm9JR1czWUg5NVpGaFE1ek1UZG9sc0hwc0VlanBLREplakNmYVM2UXRkOHJKd2Y0ZUhfRmJudzhzamlQcmtUa3RQ?oc=5",
-          "source": "EnergyNow.com",
-          "source_type": "rss",
-          "published_at": "2026-12-11T22:26:16+00:00",
-          "confidence": 0.7
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_4b20b0e5eaf2a9",
-      "topic": "rigcount",
-      "lead_title": "U.S. Rig Count Climbs to 608 as Oil Drilling Expands Despite Crude Price Selloff",
-      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMW8xbzV4RXp2YUx4a2NjdFlTazVJUGxiVUVZVVUxVU51bjZiSWozcWVnVGNtbDZndTN3OTJCX1lkS3I2R0o0a2JHNGhMV1Bndk1qLVZFNEllcE1hdFJGaFI4MEN1VHE5Q0xPSDU5Sl9OYWxUSkVXZnJVSUVfeTJUSmV6ckduRUt1ZXpHUjFIa2RyRzl2cWU3VzloUC1Wek1HekVfbHg2SmY1Ty0zdWJZ?oc=5",
-      "lead_source": "EnergyNow.com",
-      "canonical_entities": [
-        "drilling",
-        "rig count"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-11T21:14:40+00:00",
-      "latest_seen": "2026-12-11T21:14:40+00:00",
-      "age_hours": 121.48,
-      "score": 44.0,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 21.0,
-        "entity_relevance_points": 8,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "e0d0245282c86aaa",
-          "title": "U.S. Rig Count Climbs to 608 as Oil Drilling Expands Despite Crude Price Selloff",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMW8xbzV4RXp2YUx4a2NjdFlTazVJUGxiVUVZVVUxVU51bjZiSWozcWVnVGNtbDZndTN3OTJCX1lkS3I2R0o0a2JHNGhMV1Bndk1qLVZFNEllcE1hdFJGaFI4MEN1VHE5Q0xPSDU5Sl9OYWxUSkVXZnJVSUVfeTJUSmV6ckduRUt1ZXpHUjFIa2RyRzl2cWU3VzloUC1Wek1HekVfbHg2SmY1Ty0zdWJZ?oc=5",
-          "source": "EnergyNow.com",
-          "source_type": "rss",
-          "published_at": "2026-12-11T21:14:40+00:00",
-          "confidence": 0.7
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_42d01304910624",
-      "topic": "rigcount",
-      "lead_title": "North America Adds Rigs Again",
-      "lead_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVp4Ynp2QVA4emdtZGZvaXJtZ1lUaHc4TmpXTE01a0lqLWVYTW9nbDZqZnhTUFlQR05yMHBreEdodUpzUUhMMmR6SXotZE1QcWotbmUybkpOa19iNkxLV2tZTzZLSmtocVV5UHUxVmdkd21vT0pMYnlxNURfZmZ3bDkyM0o4dmZxcU1HcWg3TQ?oc=5",
-      "lead_source": "Rigzone",
-      "canonical_entities": [],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-12-14T15:23:00+00:00",
-      "latest_seen": "2026-12-14T15:23:00+00:00",
-      "age_hours": 55.34,
-      "score": 39.6,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 24.6,
-        "entity_relevance_points": 0,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "acc686001dc64ed0",
-          "title": "North America Adds Rigs Again",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVp4Ynp2QVA4emdtZGZvaXJtZ1lUaHc4TmpXTE01a0lqLWVYTW9nbDZqZnhTUFlQR05yMHBreEdodUpzUUhMMmR6SXotZE1QcWotbmUybkpOa19iNkxLV2tZTzZLSmtocVV5UHUxVmdkd21vT0pMYnlxNURfZmZ3bDkyM0o4dmZxcU1HcWg3TQ?oc=5",
-          "source": "Rigzone",
-          "source_type": "rss",
-          "published_at": "2026-12-14T15:23:00+00:00",
-          "confidence": 0.82
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_dac31bb444147e",
-      "topic": "rigcount",
-      "lead_title": "North America Enters Rig Addition Streak, BH Shows",
-      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3B3b0t4YnFMZXVOQmsyNDkxM25LVVJJN2JTd2h2MndXQUxnMXlrdE91Y2M3MW1OSm12OV82YTVqYUo0VHFBanZaZHF5WHdiYzhrZktrY0NZVlVzbEd1VmFZSFhvUVAxZUd4WEZKYlVEaU5HRGprOG1LTXU5MWVNZktQR3hGR3dqamkxT2NoOGZZWXhrOXNFT0xaS0RUc2JEckhfNUhWR2RRdw?oc=5",
-      "lead_source": "Rigzone",
-      "canonical_entities": [],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-11-23T08:00:00+00:00",
-      "latest_seen": "2026-11-23T08:00:00+00:00",
-      "age_hours": 566.72,
-      "score": 39.6,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 24.6,
-        "entity_relevance_points": 0,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "5cd46179b84117b9",
-          "title": "North America Enters Rig Addition Streak, BH Shows",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3B3b0t4YnFMZXVOQmsyNDkxM25LVVJJN2JTd2h2MndXQUxnMXlrdE91Y2M3MW1OSm12OV82YTVqYUo0VHFBanZaZHF5WHdiYzhrZktrY0NZVlVzbEd1VmFZSFhvUVAxZUd4WEZKYlVEaU5HRGprOG1LTXU5MWVNZktQR3hGR3dqamkxT2NoOGZZWXhrOXNFT0xaS0RUc2JEckhfNUhWR2RRdw?oc=5",
-          "source": "Rigzone",
-          "source_type": "rss",
-          "published_at": "2026-11-23T08:00:00+00:00",
-          "confidence": 0.82
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_b0014b18042264",
-      "topic": "rigcount",
-      "lead_title": "North America Drops Rigs WoW, Count Still Higher YoY",
-      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDh2ck94Y01yQmdWLS01RWxsT0U5ZWpFX0ZFU2V4X3dHdnkyeFhabm81QldfWDh2TEQ1SXhCVUFxOTN2SVFLNGFzZi1XLVZpMklTZUxMeTVUWms2TkJlWWtsWDdkdEdaTlRUaXJoeGVBRGtHUUVTWERDX0x4SmJ2UXEybldYSHVscWpiaEpHR2ZlZzNKMGFwOXBvN3NuWkhJNHc5dXF6SWxObDZR?oc=5",
-      "lead_source": "Rigzone",
-      "canonical_entities": [],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-08-25T07:00:00+00:00",
-      "latest_seen": "2026-08-25T07:00:00+00:00",
-      "age_hours": 2727.72,
-      "score": 39.6,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 24.6,
-        "entity_relevance_points": 0,
-        "materiality_points": 10.0
-      },
-      "novelty": "new",
-      "first_seen_cluster": true,
-      "evidence": [
-        {
-          "headline_id": "0288766478dfc0bc",
-          "title": "North America Drops Rigs WoW, Count Still Higher YoY",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDh2ck94Y01yQmdWLS01RWxsT0U5ZWpFX0ZFU2V4X3dHdnkyeFhabm81QldfWDh2TEQ1SXhCVUFxOTN2SVFLNGFzZi1XLVZpMklTZUxMeTVUWms2TkJlWWtsWDdkdEdaTlRUaXJoeGVBRGtHUUVTWERDX0x4SmJ2UXEybldYSHVscWpiaEpHR2ZlZzNKMGFwOXBvN3NuWkhJNHc5dXF6SWxObDZR?oc=5",
-          "source": "Rigzone",
-          "source_type": "rss",
-          "published_at": "2026-08-25T07:00:00+00:00",
-          "confidence": 0.82
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_614cef20ed7856",
-      "topic": "rigcount",
-      "lead_title": "US energy firms leave rig count unchanged in latest week, Baker Hughes says",
-      "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjFFN21ZdDVTUW1yMFVBeHBub3Y3aDEwdllyVndnaU01cWZtMFRORU5IenFJTEFqRnFzaTdnbUVmWktPZ2dTcDlLQXpwMUU5VS1OUjItcWNVM2c2YWk3dW1DczNQTmdTNUx2VFBpWlNfbl9kREpaeHAtOTFPWDFabFJKeUNKT2dXamVsRlBwQVA5R0pmaVNaOTN0d1EzdE83bEJOdG5Kc3BWWHExXzR5NXlsZkZYb0UzZ3NVR1h6NVI?oc=5",
-      "lead_source": "Reuters",
-      "canonical_entities": [
-        "Baker Hughes",
-        "rig count"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-08-28T07:00:00+00:00",
-      "latest_seen": "2026-08-28T07:00:00+00:00",
-      "age_hours": 2655.72,
-      "score": 38.0,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 30.0,
-        "entity_relevance_points": 8,
-        "materiality_points": -5.0
-      },
-      "novelty": "decaying",
-      "first_seen_cluster": false,
-      "evidence": [
-        {
-          "headline_id": "df86dcaf2404e4da",
-          "title": "US energy firms leave rig count unchanged in latest week, Baker Hughes says",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjFFN21ZdDVTUW1yMFVBeHBub3Y3aDEwdllyVndnaU01cWZtMFRORU5IenFJTEFqRnFzaTdnbUVmWktPZ2dTcDlLQXpwMUU5VS1OUjItcWNVM2c2YWk3dW1DczNQTmdTNUx2VFBpWlNfbl9kREpaeHAtOTFPWDFabFJKeUNKT2dXamVsRlBwQVA5R0pmaVNaOTN0d1EzdE83bEJOdG5Kc3BWWHExXzR5NXlsZkZYb0UzZ3NVR1h6NVI?oc=5",
-          "source": "Reuters",
-          "source_type": "rss",
-          "published_at": "2026-08-28T07:00:00+00:00",
-          "confidence": 1.0
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_5297d6c1ff8ed8",
-      "topic": "rigcount",
-      "lead_title": "U.S. drilling rig count jumps in latest Baker Hughes survey",
-      "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjBiWlplUVN0NGtpa3RMVG9wQjJENXlJeXVNbGFIYWp6ellBWnB5RzIzMWFoTnZ5eWdFalBsQ2o3VklrTDFOSnE4aUVDZkZ1R3l2UV9jQ2ZpOS1IeUE0aVdrSlpIMWJGbFZXQnprZUJ1UmVicEdmM1JfakkwV1Z1bTBaRGJNN1dva3NPRXhNVU4xWloxblVxazVwUGZfdV9SNGp3eTNnNkhvVDBCR3dhd0VfOHF0TkdfdWZIcUd3?oc=5",
-      "lead_source": "TradingView",
-      "canonical_entities": [
-        "Baker Hughes",
-        "drilling",
-        "rig count"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-11-20T08:00:00+00:00",
-      "latest_seen": "2026-11-20T08:00:00+00:00",
-      "age_hours": 638.72,
-      "score": 34.5,
-      "score_components": {
-        "source_count_points": 5,
-        "recency_points": 0.0,
-        "source_quality_points": 22.5,
-        "entity_relevance_points": 12,
-        "materiality_points": -5.0
-      },
-      "novelty": "decaying",
-      "first_seen_cluster": false,
-      "evidence": [
-        {
-          "headline_id": "78c32fe333e539bf",
-          "title": "U.S. drilling rig count jumps in latest Baker Hughes survey",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjBiWlplUVN0NGtpa3RMVG9wQjJENXlJeXVNbGFIYWp6ellBWnB5RzIzMWFoTnZ5eWdFalBsQ2o3VklrTDFOSnE4aUVDZkZ1R3l2UV9jQ2ZpOS1IeUE0aVdrSlpIMWJGbFZXQnprZUJ1UmVicEdmM1JfakkwV1Z1bTBaRGJNN1dva3NPRXhNVU4xWloxblVxazVwUGZfdV9SNGp3eTNnNkhvVDBCR3dhd0VfOHF0TkdfdWZIcUd3?oc=5",
-          "source": "TradingView",
-          "source_type": "rss",
-          "published_at": "2026-11-20T08:00:00+00:00",
-          "confidence": 0.75
-        }
-      ],
-      "top_tier": false,
-      "low_priority": false
-    },
-    {
-      "cluster_id": "c_f035c18da809f0",
-      "topic": "rigcount",
-      "lead_title": "US Oil Rig Count Notches Longest Streak Without Drop Since 2022",
-      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEd5ZXFtVUJFNmxJakpLSldZQVZTQUFHX2RpbFdKazd4amJ5VEcyVTlMVHkwZWRlXzNJeTB0VGZYdHU0UkpGWWN2Q1ZXaE5zVkw5S09JaHdYOW13MDdWWTZON185Y2FYa2w5bU1WS0dwbVlJYWVNU1RGVzNEaUdrQi02YVJEd0YwYUJvS2k5MHVRMEpxSHJ2UUJyYk1JMjQ0VTFFZzgzdFE2ZzZ6R3dtSHNOVXo?oc=5",
-      "lead_source": "Bloomberg.com",
-      "canonical_entities": [
-        "rig count"
-      ],
-      "source_count": 1,
-      "distinct_publishers": 1,
-      "source_types": [
-        "rss"
-      ],
-      "earliest_seen": "2026-07-17T07:00:00+00:00",
-      "latest_seen": "2026-07-17T07:00:00+00:00",
-      "age_hours": 3663.72,
+      "age_hours": 3835.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -626,12 +351,12 @@
       "first_seen_cluster": false,
       "evidence": [
         {
-          "headline_id": "ddb23c22ff95fe19",
-          "title": "US Oil Rig Count Notches Longest Streak Without Drop Since 2022",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEd5ZXFtVUJFNmxJakpLSldZQVZTQUFHX2RpbFdKazd4amJ5VEcyVTlMVHkwZWRlXzNJeTB0VGZYdHU0UkpGWWN2Q1ZXaE5zVkw5S09JaHdYOW13MDdWWTZON185Y2FYa2w5bU1WS0dwbVlJYWVNU1RGVzNEaUdrQi02YVJEd0YwYUJvS2k5MHVRMEpxSHJ2UUJyYk1JMjQ0VTFFZzgzdFE2ZzZ6R3dtSHNOVXo?oc=5",
-          "source": "Bloomberg.com",
+          "headline_id": "dc1fb4def9efa817",
+          "title": "US energy firms add rigs for fourth week in a row, says Baker Hughes",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaF81a3htTnFvS2FncE95TEpVRGdSeDhwNXpiNm1RaWNKaUxoT080dml1X3dMc2tuZjRTMTNUZW9hOG5tVzU0UUFSWG9MWDlZWmp5NkFncHpNQzRPOUJ6Mkotc1JnZVk5VkFSMDB1OTdRem11c1lFeDl5NjViOWNlRFFrQTJoQkNjU1VIMGNSZVJEc3RfMm5YY2RHN2x0eWdVZVk5emFqUUU0SVFxZG5V?oc=5",
+          "source": "Reuters",
           "source_type": "rss",
-          "published_at": "2026-07-17T07:00:00+00:00",
+          "published_at": "2026-07-10T07:00:00+00:00",
           "confidence": 1.0
         }
       ],
@@ -654,7 +379,7 @@
       ],
       "earliest_seen": "2026-06-18T07:00:00+00:00",
       "latest_seen": "2026-06-18T07:00:00+00:00",
-      "age_hours": 4359.72,
+      "age_hours": 4363.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -695,7 +420,7 @@
       ],
       "earliest_seen": "2026-06-12T07:00:00+00:00",
       "latest_seen": "2026-06-12T07:00:00+00:00",
-      "age_hours": 4503.72,
+      "age_hours": 4507.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -736,7 +461,7 @@
       ],
       "earliest_seen": "2026-05-15T07:00:00+00:00",
       "latest_seen": "2026-05-15T07:00:00+00:00",
-      "age_hours": 5175.72,
+      "age_hours": 5179.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -777,7 +502,7 @@
       ],
       "earliest_seen": "2026-05-08T07:00:00+00:00",
       "latest_seen": "2026-05-08T07:00:00+00:00",
-      "age_hours": 5343.72,
+      "age_hours": 5347.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -818,7 +543,7 @@
       ],
       "earliest_seen": "2026-04-02T07:00:00+00:00",
       "latest_seen": "2026-04-02T07:00:00+00:00",
-      "age_hours": 6207.72,
+      "age_hours": 6211.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -859,7 +584,7 @@
       ],
       "earliest_seen": "2026-03-27T07:00:00+00:00",
       "latest_seen": "2026-03-27T07:00:00+00:00",
-      "age_hours": 6351.72,
+      "age_hours": 6355.91,
       "score": 34.0,
       "score_components": {
         "source_count_points": 5,
@@ -885,6 +610,89 @@
       "low_priority": false
     },
     {
+      "cluster_id": "c_ea74a07da86961",
+      "topic": "rigcount",
+      "lead_title": "US drillers cut oil and gas rigs for first time in three weeks, says Baker Hughes",
+      "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0ZYYXpDVEdNNFplNmZxYTlEUmctT2EtZ250T1lsVWg0V0xGb096SENVTzNfSWFZVWlPbk42WjRvNDZBcUx4OHgxVFNCTlR4NXZwWWlBQXI3LVNHZjc2cGtiSGxfSjM3Y0dOM3dKZE9VaVEwbV9Nb1ltQkZweUhDd1JHbDZiM01JdVRRWkszNElleVRHUzcwakNnYXlDRXZBOVNsdVBEUFF6QnhsS1RpUjRyVWN0WlVCTU9tVTNn?oc=5",
+      "lead_source": "Reuters",
+      "canonical_entities": [
+        "Baker Hughes"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-03-20T07:00:00+00:00",
+      "latest_seen": "2026-03-20T07:00:00+00:00",
+      "age_hours": 6523.91,
+      "score": 34.0,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 30.0,
+        "entity_relevance_points": 4,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "f4d169800ba738a9",
+          "title": "US drillers cut oil and gas rigs for first time in three weeks, says Baker Hughes",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0ZYYXpDVEdNNFplNmZxYTlEUmctT2EtZ250T1lsVWg0V0xGb096SENVTzNfSWFZVWlPbk42WjRvNDZBcUx4OHgxVFNCTlR4NXZwWWlBQXI3LVNHZjc2cGtiSGxfSjM3Y0dOM3dKZE9VaVEwbV9Nb1ltQkZweUhDd1JHbDZiM01JdVRRWkszNElleVRHUzcwakNnYXlDRXZBOVNsdVBEUFF6QnhsS1RpUjRyVWN0WlVCTU9tVTNn?oc=5",
+          "source": "Reuters",
+          "source_type": "rss",
+          "published_at": "2026-03-20T07:00:00+00:00",
+          "confidence": 1.0
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_5f34d4a36d8784",
+      "topic": "rigcount",
+      "lead_title": "U.S. Rig Count Rises to 591 as Oil and Gas Drilling Both Increase",
+      "lead_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX095UlNkNWJqUEZRMjRKV3pMajFxanZzNWZBekhpaDRvODFvc1M2UnB5bV9GNE5TT0hCYl93N0tTNV9MSVRmTFJiamxNUTBINjZHLU5IRUd5d3pqQXJwUkJabGgzdmgtaXhvdEMzNld0ZVFVZndxV1lJTVhkb3NERnFFM1JHZ2VEeVZZRHRfc2lXak1ULThjQmtLTQ?oc=5",
+      "lead_source": "EnergyNow.com",
+      "canonical_entities": [
+        "drilling",
+        "rig count"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-15T16:09:25+00:00",
+      "latest_seen": "2026-12-15T16:09:25+00:00",
+      "age_hours": 34.76,
+      "score": 33.15,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 4.15,
+        "source_quality_points": 21.0,
+        "entity_relevance_points": 8,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "52b6f0031daf9970",
+          "title": "U.S. Rig Count Rises to 591 as Oil and Gas Drilling Both Increase",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX095UlNkNWJqUEZRMjRKV3pMajFxanZzNWZBekhpaDRvODFvc1M2UnB5bV9GNE5TT0hCYl93N0tTNV9MSVRmTFJiamxNUTBINjZHLU5IRUd5d3pqQXJwUkJabGgzdmgtaXhvdEMzNld0ZVFVZndxV1lJTVhkb3NERnFFM1JHZ2VEeVZZRHRfc2lXak1ULThjQmtLTQ?oc=5",
+          "source": "EnergyNow.com",
+          "source_type": "rss",
+          "published_at": "2026-12-15T16:09:25+00:00",
+          "confidence": 0.7
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
       "cluster_id": "c_fb3d3c775779f0",
       "topic": "rigcount",
       "lead_title": "North America Breaks Rig Count Addition Streak, BH Shows",
@@ -900,7 +708,7 @@
       ],
       "earliest_seen": "2026-10-19T07:00:00+00:00",
       "latest_seen": "2026-10-19T07:00:00+00:00",
-      "age_hours": 1407.72,
+      "age_hours": 1411.91,
       "score": 30.1,
       "score_components": {
         "source_count_points": 5,
@@ -926,6 +734,126 @@
       "low_priority": false
     },
     {
+      "cluster_id": "c_4b20b0e5eaf2a9",
+      "topic": "rigcount",
+      "lead_title": "U.S. Rig Count Climbs to 608 as Oil Drilling Expands Despite Crude Price Selloff",
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMW8xbzV4RXp2YUx4a2NjdFlTazVJUGxiVUVZVVUxVU51bjZiSWozcWVnVGNtbDZndTN3OTJCX1lkS3I2R0o0a2JHNGhMV1Bndk1qLVZFNEllcE1hdFJGaFI4MEN1VHE5Q0xPSDU5Sl9OYWxUSkVXZnJVSUVfeTJUSmV6ckduRUt1ZXpHUjFIa2RyRzl2cWU3VzloUC1Wek1HekVfbHg2SmY1Ty0zdWJZ?oc=5",
+      "lead_source": "EnergyNow.com",
+      "canonical_entities": [
+        "drilling",
+        "rig count"
+      ],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-11T21:14:40+00:00",
+      "latest_seen": "2026-12-11T21:14:40+00:00",
+      "age_hours": 125.67,
+      "score": 29.0,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 21.0,
+        "entity_relevance_points": 8,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "e0d0245282c86aaa",
+          "title": "U.S. Rig Count Climbs to 608 as Oil Drilling Expands Despite Crude Price Selloff",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMW8xbzV4RXp2YUx4a2NjdFlTazVJUGxiVUVZVVUxVU51bjZiSWozcWVnVGNtbDZndTN3OTJCX1lkS3I2R0o0a2JHNGhMV1Bndk1qLVZFNEllcE1hdFJGaFI4MEN1VHE5Q0xPSDU5Sl9OYWxUSkVXZnJVSUVfeTJUSmV6ckduRUt1ZXpHUjFIa2RyRzl2cWU3VzloUC1Wek1HekVfbHg2SmY1Ty0zdWJZ?oc=5",
+          "source": "EnergyNow.com",
+          "source_type": "rss",
+          "published_at": "2026-12-11T21:14:40+00:00",
+          "confidence": 0.7
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_42d01304910624",
+      "topic": "rigcount",
+      "lead_title": "North America Adds Rigs Again",
+      "lead_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVp4Ynp2QVA4emdtZGZvaXJtZ1lUaHc4TmpXTE01a0lqLWVYTW9nbDZqZnhTUFlQR05yMHBreEdodUpzUUhMMmR6SXotZE1QcWotbmUybkpOa19iNkxLV2tZTzZLSmtocVV5UHUxVmdkd21vT0pMYnlxNURfZmZ3bDkyM0o4dmZxcU1HcWg3TQ?oc=5",
+      "lead_source": "Rigzone",
+      "canonical_entities": [],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-12-14T15:23:00+00:00",
+      "latest_seen": "2026-12-14T15:23:00+00:00",
+      "age_hours": 59.53,
+      "score": 24.6,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 24.6,
+        "entity_relevance_points": 0,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "acc686001dc64ed0",
+          "title": "North America Adds Rigs Again",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVp4Ynp2QVA4emdtZGZvaXJtZ1lUaHc4TmpXTE01a0lqLWVYTW9nbDZqZnhTUFlQR05yMHBreEdodUpzUUhMMmR6SXotZE1QcWotbmUybkpOa19iNkxLV2tZTzZLSmtocVV5UHUxVmdkd21vT0pMYnlxNURfZmZ3bDkyM0o4dmZxcU1HcWg3TQ?oc=5",
+          "source": "Rigzone",
+          "source_type": "rss",
+          "published_at": "2026-12-14T15:23:00+00:00",
+          "confidence": 0.82
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
+      "cluster_id": "c_dac31bb444147e",
+      "topic": "rigcount",
+      "lead_title": "North America Enters Rig Addition Streak, BH Shows",
+      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3B3b0t4YnFMZXVOQmsyNDkxM25LVVJJN2JTd2h2MndXQUxnMXlrdE91Y2M3MW1OSm12OV82YTVqYUo0VHFBanZaZHF5WHdiYzhrZktrY0NZVlVzbEd1VmFZSFhvUVAxZUd4WEZKYlVEaU5HRGprOG1LTXU5MWVNZktQR3hGR3dqamkxT2NoOGZZWXhrOXNFT0xaS0RUc2JEckhfNUhWR2RRdw?oc=5",
+      "lead_source": "Rigzone",
+      "canonical_entities": [],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-11-23T08:00:00+00:00",
+      "latest_seen": "2026-11-23T08:00:00+00:00",
+      "age_hours": 570.91,
+      "score": 24.6,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 24.6,
+        "entity_relevance_points": 0,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "5cd46179b84117b9",
+          "title": "North America Enters Rig Addition Streak, BH Shows",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3B3b0t4YnFMZXVOQmsyNDkxM25LVVJJN2JTd2h2MndXQUxnMXlrdE91Y2M3MW1OSm12OV82YTVqYUo0VHFBanZaZHF5WHdiYzhrZktrY0NZVlVzbEd1VmFZSFhvUVAxZUd4WEZKYlVEaU5HRGprOG1LTXU5MWVNZktQR3hGR3dqamkxT2NoOGZZWXhrOXNFT0xaS0RUc2JEckhfNUhWR2RRdw?oc=5",
+          "source": "Rigzone",
+          "source_type": "rss",
+          "published_at": "2026-11-23T08:00:00+00:00",
+          "confidence": 0.82
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
       "cluster_id": "c_a6c9cc1f6e7c7e",
       "topic": "rigcount",
       "lead_title": "North America Adds Rigs WoW, BH Count Shows",
@@ -939,7 +867,7 @@
       ],
       "earliest_seen": "2026-11-16T08:00:00+00:00",
       "latest_seen": "2026-11-16T08:00:00+00:00",
-      "age_hours": 734.72,
+      "age_hours": 738.91,
       "score": 24.6,
       "score_components": {
         "source_count_points": 5,
@@ -978,7 +906,7 @@
       ],
       "earliest_seen": "2026-10-26T07:00:00+00:00",
       "latest_seen": "2026-10-26T07:00:00+00:00",
-      "age_hours": 1239.72,
+      "age_hours": 1243.91,
       "score": 24.6,
       "score_components": {
         "source_count_points": 5,
@@ -1017,7 +945,7 @@
       ],
       "earliest_seen": "2026-10-12T07:00:00+00:00",
       "latest_seen": "2026-10-12T07:00:00+00:00",
-      "age_hours": 1575.72,
+      "age_hours": 1579.91,
       "score": 24.6,
       "score_components": {
         "source_count_points": 5,
@@ -1056,7 +984,7 @@
       ],
       "earliest_seen": "2026-10-05T07:00:00+00:00",
       "latest_seen": "2026-10-05T07:00:00+00:00",
-      "age_hours": 1743.72,
+      "age_hours": 1747.91,
       "score": 24.6,
       "score_components": {
         "source_count_points": 5,
@@ -1095,7 +1023,7 @@
       ],
       "earliest_seen": "2026-09-28T07:00:00+00:00",
       "latest_seen": "2026-09-28T07:00:00+00:00",
-      "age_hours": 1911.72,
+      "age_hours": 1915.91,
       "score": 24.6,
       "score_components": {
         "source_count_points": 5,
@@ -1134,7 +1062,7 @@
       ],
       "earliest_seen": "2026-09-08T07:00:00+00:00",
       "latest_seen": "2026-09-08T07:00:00+00:00",
-      "age_hours": 2391.72,
+      "age_hours": 2395.91,
       "score": 24.6,
       "score_components": {
         "source_count_points": 5,
@@ -1160,6 +1088,45 @@
       "low_priority": false
     },
     {
+      "cluster_id": "c_b0014b18042264",
+      "topic": "rigcount",
+      "lead_title": "North America Drops Rigs WoW, Count Still Higher YoY",
+      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDh2ck94Y01yQmdWLS01RWxsT0U5ZWpFX0ZFU2V4X3dHdnkyeFhabm81QldfWDh2TEQ1SXhCVUFxOTN2SVFLNGFzZi1XLVZpMklTZUxMeTVUWms2TkJlWWtsWDdkdEdaTlRUaXJoeGVBRGtHUUVTWERDX0x4SmJ2UXEybldYSHVscWpiaEpHR2ZlZzNKMGFwOXBvN3NuWkhJNHc5dXF6SWxObDZR?oc=5",
+      "lead_source": "Rigzone",
+      "canonical_entities": [],
+      "source_count": 1,
+      "distinct_publishers": 1,
+      "source_types": [
+        "rss"
+      ],
+      "earliest_seen": "2026-08-25T07:00:00+00:00",
+      "latest_seen": "2026-08-25T07:00:00+00:00",
+      "age_hours": 2731.91,
+      "score": 24.6,
+      "score_components": {
+        "source_count_points": 5,
+        "recency_points": 0.0,
+        "source_quality_points": 24.6,
+        "entity_relevance_points": 0,
+        "materiality_points": -5.0
+      },
+      "novelty": "decaying",
+      "first_seen_cluster": false,
+      "evidence": [
+        {
+          "headline_id": "0288766478dfc0bc",
+          "title": "North America Drops Rigs WoW, Count Still Higher YoY",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDh2ck94Y01yQmdWLS01RWxsT0U5ZWpFX0ZFU2V4X3dHdnkyeFhabm81QldfWDh2TEQ1SXhCVUFxOTN2SVFLNGFzZi1XLVZpMklTZUxMeTVUWms2TkJlWWtsWDdkdEdaTlRUaXJoeGVBRGtHUUVTWERDX0x4SmJ2UXEybldYSHVscWpiaEpHR2ZlZzNKMGFwOXBvN3NuWkhJNHc5dXF6SWxObDZR?oc=5",
+          "source": "Rigzone",
+          "source_type": "rss",
+          "published_at": "2026-08-25T07:00:00+00:00",
+          "confidence": 0.82
+        }
+      ],
+      "top_tier": false,
+      "low_priority": false
+    },
+    {
       "cluster_id": "c_f2737923031f8c",
       "topic": "rigcount",
       "lead_title": "North America Goes Back to Adding Rigs",
@@ -1173,7 +1140,7 @@
       ],
       "earliest_seen": "2026-08-18T07:00:00+00:00",
       "latest_seen": "2026-08-18T07:00:00+00:00",
-      "age_hours": 2895.72,
+      "age_hours": 2899.91,
       "score": 24.6,
       "score_components": {
         "source_count_points": 5,

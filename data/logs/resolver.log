@@ -2507,3 +2507,17 @@
 [2026-12-16T22:43:18.463294+00:00]   Δ global_risk_level.risk_level: 'HIGH' → 'LOW' (triggers_publish=False)
 [2026-12-16T22:43:18.464088+00:00] resolver: wrote /home/runner/work/energypricestoday.com/energypricestoday.com/data/state/events.json (5 events)
 [2026-12-16T22:43:18.464143+00:00] ════════════════════════════════════════════════════════════
+[2026-12-17T02:54:46.466440+00:00] resolver: start
+[2026-12-17T02:54:46.469956+00:00] resolver: scanning 261 clusters across 10 topics
+[2026-12-17T02:54:46.470326+00:00]   hormuz_status: CONTESTED (conf=0.954, freshness=fresh, clusters=3)
+[2026-12-17T02:54:46.471267+00:00]   us_iran_ceasefire: HOLDING (conf=0.5, freshness=fresh, clusters=8)
+[2026-12-17T02:54:46.471368+00:00]   opec_plus_policy: HOLDING (conf=0.5, freshness=fresh, clusters=0)
+[2026-12-17T02:54:46.471402+00:00]   global_risk_level: ELEVATED (score=35)
+[2026-12-17T02:54:46.471536+00:00]   top_story: 'Oil settles 3% higher on surprise US crude draw, Middle East' (score=91.02)
+[2026-12-17T02:54:46.471587+00:00] resolver: 4 change(s), 4 meaningful, 2 publish-triggering
+[2026-12-17T02:54:46.471607+00:00]   Δ hormuz_status.status: 'OPEN' → 'CONTESTED' (triggers_publish=True)
+[2026-12-17T02:54:46.471626+00:00]   Δ hormuz_status.risk_level: 'LOW' → 'ELEVATED' (triggers_publish=True)
+[2026-12-17T02:54:46.471642+00:00]   Δ global_risk_level.status: 'LOW' → 'ELEVATED' (triggers_publish=False)
+[2026-12-17T02:54:46.471658+00:00]   Δ global_risk_level.risk_level: 'LOW' → 'ELEVATED' (triggers_publish=False)
+[2026-12-17T02:54:46.472327+00:00] resolver: wrote /home/runner/work/energypricestoday.com/energypricestoday.com/data/state/events.json (5 events)
+[2026-12-17T02:54:46.472360+00:00] ════════════════════════════════════════════════════════════
